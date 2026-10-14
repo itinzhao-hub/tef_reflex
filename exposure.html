@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1020"><title>TEF · 广域听觉曝光</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="exposure.css"></head>
+<body><main class="wrap">
+  <header class="top"><div><div class="eyebrow">TEF REFLEX · BROAD EXPOSURE 0.6.2 · 双声</div><h1>广域听觉曝光</h1><div class="sub">纯听 → 复盘 → 看原文 → 带文复听 → 自评</div></div><a class="nav" href="./index.html">旧反射题库 ↗</a></header>
+  <section class="filters">
+    <label>来源 <select id="sourceFilter"><option value="ALL">全部（真题优先）</option><option value="AUTH_NEW">改革后真题</option><option value="AUTH_OLD">改革前真题</option><option value="SIMULATED">模拟题</option><option value="PREMYFUTURE_PREP">Premyfuture</option></select></label>
+    <label>长度 <select id="lengthFilter"><option value="ALL">短＋中</option><option value="SHORT">短（≤12词）</option><option value="MEDIUM">中（13–30词）</option></select></label>
+    <label>调度 <select id="scheduleMode"><option value="NEW_FIRST">先全新，后巩固</option><option value="SMART">新旧交替（8:2）</option><option value="REVIEW">仅复习</option></select></label>
+    <label>音频 <select id="audioMode"><option value="AUTO">MP3优先 / TTS备用</option><option value="MP3">固定MP3（缺失回退TTS）</option><option value="TTS">浏览器TTS</option></select></label>
+    <label>声音 <select id="voiceSelect"><option value="alternate_normal" selected>男女交替 · 正常语速</option><option value="female_normal">仅女声 · 正常语速</option><option value="male_normal">仅男声 · 正常语速</option></select></label>
+  </section>
+  <section class="stats"><div><strong id="progressCount">—</strong><span>已见 / 总clip</span></div><div><strong id="wordCount">—</strong><span>已覆盖词位</span></div><div><strong id="sessionCount">0</strong><span>本轮曝光</span></div><div><strong id="uncertainCount">0</strong><span>本轮待巩固</span></div></section>
+  <section class="panel" id="card" aria-live="polite"><div class="meta"><span id="sourceBadge" class="badge">准备加载</span><span id="lengthBadge" class="badge subtle">—</span><span id="voiceBadge" class="badge subtle">正常语速</span><span id="cycleBadge" class="badge subtle">FIRST EXPOSURE</span><span class="sequence" id="sequence">—</span></div>
+    <div class="listen-area"><div id="soundIcon" class="sound">▶</div><h2 id="listenHeading">音频加载中</h2><p id="listenHint">请暂时不看任何法语文字；尽可能重建听到的动作、对象、关系</p></div>
+    <div class="actions"><button class="primary" id="startBtn">▶ 开始训练</button><button class="secondary" id="listenBtn" hidden>▶ 听一次</button><button class="secondary" id="revealBtn" hidden>空格 · 查看原文</button><button class="primary" id="nextCardBtn" hidden>下一条 ▶</button></div>
+    <div id="revealArea" hidden><div class="transcript-title">原文（对照你刚才听懂的内容）</div><div class="transcript" id="transcript"></div><div class="cue" id="cue">如果初听仍模糊，现在对照文字重新听一遍，让声音与意义重新对齐。</div><div class="actions"><button class="secondary" id="replayBtn">R · 对照原文复听</button><button class="secondary" id="toggleContextBtn">完整来源上下文</button></div><div id="contextArea" hidden class="context"></div><div class="judge-title">这次首听与原文相比：</div>
+       <div class="grades"><button data-grade="CLEAR">✓ 完整理解</button><button data-grade="PARTIAL">△ 漏了部分</button><button data-grade="MISREAD">✕ 以为懂了，实际理解错误</button><button data-grade="UNKNOWN">? 基本没听懂</button></div></div>
+   <div class="bottom"><span id="info" class="muted">首次播放前请点击开始；之后尽量自动连续播放。</span><button id="skipBtn" class="small">文本有误 · 跳过</button></div></section>
+  <section class="foot"><div class="settings"><label><input id="autonext" type="checkbox" checked> 自评后自动下一条</label><label><input id="autoReplay" type="checkbox"> 显示原文后自动复听</label><span class="muted">固定正常语速 1.0×；同一条复听保持相同音色</span></div><div class="actions"><button class="secondary" id="exportBtn">导出独立曝光日志</button><button class="secondary" id="resetBtn">清空广域曝光进度</button></div><p class="muted">与旧反射训练共存，使用独立本地记录。OCR来源会保留原图出处；若发现文字错误，请使用“跳过”，不要将该条视为已理解。</p></section>
+</main><script src="exposure.js"></script></body></html>
