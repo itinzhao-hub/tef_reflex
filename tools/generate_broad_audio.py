@@ -37,10 +37,16 @@ def main():
  ap.add_argument('--limit',type=int,default=0,help='Generate only first N items (0 means all)')
  ap.add_argument('--profiles',nargs='+',default=['female_normal','male_normal'],help='Default: female_normal male_normal (both 1.0x speed); cached MP3s are reused')
  ap.add_argument('--origins',nargs='*',default=[],help='Filter provenance: AUTH_NEW AUTH_OLD SIMULATED PREMYFUTURE_PREP')
+ ap.add_argument('--only-qa-new',action='store_true',help='Only 0.6.5 newly repaired clip IDs')
+ ap.add_argument('--only-v070-new',action='store_true',help='Only 0.7.0 corrected clip IDs')
+
  ap.add_argument('--force',action='store_true')
  ap.add_argument('--dry-run',action='store_true',help='Only report cached and missing MP3 counts; do not call Google TTS')
  args=ap.parse_args();cfg=load(CFG);units=load(UNITS,[])
  if args.origins:units=[u for u in units if u['origin_group'] in args.origins]
+ if args.only_qa_new:units=[u for u in units if u.get('quality_method')=='v065_verified_correction']
+ if args.only_v070_new:units=[u for u in units if u.get('quality_method')=='v070_context_correction']
+
  if args.limit:units=units[:args.limit]
  profiles={k:cfg['profiles'][k] for k in args.profiles if k in cfg['profiles']}
  if len(profiles)!=len(args.profiles):raise RuntimeError('Invalid profile selected')

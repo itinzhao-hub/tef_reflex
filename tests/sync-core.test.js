@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict'),R=require('../recognition.js'),S=require('../sync-core.js');
+const make=(id,grade,day,event_id,sec=0)=>({id,event_id,grade,day,at:`${day}T12:00:${String(sec).padStart(2,'0')}.000Z`,blind_plays:1,guided_plays:1,voice_profile:'female_normal',source_id:'S',origin_group:'AUTH_NEW',word_count:8,replays:1,tts_used:false});
+const apply=(h,e)=>R.apply(h?JSON.parse(JSON.stringify(h)):undefined,e)[0];
+const a=apply(undefined,make('x','REFLEX','2026-12-13','a'));
+const b=apply(undefined,make('x','REFLEX','2026-12-13','b',1));
+const combined=S.merge(S.wire(a),S.wire(b));
+assert(S.eq(combined,S.merge(S.wire(b),S.wire(a))));assert(S.eq(combined,S.merge(combined,combined)));
+let h=S.materialize('x',combined);assert.equal(h.count,2);assert.equal(h.substate,'W1');assert.equal(h.attempts[0].kind,'NEW');assert.equal(h.attempts[1].kind,'REVIEW');
+assert.equal(R.summarize({x:h},'2026-12-13').newToday,1);assert.equal(R.summarize({x:h},'2026-12-13').reviewToday,1);
+const c=apply(a,make('x','REFLEX','2026-12-14','c'));h=S.materialize('x',S.merge(combined,S.wire(c)));assert.equal(h.mastery,'MASTERED');assert.equal(h.count,3);
+const d=apply(h,make('x','DECODED','2026-12-15','d'));assert.equal(S.materialize('x',S.merge(S.wire(h),S.wire(d))).substate,'W0');
+const skip={...h,skipped:true,last_at:'2026-12-14T15:00:00.000Z',last_grade:'SKIP',mastery:'SKIPPED'};const afterSkip=S.materialize('x',S.merge(S.wire(skip),S.wire(d)));assert.equal(afterSkip.mastery,'SKIPPED');assert.equal(afterSkip.attempts.length,4);
+assert.equal(R.dayKey('2026-12-14T03:00:00Z'),'2026-12-13');assert.equal(R.dayKey('2026-07-14T03:30:00Z'),'2026-07-13');
+const base=R.migrate({x:{count:2,grades:['CLEAR','CLEAR'],last_grade:'CLEAR',last_at:'2026-12-10T02:14:08.903Z',replays:1}}).x;
+let oldAttempt=apply(base,make('x','REFLEX','2026-12-13',undefined));delete oldAttempt.attempts[0].event_id;
+const pack=R.pack({x:oldAttempt}),unpack=R.unpack(JSON.parse(JSON.stringify(pack)));assert(S.eq(S.wire(oldAttempt),S.wire(unpack.x)));assert.equal(S.materialize('x',S.wire(base)).mastery,'MASTERED');assert.equal(R.summarize({x:S.materialize('x',S.wire(base))}).events.length,0);
+assert.throws(()=>S.merge(S.wire(base),S.wire(R.migrate({x:{count:1,grades:['CLEAR'],last_grade:'CLEAR',last_at:'2026-12-10T02:14:08.903Z'}}).x)),/基线不一致/);
+if(process.argv[2]){const old=R.migrate(require(process.argv[2]).history);for(const [id,x] of Object.entries(old)){const y=S.materialize(id,S.wire(x));assert.equal(R.state(x),R.state(y));assert.equal(x.count,y.count);assert(S.eq(S.wire(x),S.wire(y)));}console.log('Real log roundtrip:',Object.keys(old).length,'clips');}
+console.log('PASS: same-day conflict, cross-day mastery, event dedup, offline union, skip persistence, legacy baseline & Toronto day');

@@ -1,66 +1,66 @@
 {
-  "version": "0.6.2-broad-exposure",
-  "scope": "Original user-supplied TEF NEW 1-6, TEF BEFORE 1-14, simulated STI 1-8, Premyfuture 5 zip packs. Existing verified Core 0.6.1 source units prioritized.",
-  "source_count": 1618,
-  "novel_clip_count": 5545,
-  "previous_clip_audio_units": 1194,
-  "old_existing_overlap_removed": 433,
-  "within_new_corpus_exact_duplicate_clips_removed": 348,
-  "ocr_screenshots": 1086,
-  "ocr_accepted_screenshots": 975,
-  "ocr_rejected_screenshots": 111,
-  "sources_by_group": {
-    "AUTH_NEW": {
-      "source_count": 311,
-      "source_words": 24621,
-      "new_clips": 1761,
-      "new_clip_words": 22539,
-      "ocr_sources": 195,
-      "verified_sources": 116
-    },
-    "AUTH_OLD": {
-      "source_count": 883,
-      "source_words": 32224,
-      "new_clips": 2211,
-      "new_clip_words": 27365,
-      "ocr_sources": 445,
-      "verified_sources": 438
-    },
-    "SIMULATED": {
-      "source_count": 351,
-      "source_words": 14258,
-      "new_clips": 1082,
-      "new_clip_words": 13307,
-      "ocr_sources": 262,
-      "verified_sources": 89
-    },
-    "PREMYFUTURE_PREP": {
-      "source_count": 73,
-      "source_words": 6433,
-      "new_clips": 491,
-      "new_clip_words": 6119,
-      "ocr_sources": 73,
-      "verified_sources": 0
+  "version": "0.7.0-recognition",
+  "previous_version": "0.6.6",
+  "sources_total": 1618,
+  "clips_ready": 3455,
+  "ready_prior_unchanged": 3558,
+  "recovered_new_clips": 118,
+  "recovered_source_count": 108,
+  "recovered_prior_verified": 0,
+  "recovered_ocr_candidates": 118,
+  "deferred_original_fragments": 1215,
+  "deferred_records_with_partial_recovery": 114,
+  "deferred_records_without_released_content": 1101,
+  "pending_manual_review": true,
+  "new_distinct_source_word_positions": 1501,
+  "recovered_total_source_word_positions_including_overlaps": 1501,
+  "audio_reusable_ready_same_id": 3427,
+  "audio_new_ids": 28,
+  "new_dual_normal_mp3_to_synthesize": 56,
+  "quality_statement": "v070: targeted source-level repair; original transcriptions may themselves be faulty, not audio-verified. See broad_quality_v070_audit.json.",
+  "priority_order": [
+    "AUTH_NEW",
+    "AUTH_OLD",
+    "SIMULATED",
+    "PREMYFUTURE_PREP"
+  ],
+  "ready_by_origin": {
+    "AUTH_NEW": 689,
+    "AUTH_OLD": 1713,
+    "SIMULATED": 753,
+    "PREMYFUTURE_PREP": 300
+  },
+  "new_by_origin": {
+    "AUTH_NEW": 29,
+    "AUTH_OLD": 55,
+    "SIMULATED": 26,
+    "PREMYFUTURE_PREP": 8
+  },
+  "historical_18_skipped_ids_excluded": true,
+  "browser_history_key_unchanged": false,
+  "note_on_review_counts": "PARTIALLY_RECOVERED denotes at least one released contiguous subspan from a deferred record; the remainder stays flagged and must not be treated as fully reviewed.",
+  "user_flagged_removed_from_ready": 133,
+  "user_flagged_repaired": 50,
+  "proactive_corrections": 19,
+  "corrected_clips_new": 69,
+  "prospective_flagged": 613,
+  "prospective_held": 130,
+  "unchanged_ready": 3388,
+  "training_record_source": "tef_broad_exposure_2026-10-16.json",
+  "retained_from_v064": 3388,
+  "v066_baseline": {
+    "version": "0.6.5-corpus-qa",
+    "clips_ready": 3457,
+    "ready_by_origin": {
+      "AUTH_NEW": 691,
+      "AUTH_OLD": 1713,
+      "SIMULATED": 753,
+      "PREMYFUTURE_PREP": 300
     }
   },
-  "clips_by_provenance": {
-    "PRIOR_VERIFIED": 793,
-    "OCR_CANDIDATE": 4752
-  },
-  "method": "Conservative sentence/phrase segmentation into contiguous unrewritten 3-30-word clips; exact text dedup; OCR candidates UNVERIFIED until manually reviewed. Results are not measured against full original audio or verified transcripts.",
-  "audio_files_included": 0,
-  "tts_default_profile": "female_normal + male_normal (alternating by clip)",
-  "known_limitations": [
-    "OCR may contain word errors, even when extraction is readable.",
-    "Question/option parsing for newer screenshots is heuristic; flagged candidate passages need inspection.",
-    "Number of OCR screenshot word positions is not equivalent to deduplicated full-exam word coverage.",
-    "Some short fragments from previously heard source texts may be recombined but are novel as whole utterances."
-  ],
-  "tts_default_profiles": [
-    "female_normal",
-    "male_normal"
-  ],
-  "tts_default_voice_mode": "alternate_normal",
-  "tts_default_speed": 1.0,
-  "audio_slots_expected": 11090
+  "v070_flags": 17,
+  "v070_flagged_restored": 14,
+  "v070_removed": 30,
+  "v070_new": 28,
+  "browser_history_key": "tef_broad_exposure_v070_history"
 }

@@ -1,0 +1,624 @@
+[
+  {
+    "old_ids": [
+      "BE_7b76f21512deba11"
+    ],
+    "source_id": "IMG_019dfaffbddcc4",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173015.png",
+    "old_texts": [
+      "Salut cousin comment tu vas dis-moi peux tu me confirmer la date de ton prochain concert, il faut que je le mette dans mon agenda est ce que nous devons acheter les billets sur place ou c'est possible de le faire en ligne."
+    ],
+    "reason": "截图正文；恢复句界、称呼及疑问连字符",
+    "retained_new": [
+      {
+        "id": "BE_684b03462f63f69",
+        "text": "Salut, cousin ! Comment tu vas ? Dis-moi, peux-tu me confirmer la date de ton prochain concert ? Il faut que je le mette dans mon agenda.",
+        "spans": [
+          [
+            0,
+            25
+          ]
+        ]
+      },
+      {
+        "id": "BE_cd1c1fa62b31167",
+        "text": "Est-ce que nous devons acheter les billets sur place ou c'est possible de le faire en ligne ?",
+        "spans": [
+          [
+            25,
+            43
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_c25e4a41c0ebcf1"
+    ],
+    "source_id": "IMG_0ccc9a74549a25",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 170553.png",
+    "old_texts": [
+      "Bonjour Chloé est ce que tu te rends au travail en bicyclette."
+    ],
+    "reason": "截图确认问答，恢复问句",
+    "retained_new": [
+      {
+        "id": "BE_7a6c0286ff1db0f",
+        "text": "Bonjour, Chloé. Est-ce que tu te rends au travail en bicyclette ?",
+        "spans": [
+          [
+            0,
+            12
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_324a9bfcc6e7352f"
+    ],
+    "source_id": "IMG_143d52742b6584",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 170611.png",
+    "old_texts": [
+      "Salut charlet pour le prochain week end, tu as prévu des loisirs absolument, je compte m'adonner à divers passe temps peut être visiter une galerie d'art ou assister à un concert."
+    ],
+    "reason": "截图正文；按问答分开；人名保留原转录拼写（仅大写）",
+    "retained_new": [
+      {
+        "id": "BE_c2035860a614bb9",
+        "text": "Salut, Charlet. Pour le prochain week-end, tu as prévu des loisirs ?",
+        "spans": [
+          [
+            0,
+            12
+          ]
+        ]
+      },
+      {
+        "id": "BE_c7a70be380c971b",
+        "text": "Absolument, je compte m'adonner à divers passe-temps, peut-être visiter une galerie d'art ou assister à un concert.",
+        "spans": [
+          [
+            12,
+            31
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_cfba0f9fd9e44c8e"
+    ],
+    "source_id": "IMG_5bbe8650d34112",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173256.png",
+    "old_texts": [
+      "Voilà déjà plus d'un an que clouse peter christian son travaille sur la conversion de SA ferme au standard bio."
+    ],
+    "reason": "截图原转录人名两种写法；根据同源首次称呼统一为推定拼写 Klaus Peter Christiansen；非原音验证",
+    "retained_new": [
+      {
+        "id": "BE_c7f69ee9a502147",
+        "text": "Voilà déjà plus d'un an que Klaus Peter Christiansen travaille sur la conversion de sa ferme au standard bio.",
+        "spans": [
+          [
+            108,
+            128
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_b84fe9295981835"
+    ],
+    "source_id": "IMG_5bbe8650d34112",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173256.png",
+    "old_texts": [
+      "Une double révolution pour cet agriculteur qui en a profité pour tripler la taille de son chételle."
+    ],
+    "reason": "同源邻句：农业语境 chételle → cheptel（转录规范化）",
+    "retained_new": [
+      {
+        "id": "BE_03f508c6b5eb83a",
+        "text": "Une double révolution pour cet agriculteur qui en a profité pour tripler la taille de son cheptel.",
+        "spans": [
+          [
+            128,
+            145
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_00d83e3b4836370e"
+    ],
+    "source_id": "IMG_60f42ce11fe82c",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173146.png",
+    "old_texts": [
+      "Eub, je dirais que mon 1er intérêt c'est porté quand j'ai vécu en guadeloupe euh, il y a de ça plus de 6 ans déjà j'avais que 8 ans Là Bas."
+    ],
+    "reason": "截图保留口语与数字；规范同音拼写、标点；不推断年龄或年数",
+    "retained_new": [
+      {
+        "id": "BE_079e2397e3eb702",
+        "text": "Euh, je dirais que mon premier intérêt s'est porté quand j'ai vécu en Guadeloupe, euh, il y a de ça plus de six ans déjà. J'avais que huit ans là-bas.",
+        "spans": [
+          [
+            51,
+            82
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_becc1664ba1f6e0e"
+    ],
+    "source_id": "IMG_60f42ce11fe82c",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173146.png",
+    "old_texts": [
+      "Quand et pourquoi avez vous porté un intérêt à l'interculturels?"
+    ],
+    "reason": "同源邻句：倒装、名词拼写",
+    "retained_new": [
+      {
+        "id": "BE_81e30ea9e64fad0",
+        "text": "Quand et pourquoi avez-vous porté un intérêt à l'interculturel ?",
+        "spans": [
+          [
+            41,
+            51
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_4627a8f0fbaa3448"
+    ],
+    "source_id": "IMG_60f42ce11fe82c",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173146.png",
+    "old_texts": [
+      "Qu'est-ce que l'interculturels représente pour vous dans le milieu artistique?"
+    ],
+    "reason": "同源邻句：名词拼写",
+    "retained_new": [
+      {
+        "id": "BE_ef7c92a1ee85619",
+        "text": "Qu'est-ce que l'interculturel représente pour vous dans le milieu artistique ?",
+        "spans": [
+          [
+            176,
+            186
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_7c35b4c7a426039"
+    ],
+    "source_id": "IMG_60f42ce11fe82c",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173146.png",
+    "old_texts": [
+      "C'est quelque chose qui nous qui nous intéresse c'est dans lequel on baignaït les jours."
+    ],
+    "reason": "同源转录损坏，无法确认口语原句",
+    "retained_new": [],
+    "held": "整条暂缓"
+  },
+  {
+    "old_ids": [
+      "BE_3ad15acc8e2cab72"
+    ],
+    "source_id": "IMG_60f42ce11fe82c",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173146.png",
+    "old_texts": [
+      "Moi, je trouve qu'au niveau en tout cas artistique euh."
+    ],
+    "reason": "同源发言开头残片，后文转录损坏",
+    "retained_new": [],
+    "held": "整条暂缓"
+  },
+  {
+    "old_ids": [
+      "BE_d1a8d97861621ac"
+    ],
+    "source_id": "IMG_6b8b6e87d2d1d1",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 171143.png",
+    "old_texts": [
+      "Les migrants ne sont pas responsables de la des difficultés économiques des des français dans leur ensemble."
+    ],
+    "reason": "截图本身存在 de la des / des des；为TTS移除明显重复和自我修正，不宣称逐字原音",
+    "retained_new": [
+      {
+        "id": "BE_f7912249e11c41b",
+        "text": "Les migrants ne sont pas responsables des difficultés économiques des Français dans leur ensemble.",
+        "spans": [
+          [
+            58,
+            75
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_8e126f673507eeeb"
+    ],
+    "source_id": "IMG_898adc0fb9e51a",
+    "source_file": "TEF_NEW-6.zip :: 屏幕截图 2026-10-04 173444.png",
+    "old_texts": [
+      "Marie l'exposition dont je t'avais parlé est prolongée ça te dirait d'y aller."
+    ],
+    "reason": "截图正文；句界和称呼",
+    "retained_new": [
+      {
+        "id": "BE_fb1c19ed5e3e4df",
+        "text": "Marie, l'exposition dont je t'avais parlé est prolongée. Ça te dirait d'y aller ?",
+        "spans": [
+          [
+            0,
+            13
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_5e527ee78c53df6"
+    ],
+    "source_id": "IMG_96ac7489d49cab",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173309.png",
+    "old_texts": [
+      "En fait je jamais dit que actuellement il est nous allions obtenir un droit à la vie des animaux."
+    ],
+    "reason": "截图本身转录错误 je jamais dit / il est nous allions，原音无法确认",
+    "retained_new": [],
+    "held": "整条暂缓"
+  },
+  {
+    "old_ids": [
+      "BE_e92e3152aa068f40"
+    ],
+    "source_id": "IMG_9b56911170d67c",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 170921.png",
+    "old_texts": [
+      "Pourquoi les filles, bien qu'elles soient très présentes en terminale scientifique, s'engagent - elles moins vers des métiers de science dure?"
+    ],
+    "reason": "截图为题干及四选项而非听力正文",
+    "retained_new": [],
+    "held": "整条排除，不重新配音"
+  },
+  {
+    "old_ids": [
+      "BE_48e00b29e3770abf"
+    ],
+    "source_id": "IMG_9c3a921238954d",
+    "source_file": "TEF_NEW-6.zip :: 屏幕截图 2026-10-04 173742.png",
+    "old_texts": [
+      "Et si on se faisait une soirée cinéma à la maison les chemins de la liberté réalisés par peter wehr est un véritable bijou cinématographique, c'est l'histoire vraie d'un groupe de prisonniers qui s'est évadé d'un goulax sibérien pendant la seconde guerre mondiale."
+    ],
+    "reason": "截图正文；句界、影片专名及 goulag 规范化；导演拼写按已知影片名称推定",
+    "retained_new": [
+      {
+        "id": "BE_333567d2bdfc65e",
+        "text": "Et si on se faisait une soirée cinéma à la maison ?",
+        "spans": [
+          [
+            0,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "BE_e9c38aff31fedc3",
+        "text": "Les Chemins de la liberté, réalisé par Peter Weir, est un véritable bijou cinématographique.",
+        "spans": [
+          [
+            11,
+            25
+          ]
+        ]
+      },
+      {
+        "id": "BE_32dd7baab54b6a5",
+        "text": "C'est l'histoire vraie d'un groupe de prisonniers qui s'est évadé d'un goulag sibérien pendant la Seconde Guerre mondiale.",
+        "spans": [
+          [
+            25,
+            43
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_2ac0b18a502ad98"
+    ],
+    "source_id": "IMG_a73fa96839fd1c",
+    "source_file": "TEF_NEW-2.zip :: 屏幕截图 2026-10-04 170123.png",
+    "old_texts": [
+      "J'ai de meilleurs diplômes qu'eux mais je galère."
+    ],
+    "reason": "截图确认完整句；增加自然对比停顿；无明显文字错误，因用户标记重新入库",
+    "retained_new": [
+      {
+        "id": "BE_46823394b643d06",
+        "text": "J'ai de meilleurs diplômes qu'eux, mais je galère.",
+        "spans": [
+          [
+            75,
+            83
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_9f8b341e26d70430"
+    ],
+    "source_id": "IMG_aac33765bf671b",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 171030.png",
+    "old_texts": [
+      "Il y a eu aussi l'appareil funèbre là c'est moins joyeux mais on voit bien il s'agit pas d'aller sans être bien habillé très correctement pour un enterrement dire être appareillé ou l'appareil,c'était vraiment quelque chose de beau de soigner."
+    ],
+    "reason": "截图转录；保留前半完整语流",
+    "retained_new": [
+      {
+        "id": "BE_29a8e94ebc04abc",
+        "text": "Il y a eu aussi l'appareil funèbre. Là, c'est moins joyeux, mais on voit bien, il s'agit pas d'aller sans être bien habillé, très correctement, pour un enterrement.",
+        "spans": [
+          [
+            199,
+            227
+          ]
+        ]
+      }
+    ],
+    "held": "227–240转录损坏，暂缓"
+  },
+  {
+    "old_ids": [
+      "BE_313200ec566ad3c"
+    ],
+    "source_id": "IMG_aac33765bf671b",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 171030.png",
+    "old_texts": [
+      "Oui puisque aujourd'hui j'ai décidé de venir à la radio pratiquement dans le plus simple."
+    ],
+    "reason": "同源截图：dans le plus simple 后被另一发言者打断，不能假定连续原音",
+    "retained_new": [],
+    "held": "整条暂缓"
+  },
+  {
+    "old_ids": [
+      "BE_4f35dd55f3a0bcc5"
+    ],
+    "source_id": "IMG_aac33765bf671b",
+    "source_file": "TEF_NEW-3.zip :: 屏幕截图 2026-10-04 171030.png",
+    "old_texts": [
+      "Dans le plus simple appareil donc qu'est-ce que ça vous évoque cette expression pascal, on en parle tout de suite avec jean pruvost bonjour jean."
+    ],
+    "reason": "同源截图恢复句界；开头为话轮中完整的主题回接",
+    "retained_new": [
+      {
+        "id": "BE_f4c7b1437c075e4",
+        "text": "Dans le plus simple appareil, donc. Qu'est-ce que ça vous évoque, cette expression, Pascal ? On en parle tout de suite avec Jean Pruvost. Bonjour, Jean.",
+        "spans": [
+          [
+            25,
+            50
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_51d8e1ddf5ce654"
+    ],
+    "source_id": "IMG_be30c3a6ea5b88",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173105.png",
+    "old_texts": [
+      "Pour chaque migrants qui meurt je m'en fus d'une barre de chocolat sur 3 contestataires bien limés."
+    ],
+    "reason": "截图本身严重转录损坏，后半无可靠语义",
+    "retained_new": [],
+    "held": "整条暂缓"
+  },
+  {
+    "old_ids": [
+      "BE_616fde1e1ff12ac1"
+    ],
+    "source_id": "IMG_cec676b1f173fb",
+    "source_file": "TEF_NEW-5.zip :: 屏幕截图 2026-10-04 173043.png",
+    "old_texts": [
+      "C'est un outil indispensable l'être humain n'aura pas fini de nous surprendre, j'ai hâte de voir les prochaines avancées quand je pense au temps que je prends pour envoyer un courrier électronique comparé à avant incroyable."
+    ],
+    "reason": "截图同一受访者语流；句界与口语停顿；末段为感叹结构",
+    "retained_new": [
+      {
+        "id": "BE_98c02888d855ea1",
+        "text": "C'est un outil indispensable. L'être humain n'aura pas fini de nous surprendre. J'ai hâte de voir les prochaines avancées.",
+        "spans": [
+          [
+            47,
+            66
+          ]
+        ]
+      },
+      {
+        "id": "BE_d33bbe15ee86669",
+        "text": "Quand je pense au temps que je prends pour envoyer un courrier électronique, comparé à avant, incroyable !",
+        "spans": [
+          [
+            66,
+            83
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_a99f83a62a82bdf",
+      "BE_c7d008fb1daa8d2",
+      "BE_b2cd13c64663d9e",
+      "BE_fb48e8135d1d48d"
+    ],
+    "source_id": "V061_N5_08",
+    "source_file": "Core 0.6.1 verified corpus",
+    "old_texts": [
+      "Bonjour, concernant votre demande de soumission pour vos fenêtres,",
+      "je suis disponible mercredi matin de 9 h à 10 h au lieu",
+      "de vendredi pour toute information complémentaire pour les devis. Si ça ne vous convient pas,",
+      "merci de m'envoyer un courriel, je me fais un plaisir de vous trouver une solution."
+    ],
+    "reason": "已核对原来源完整句；合并断裂四段",
+    "retained_new": [
+      {
+        "id": "BE_a986a3fbe430f8c",
+        "text": "Bonjour, concernant votre demande de soumission pour vos fenêtres, je suis disponible mercredi matin de 9 h à 10 h, au lieu de vendredi, pour toute information complémentaire pour les devis.",
+        "spans": [
+          [
+            0,
+            31
+          ]
+        ]
+      },
+      {
+        "id": "BE_725c730c7e7fe3f",
+        "text": "Si ça ne vous convient pas, merci de m'envoyer un courriel. Je me fais un plaisir de vous trouver une solution.",
+        "spans": [
+          [
+            31,
+            52
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_6d58e7f80313c74",
+      "BE_5227728be43b812",
+      "BE_5d02cf29766c248"
+    ],
+    "source_id": "V061_X3_HEAT",
+    "source_file": "Core 0.6.1 verified corpus",
+    "old_texts": [
+      "On voit un impact visible sur le comportement. Les personnes sont moins aptes à réguler leur temps,",
+      "leurs émotions ; les réactions plus extrêmes sont plus directes,",
+      "on va peut-être être un peu plus réactif vis-à-vis des autres."
+    ],
+    "reason": "已核对原来源；修复分节并追回缺失的中段",
+    "retained_new": [
+      {
+        "id": "BE_ceb091b817abfa5",
+        "text": "On voit un impact visible sur le comportement.",
+        "spans": [
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "BE_78ca07bed2f3d66",
+        "text": "Les personnes sont moins aptes à réguler leur temps, leurs émotions.",
+        "spans": [
+          [
+            8,
+            19
+          ]
+        ]
+      },
+      {
+        "id": "BE_9d67908b554a7d3",
+        "text": "Les réactions plus extrêmes sont plus directes, on a moins de filtres dans un milieu chaud.",
+        "spans": [
+          [
+            19,
+            35
+          ]
+        ]
+      },
+      {
+        "id": "BE_41f3bbc73c9381c",
+        "text": "On a une dégradation de fonctions cognitives, on va peut-être être un peu plus réactif vis-à-vis des autres.",
+        "spans": [
+          [
+            35,
+            53
+          ]
+        ]
+      }
+    ],
+    "held": null
+  },
+  {
+    "old_ids": [
+      "BE_0fd447e9454c98d",
+      "BE_6f80975915063f2"
+    ],
+    "source_id": "V061_X5_BLACKFRIDAY",
+    "source_file": "Core 0.6.1 verified corpus",
+    "old_texts": [
+      "En 2018, plus de 50 millions de transactions par carte bancaire ont été réalisées le vendredi,",
+      "soit une hausse de huit millions en un an. Rien que la journée du Black Friday,"
+    ],
+    "reason": "已核对原来源；修复错切并追回句尾",
+    "retained_new": [
+      {
+        "id": "BE_ce9a6b69fd65ee3",
+        "text": "En 2018, plus de 50 millions de transactions par carte bancaire ont été réalisées le vendredi, soit une hausse de huit millions en un an.",
+        "spans": [
+          [
+            15,
+            40
+          ]
+        ]
+      },
+      {
+        "id": "BE_19ba4dee6106fa5",
+        "text": "Rien que la journée du Black Friday, les Français dépensent environ 2,5 milliards d'euros.",
+        "spans": [
+          [
+            40,
+            55
+          ]
+        ]
+      }
+    ],
+    "held": null
+  }
+]

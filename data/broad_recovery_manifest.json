@@ -1,0 +1,2296 @@
+{
+  "version": "0.6.4",
+  "records": [
+    {
+      "id": "BE_4df5dbe37b9199b6",
+      "text": "C'est une bonne idée.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_0d9a3f949bb092",
+      "source_set": "TEF_NEW-5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 4,
+      "spans": [
+        [
+          10,
+          14
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_6af9e15a28569ab0",
+      "text": "C'est dur à dire, mais le mode de vie occidental ne me convient plus.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_1e4966875a020a",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 14,
+      "spans": [
+        [
+          50,
+          64
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_4dd613099b99ef1d",
+      "text": "N'hésitez pas, c'est gratuit pour les petits comme pour les grands.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_36ac5413c02ba3",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 11,
+      "spans": [
+        [
+          11,
+          22
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_c1517066bdfcfb87",
+      "text": "On constate en France en europe et dans d'autres pays du monde qu'il y a une désaffection pour les métiers de la science et les carrières de chercheurs ou d'ingénieurs.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_398fa5f63f8b11",
+      "source_set": "TEF_NEW-3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 30,
+      "spans": [
+        [
+          78,
+          108
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_95ce6e8bf2430242",
+      "text": "Il faut présenter cet aspect là et sans doute travailler à côté de l'école à redonner le goût des sciences et des techniques.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_398fa5f63f8b11",
+      "source_set": "TEF_NEW-3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 23,
+      "spans": [
+        [
+          252,
+          275
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_d9866b1edff6ab5e",
+      "text": "Je suis enrhumé.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_49f56d9b50d6c5",
+      "source_set": "TEF_NEW-5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          12,
+          15
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_8b87bedd8454aec1",
+      "text": "Et qu'est-ce que vous faites alors?",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_49f56d9b50d6c5",
+      "source_set": "TEF_NEW-5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          62,
+          68
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "dependent_clause_head"
+    },
+    {
+      "id": "BE_9316830f6894048a",
+      "text": "Vous êtes neurologue à l'hôpital saint joseph à Paris.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_4c339e8d5def2b",
+      "source_set": "TEF_NEW-3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 9,
+      "spans": [
+        [
+          4,
+          13
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_d561f4a1f94fe97a",
+      "text": "Alors qu'est-ce qui distingue la migraine euh d'une céphalée classique d'un mal de tête comme on dit dans le langage courant?",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_4c339e8d5def2b",
+      "source_set": "TEF_NEW-3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 21,
+      "spans": [
+        [
+          13,
+          34
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_14670c82b2695adf",
+      "text": "Et elle a tendance à être intensifiée par l'activité physique.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_4c339e8d5def2b",
+      "source_set": "TEF_NEW-3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 10,
+      "spans": [
+        [
+          98,
+          108
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_09152ad21ec56dd4",
+      "text": "En ces temps où les nouvelles sont plutôt alarmantes, en voilà une qui met du baume au coeur.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_4da239f2904184",
+      "source_set": "TEF_NEW-1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 18,
+      "spans": [
+        [
+          120,
+          138
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_e3e1dac219a1d676",
+      "text": "Ce qu'il faut, c'est travailler sur le long terme, en ayant notamment davantage de logements.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_4eaaafb0f35e2a",
+      "source_set": "TEF_NEW-1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 15,
+      "spans": [
+        [
+          101,
+          116
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_26ea912e6d381d48",
+      "text": "C'est un plat traditionnel à base de pois chiche frit, simple et délicieux.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_57dbb826099f41",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 13,
+      "spans": [
+        [
+          57,
+          70
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_3b58540ada43dbdb",
+      "text": "Je suis mitigée en fait.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_6e0404e6fab589",
+      "source_set": "TEF_NEW-6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          31,
+          36
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_5d7f2525ef5d335b",
+      "text": "C'est mon rêve.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_6e0404e6fab589",
+      "source_set": "TEF_NEW-6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          65,
+          68
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "too_short_for_context"
+    },
+    {
+      "id": "BE_abee02c3724b57b2",
+      "text": "Des campagnes de dons sont en cours sur les réseaux sociaux.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_6e31f8bea34efb",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 11,
+      "spans": [
+        [
+          65,
+          76
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_a85c7fb1e940f540",
+      "text": "Et comme pour aller plus lentement, on n'a rien trouvé de mieux, adoptons-la comme moyen de résistance à ce monde qui va toujours plus vite.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_79907391243451",
+      "source_set": "TEF_NEW-1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 25,
+      "spans": [
+        [
+          115,
+          140
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_b50ad6819987eb4d",
+      "text": "Il y a des véhicules plus lents.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_9311210e90ba6a",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 7,
+      "spans": [
+        [
+          52,
+          59
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_158cf6b023958dfc",
+      "text": "Désolé de te déranger pendant tes vacances mais j'ai besoin du dossier collins, c'est super urgent car le client me demande un rendez-vous pour après-demain.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_9826d8639253a4",
+      "source_set": "TEF_NEW-6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 25,
+      "spans": [
+        [
+          4,
+          29
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_f12bbc79ef578321",
+      "text": "La question est tendancieuse, vous voulez nous faire dire que oui, c'est le grand déclassement, que tout était mieux avant.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_a73fa96839fd1c",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 20,
+      "spans": [
+        [
+          29,
+          49
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_0e968035ce18657f",
+      "text": "J'ai besoin de ton aide sur Excel.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_b81923d3701e60",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 7,
+      "spans": [
+        [
+          10,
+          17
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_00a0d14af0565aa5",
+      "text": "Excellente idée, je n'ai jamais fait ça.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_bd83f0c789729d",
+      "source_set": "TEF_NEW-1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 7,
+      "spans": [
+        [
+          22,
+          29
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_fd1646645da2041e",
+      "text": "Cependant il est également essentiel pour les employeurs de reconnaître les besoins individuels de leurs employés et de mettre en place des politiques qui favorisent le bien être et la productivité.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_bf986c8003c0cb",
+      "source_set": "TEF_NEW-6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 31,
+      "spans": [
+        [
+          277,
+          308
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_ba2e043916f78c48",
+      "text": "Donc c'est une bonne idée.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_d034a0ab0f585a",
+      "source_set": "TEF_NEW-6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          44,
+          49
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_5e9bb143e8b54ee3",
+      "text": "Et elle vient nous alerter à la fois sur la situation et sur le désir que nous avons d'entrer en rapport avec cette situation d'une certaine manière avec certaines tonalités.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_d7a227335a7d67",
+      "source_set": "TEF_NEW-4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 30,
+      "spans": [
+        [
+          131,
+          161
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_1fea7c7e6cf2b0df",
+      "text": "On sous-estime, avant d'être ici, toute la démarche.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_df992780d8a215",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 8,
+      "spans": [
+        [
+          207,
+          215
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_without_reliable_subclause"
+    },
+    {
+      "id": "BE_d4294a0f5093e232",
+      "text": "Et pour cela, il faut pouvoir commencer des travaux, sans savoir où ils nous conduisent.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_dfaeea8d44a5fa",
+      "source_set": "TEF_NEW-1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 15,
+      "spans": [
+        [
+          135,
+          150
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_575de9d2b4f7d68a",
+      "text": "Malgré tout, Martial garde espoir.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_f6c5bf9217d6f6",
+      "source_set": "TEF_NEW-2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          68,
+          73
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_7a7bdf336679acbb",
+      "text": "La DNSR indique également que l'application de la procédure de suspension et de retrait du permis de conduire entraine des répercussions négatives sur la vie professionnelle et sociale des conducteurs ayant commis des infractions sans gravité.",
+      "origin_group": "AUTH_NEW",
+      "source_id": "IMG_f8e02afa91e816",
+      "source_set": "TEF_NEW-1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 36,
+      "spans": [
+        [
+          56,
+          92
+        ]
+      ],
+      "rank": 0,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_2cd04f344f9301e9",
+      "text": "Je suis traducteur.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_00bf6b0fdcafbe",
+      "source_set": "TEF_BEFORE_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          0,
+          3
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "too_short_for_context"
+    },
+    {
+      "id": "BE_9c568ba45e9a49ac",
+      "text": "Je vous assure qu'aucun dico électronique ne m'a donné des réponses aussi précises que le gros dictionnaire papier.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_00bf6b0fdcafbe",
+      "source_set": "TEF_BEFORE_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 18,
+      "spans": [
+        [
+          3,
+          21
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_a464fb92a0598295",
+      "text": "On peut l'allumer?",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_096587f3fd5c0d",
+      "source_set": "TEF_BEFORE_14",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          189,
+          192
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "too_short_for_context"
+    },
+    {
+      "id": "BE_509e8ec79641036b",
+      "text": "Vous êtes prêts?",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_1c1c2613056522",
+      "source_set": "TEF_BEFORE_9",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          7,
+          10
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "too_short_for_context"
+    },
+    {
+      "id": "BE_2cb3d163f781bcbe",
+      "text": "En cas d'urgence, faites le 15.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_1d347b1cc3e8b2",
+      "source_set": "TEF_BEFORE_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          34,
+          40
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_ba2798d14f45b6ec",
+      "text": "Mes amis m'attendent à la gare.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_25de92aa3b6e41",
+      "source_set": "TEF_BEFORE_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_5866c499333ae28e",
+      "text": "J'attends votre réponse.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_281c1e51f36515",
+      "source_set": "TEF_BEFORE_12",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          28,
+          31
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "too_short_for_context"
+    },
+    {
+      "id": "BE_86b0670896f9d0fa",
+      "text": "C'est une erreur d'avoir fait ça.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_295b11e7c25470",
+      "source_set": "TEF_BEFORE_14",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_5e332a06b0900dab",
+      "text": "J'aime les pulls bleu-marine.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_2dcd96c9657ef8",
+      "source_set": "TEF_BEFORE_8",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 4,
+      "spans": [
+        [
+          22,
+          26
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_264b1d9a3eac8d6b",
+      "text": "Qui fera ce bilan de connaissances, cette appréciation du candidat?",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_2e210b7bc4241a",
+      "source_set": "TEF_BEFORE_3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 10,
+      "spans": [
+        [
+          46,
+          56
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "dependent_clause_head"
+    },
+    {
+      "id": "BE_7e7c26fcfa44c8b7",
+      "text": "Fais leur des bises pour moi.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_352508c1834985",
+      "source_set": "TEF_BEFORE_2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          45,
+          51
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_2430417693b39bc9",
+      "text": "C'est bien dommage.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_379139f824221f",
+      "source_set": "TEF_BEFORE_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 3,
+      "spans": [
+        [
+          6,
+          9
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "too_short_for_context"
+    },
+    {
+      "id": "BE_03a834c678111e9d",
+      "text": "Je travaille beaucoup, comme ça, je ne suis pas tentée de consommer plus.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_3cdf697e77b644",
+      "source_set": "TEF_BEFORE_14",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 13,
+      "spans": [
+        [
+          28,
+          41
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_c98f7cc0af88d6bd",
+      "text": "C'est un autre problème.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_3d08ea98cb9e14",
+      "source_set": "TEF_BEFORE_1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 4,
+      "spans": [
+        [
+          33,
+          37
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_5d41b55376834698",
+      "text": "Les producteurs de betteraves voient rouge.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_3dd1a4ee566acd",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_f07db38d4e092433",
+      "text": "Nous vous prions de bien vouloir nous excuser.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_3f86de53e865e4",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 8,
+      "spans": [
+        [
+          65,
+          73
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_30bd337b6e4bb3d4",
+      "text": "Mais pour les spécialistes, c'est insuffisant, hein.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_42fe61d180da18",
+      "source_set": "TEF_BEFORE_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 7,
+      "spans": [
+        [
+          16,
+          23
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_0d9ba4242b864272",
+      "text": "Il y a vraiment de quoi perdre l'appétit.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_460022afa1927d",
+      "source_set": "TEF_BEFORE_3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 8,
+      "spans": [
+        [
+          92,
+          100
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_b65168088ea0d4cb",
+      "text": "Sur les murs de sa villa il y a quand même des tableaux qu'il peint essentiellement les jours de tempête où le bateau ne peut pas sortir du tout.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_57049f0d80f405",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 29,
+      "spans": [
+        [
+          128,
+          157
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_213d0241c56b9d45",
+      "text": "C'était quand même mon meilleur ami.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_5afedd1f406677",
+      "source_set": "TEF_BEFORE_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          20,
+          26
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_8ea243fd0173f17c",
+      "text": "Ainsi, la société sera moins violente.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_5c531b30e44c62",
+      "source_set": "TEF_BEFORE_9",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          24,
+          30
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_52821908c4e20afa",
+      "text": "Les violences, les assassinats, les viols, les drogues, tout ça, ce n'est pas rien.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_64518411236384",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 14,
+      "spans": [
+        [
+          19,
+          33
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_6f8d03cf773c75c5",
+      "text": "Merci de me contacter rapidement pour me dire ce qu'il en est.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_72e0755f40a5cf",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 12,
+      "spans": [
+        [
+          25,
+          37
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_297aa78635af88f4",
+      "text": "La France est l'un des premiers pays à avoir signé le traité sur la suppression des mines antipersonnelles qui ont déja tué plus d'un million de personnes dans le monde.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_755c4309430763",
+      "source_set": "TEF_BEFORE_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 30,
+      "spans": [
+        [
+          0,
+          30
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_8f47046bb030195a",
+      "text": "J'aime bien faire la grasse matinée.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_75770f55522951",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          64,
+          70
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_e353977586fe892d",
+      "text": "Je vous souhaite une excellente journée et j'espère à bientôt.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_7b23039e345af3",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 10,
+      "spans": [
+        [
+          52,
+          62
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_40b8b50cef473166",
+      "text": "Vous savez, à mon âge, on n'entend plus très bien.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_80aaf4449d9bd0",
+      "source_set": "TEF_BEFORE_9",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 10,
+      "spans": [
+        [
+          196,
+          206
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_627703a8fbc51596",
+      "text": "N'hésitez pas à le goûter au petit stand de dégustation et à profiter de l'offre spéciale du jour, trois saucissons pur porc de l'Aveyron pour le prix de deux.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_86148a8c33c20f",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 29,
+      "spans": [
+        [
+          15,
+          44
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_55857764f65128ed",
+      "text": "Mais mieux vaut tard que jamais.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_8f9747d9b5e049",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          39,
+          45
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_a8e919cd992b6453",
+      "text": "La France retarde les indispensables réformes.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_9151c5f3acff15",
+      "source_set": "TEF_BEFORE_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          22,
+          28
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_f86a411164ed2194",
+      "text": "Mes parents ont pris mes amis pour des loubards, comme ça, sans les connaître: je ne supporte pas.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_94a58934207706",
+      "source_set": "TEF_BEFORE_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 18,
+      "spans": [
+        [
+          0,
+          18
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_b55e9981ff87983f",
+      "text": "Depuis quelques mois, il paraît que les affaires vont un peu mieux pour la société, mais ça n'a rien changé.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_96a819ef41c9da",
+      "source_set": "TEF_BEFORE_14",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 20,
+      "spans": [
+        [
+          10,
+          30
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_d5b4d06e9ce009d6",
+      "text": "Qui peut prétendre qu'une société de super diplômés n'aurait pas, elle aussi, sa masse de chômeurs?",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_9bd988800d1e76",
+      "source_set": "TEF_BEFORE_14",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 16,
+      "spans": [
+        [
+          245,
+          261
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "dependent_clause_head"
+    },
+    {
+      "id": "BE_bf1f395a8f78c529",
+      "text": "15% des salariés et des chômeurs ont profité de cet avantage.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_9df3dcc4f1225a",
+      "source_set": "TEF_BEFORE_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 11,
+      "spans": [
+        [
+          39,
+          50
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_8e478131e42c0dba",
+      "text": "Même chez moi, je ne me sens pas en sécurité et pourtant j'ai une porte blindée et un digicode.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_9e8c986a2fcee6",
+      "source_set": "TEF_BEFORE_1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 19,
+      "spans": [
+        [
+          30,
+          49
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_b6d937ace05f0f23",
+      "text": "Tu l'allumes, s'il te plaît?",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_ac97caf8dfe68a",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          119,
+          124
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_d26ffb6cdd01f095",
+      "text": "Eh bien moi, je suis d'accord avec l'amitié, mais il faut penser aussi à l'amour et au travail.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_b37a92f7d9e2bb",
+      "source_set": "TEF_BEFORE_12",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 18,
+      "spans": [
+        [
+          0,
+          18
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_a32f7bd5f4ce8af7",
+      "text": "J'étais toujours dans un petit village.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_bcc29bab167f4f",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          8,
+          14
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_be9edfc68dd35307",
+      "text": "J'aime bien les bois.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_bdd0ad40169e28",
+      "source_set": "TEF_BEFORE_3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 4,
+      "spans": [
+        [
+          0,
+          4
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_c9d90f068495ff67",
+      "text": "J'aimerais faire quelque chose de spécial.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_c1401e7615e698",
+      "source_set": "TEF_BEFORE_2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          89,
+          95
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_ed66604faca848b2",
+      "text": "Je vous téléphone pour vous dire que je suis d'accord.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_c2f59b9f4ea841",
+      "source_set": "TEF_BEFORE_2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 10,
+      "spans": [
+        [
+          6,
+          16
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_d276881c9b21d30b",
+      "text": "Les pompiers, ces hommes, ces héros, c'est ce soir à 21h sur France 2.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_c35da7184b5582",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 14,
+      "spans": [
+        [
+          118,
+          132
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_3430253c6aefd02a",
+      "text": "Ça vaut bien le détour.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_c42e075b1c93b2",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          36,
+          41
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_106f56a96c6fe3e9",
+      "text": "Ces chaises, mets-les dans ce couloir.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_c679fece651917",
+      "source_set": "TEF_BEFORE_9",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_6fb289bdbdc4c2eb",
+      "text": "Mais son mari l'aime beaucoup.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_cbc083c81e7dbb",
+      "source_set": "TEF_BEFORE_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          119,
+          124
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_bbd42692a9de9a7e",
+      "text": "La grève des éboueurs continue.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_d3d718996afefa",
+      "source_set": "TEF_BEFORE_2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          9,
+          14
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_a2f4fdf10ef54b86",
+      "text": "Un ami veut acheter une maison.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_da9c359af948de",
+      "source_set": "TEF_BEFORE_10",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_7fc1c408a280ab25",
+      "text": "En quelque sorte, c'est lui qui représente toutes les victimes de la guerre.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_de061b8ba87973",
+      "source_set": "TEF_BEFORE_3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 13,
+      "spans": [
+        [
+          206,
+          219
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_18683b4c74d7f661",
+      "text": "Il a rendez-vous avec Jacques jeudi.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_e003720788efe1",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_8af08273cbc7fcf5",
+      "text": "La question ne se pose pas.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_e1df896c54d766",
+      "source_set": "TEF_BEFORE_9",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_72eb3b10cdedab30",
+      "text": "C'est une occasion unique pour offrir un joli bijou à un prix intéressant.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_e8ac963de347ee",
+      "source_set": "TEF_BEFORE_11",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 13,
+      "spans": [
+        [
+          41,
+          54
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_5c6fd2215bb3c46f",
+      "text": "Regarde, le soleil se lève.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_e9c204196c815d",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          0,
+          5
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_9fd6d5da4a0f9b01",
+      "text": "Il faut que les enfants aient conscience du danger mais on ne peut pas toujours les avoir à l'œil.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_f3472a28503c15",
+      "source_set": "TEF_BEFORE_13",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 19,
+      "spans": [
+        [
+          26,
+          45
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_245ba509d7497a01",
+      "text": "Emilie vient de cacher sa tirelire.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_f6fbc8f71e597e",
+      "source_set": "TEF_BEFORE_9",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_d5bf98c093bec012",
+      "text": "Tout de suite; j'ai été très dur avec elle, mais il fallait que je sois le maitre; il ne faut pas oublier que c'est un animal, et un animal, on doit le contrôler.",
+      "origin_group": "AUTH_OLD",
+      "source_id": "IMG_fb7acc2920c495",
+      "source_set": "TEF_BEFORE_8",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 33,
+      "spans": [
+        [
+          18,
+          51
+        ]
+      ],
+      "rank": 1,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "long_ambiguous_end",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_0881268ca8e05e6e",
+      "text": "Cette largeur est aussi indispensable pour le demi-tour complet d'un fauteuil roulant.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_16f2a363739cb5",
+      "source_set": "TEF_STI_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 12,
+      "spans": [
+        [
+          92,
+          104
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_390396b24d2a83f1",
+      "text": "Bien que beaucoup de gens méprisent la voyance, moi, j'y crois.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_218c3ea1ade52f",
+      "source_set": "TEF_STI_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 11,
+      "spans": [
+        [
+          45,
+          56
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_7e3184dd58cb7fef",
+      "text": "Ce sont des gens très dangereux.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_2b2993b5028af1",
+      "source_set": "TEF_STI_2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          13,
+          19
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unresolved_lowercase_after_stop"
+    },
+    {
+      "id": "BE_71dbd5b481687fd7",
+      "text": "Nous travaillons également à la création d'un réseau d'entreprises en Chine qui aura pour vocation de se constituer en groupement pour répondre à des appels d'offre ou saisir des opportunités du marché.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_3c4cf7d100ae0e",
+      "source_set": "TEF_STI_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 32,
+      "spans": [
+        [
+          123,
+          155
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_1d821769404562e2",
+      "text": "Mais vous, faites attention et soyez plus prudent, c'est dangereux quand on est trop pressé.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_406b726266287f",
+      "source_set": "TEF_STI_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 15,
+      "spans": [
+        [
+          306,
+          321
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_56bd5bfa6948d667",
+      "text": "L'histoire se passe en 1789.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_40b65271050f57",
+      "source_set": "TEF_STI_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          0,
+          5
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_e6a2961090e63bdf",
+      "text": "C'est ce qui avait du sens pour ma mère, et c'est ce qu'elle nous a transmis.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_42bafeb0b0f64a",
+      "source_set": "TEF_STI_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 16,
+      "spans": [
+        [
+          188,
+          204
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_6035be17f0686005",
+      "text": "Cela va très loin parfois.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_43391fe861415c",
+      "source_set": "TEF_STI_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          110,
+          115
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_28136da8b53849c0",
+      "text": "Nous vous rappelons que tous les athlètes participant aux stages nationaux Equipe de France sont tenus d'informer le médecin fédéral de toute pathologie relative à la pratique de notre sport.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_462789852e40ae",
+      "source_set": "TEF_STI_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 30,
+      "spans": [
+        [
+          0,
+          30
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_e35a7b3b30897f6f",
+      "text": "Je n'en veux que douze, pas plus.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_4a595f0871be09",
+      "source_set": "TEF_STI_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 7,
+      "spans": [
+        [
+          20,
+          27
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_627c926d7d36529f",
+      "text": "Ce contrat peut être rompu plus facilement pendant les deux premières années moyennant une indemnité de 8% à verser au salarié et une contribution spéciale de 2% à l'Assédic.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_4dd2eb89df9b74",
+      "source_set": "TEF_STI_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 29,
+      "spans": [
+        [
+          18,
+          47
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_09f0177b924fc006",
+      "text": "C'est un animal très intelligent qui possède un bec assez long appelé rostre, avec 80 à 100 dents, toutes semblables.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_5c6579d2ca15d7",
+      "source_set": "TEF_STI_1",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 20,
+      "spans": [
+        [
+          174,
+          194
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_381c32d3b3d43920",
+      "text": "C'est ainsi qu'a été lancé en 1996 l'association Club Le Boulanger qui a pour but la promotion du “pain de tradition française” et propose notamment des programmes de formation en partenariat avec l'Institut national de la boulangerie-pâtisserie (INBP).",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_60ead8573b4d63",
+      "source_set": "TEF_STI_8",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 38,
+      "spans": [
+        [
+          87,
+          125
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_9aa3c0315be9cdcc",
+      "text": "On aimerait vous connaître un peu plus.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_776841e00ff875",
+      "source_set": "TEF_STI_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 7,
+      "spans": [
+        [
+          10,
+          17
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_3cdeb8d646fa6732",
+      "text": "D'après moi, on peut libérer les prisonniers vieux ou gravement malades, parce qu'ils n'ont plus la capacité de commettre un autre crime, ils ne sont plus dangereux pour le public.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_8642c92c5c2fad",
+      "source_set": "TEF_STI_2",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 30,
+      "spans": [
+        [
+          0,
+          30
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "multiple_clauses_no_reliable_boundaries"
+    },
+    {
+      "id": "BE_78c55a23973fc5d5",
+      "text": "Si cela t'intéresse, rappelle-moi vite.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_8e053e1e4640b6",
+      "source_set": "TEF_STI_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          15,
+          20
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_e35fc45f51958353",
+      "text": "Que ceux qui sont contre les 35 heures réfléchissent un peu.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_a1808c5264774a",
+      "source_set": "TEF_STI_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 11,
+      "spans": [
+        [
+          49,
+          60
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_27d45d7a60c8cc32",
+      "text": "Nous sommes tous à vos ordres.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_ab29ebbff344ba",
+      "source_set": "TEF_STI_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          0,
+          6
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_b34c38e6c4a3ef6a",
+      "text": "S'appuyant sur une récente étude épidémiologique menée en Suède, ces experts montrent que l'utilisation des téléphones mobiles peut provoquer une tumeur bénigne du nerf acoustique.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_ab82cb915a5a39",
+      "source_set": "TEF_STI_4",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 25,
+      "spans": [
+        [
+          0,
+          25
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_10aa38afb48b5fc3",
+      "text": "Pour moi les 35 heures sont loin d'être un progrès.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_b7b9d6c6854990",
+      "source_set": "TEF_STI_7",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 10,
+      "spans": [
+        [
+          41,
+          51
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_2ea155edf5cf1896",
+      "text": "C'était un cadeau de maman.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_c06d0a7c13e88e",
+      "source_set": "TEF_STI_8",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 5,
+      "spans": [
+        [
+          47,
+          52
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_bd2c193dfea08cf3",
+      "text": "Comme je suis heureuse.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_c06d0a7c13e88e",
+      "source_set": "TEF_STI_8",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 4,
+      "spans": [
+        [
+          87,
+          91
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_fac1208593be43f5",
+      "text": "Mais on pourrait parfois, malheureusement, rencontrer des charlatans qui se prétendent voyants, il faut donc faire attention.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_d8831ba1d6f096",
+      "source_set": "TEF_STI_5",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 17,
+      "spans": [
+        [
+          41,
+          58
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_33046c77a9bf1b83",
+      "text": "Non, je ne peux pas vivre sans mon ordi.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_d88a466da95396",
+      "source_set": "TEF_STI_8",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 9,
+      "spans": [
+        [
+          21,
+          30
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_0d6e1cf2fe198542",
+      "text": "Je vais à la piscine régulièrement depuis deux ans, je me sens bien en forme.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_e2c84d4e466d5a",
+      "source_set": "TEF_STI_6",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 15,
+      "spans": [
+        [
+          54,
+          69
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "missing_sentence_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_6a537ddc811e6fb4",
+      "text": "Je répète: le petit Damien attend ses parents à la Caisse.",
+      "origin_group": "SIMULATED",
+      "source_id": "IMG_e7807cb497643e",
+      "source_set": "TEF_STI_3",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 11,
+      "spans": [
+        [
+          11,
+          22
+        ]
+      ],
+      "rank": 2,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_98c01c60ee265e60",
+      "text": "Et puis, c'est tellement agréable de pouvoir rester dehors tard le soir en été sans allumer l'électricité.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_05d641e1227a50",
+      "source_set": "观点题",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 17,
+      "spans": [
+        [
+          51,
+          68
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_e30de79bbbdd04ab",
+      "text": "L'idée de BonheurPro part d'un constat.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_8c25adb13faf78",
+      "source_set": "长对话",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 6,
+      "spans": [
+        [
+          33,
+          39
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "fragment_without_predicate"
+    },
+    {
+      "id": "BE_96f1a823a827fd3e",
+      "text": "De plus en plus d'entreprises nous contactent directement pour faire appel à nos services car la qualité de vie au travail constitue un enjeu majeur pour leurs salariés.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_8c25adb13faf78",
+      "source_set": "长对话",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 28,
+      "spans": [
+        [
+          105,
+          133
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_41c423f9b33229d6",
+      "text": "Une belle marque, un beau bureau, un bon salaire, cela ne suffit plus.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_8c25adb13faf78",
+      "source_set": "长对话",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 13,
+      "spans": [
+        [
+          209,
+          222
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "unfinished_trailing_word"
+    },
+    {
+      "id": "BE_3a2219b949630071",
+      "text": "Les entreprises font donc appel à nous pour garantir l'attractivité de leur structure et ainsi pouvoir recruter et conserver les talents en garantissant un cadre de vie agréable dans une logique de développement.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_8c25adb13faf78",
+      "source_set": "长对话",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 33,
+      "spans": [
+        [
+          247,
+          280
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_recovery_v064",
+      "review_origin_reason": "long_run_without_internal_punctuation"
+    },
+    {
+      "id": "BE_17da363723df74c0",
+      "text": "Tu pourrais me rappeler, parce qu'on a besoin de savoir quel prix on peut mettre dans l'appareil photo?",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_b61f5a3035e15b",
+      "source_set": "其他",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 18,
+      "spans": [
+        [
+          26,
+          44
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_4df102a02b848ea2",
+      "text": "Mais la politique du bas prix n'est en aucun cas vouée à devenir le circuit dominant.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_f53e84b870835c",
+      "source_set": "长对话",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 16,
+      "spans": [
+        [
+          325,
+          341
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    },
+    {
+      "id": "BE_56ef466305b22caf",
+      "text": "Nous vous remercions de votre compréhension et nous vous souhaitons une très bonne visite du parc.",
+      "origin_group": "PREMYFUTURE_PREP",
+      "source_id": "IMG_f5f012a791427f",
+      "source_set": "场景广播",
+      "ocr_status": "OCR_CANDIDATE",
+      "word_count": 16,
+      "spans": [
+        [
+          109,
+          125
+        ]
+      ],
+      "rank": 3,
+      "quality_status": "READY",
+      "quality_method": "context_edge_punctuation_restoration_v064",
+      "review_origin_reason": "screenshot_edge_no_terminator",
+      "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    }
+  ]
+}

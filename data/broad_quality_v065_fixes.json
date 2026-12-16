@@ -1,0 +1,692 @@
+[
+  {
+    "old_id": "BE_b97550459463b52",
+    "new_id": "BE_8472d4bdecc3fef0",
+    "old_text": "Je propose que vous vous répartissiez les clients par zone géographique.et que vous contactiez tout le monde aujourd'hui.",
+    "corrected_text": "Je propose que vous vous répartissiez les clients par zone géographique et que vous contactiez tout le monde aujourd'hui.",
+    "source_id": "IMG_05346fa9a0d67e",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_983d7fcccf7a3ca",
+    "new_id": "BE_df81a70a3ab98aa8",
+    "old_text": "AIl6, c'est encore monsieur Traoré concernant la livraison d'une machine à laver Midéa rue Comoé.",
+    "corrected_text": "Allô, c'est encore Monsieur Traoré, concernant la livraison d'une machine à laver Midéa, rue Comoé.",
+    "source_id": "IMG_22774db811f890",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_b6c529708c176509",
+    "new_id": "BE_dcd9dc30ad26bb92",
+    "old_text": "Invité: Bonjour Zoé, Le mot « fransaskois » désigne les francophones de la Saskatchewan, soit environ 1,5 % de la population de cette province.",
+    "corrected_text": "Bonjour Zoé. Le mot « fransaskois » désigne les francophones de la Saskatchewan, soit environ 1,5 % de la population de cette province.",
+    "source_id": "IMG_37a4d87c5dabd8",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_013b1f538a49d6e",
+    "new_id": "BE_500f5b5065b4db0f",
+    "old_text": "Salut judith qu'est-ce qu'il y a tu n'as pas l'air en forme.",
+    "corrected_text": "Salut Judith, qu'est-ce qu'il y a ? Tu n'as pas l'air en forme.",
+    "source_id": "IMG_49f56d9b50d6c5",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_63224eb805daadd9",
+    "new_id": "BE_7cb8f00b3a7726ec",
+    "old_text": "Derrière un simple achat, il y a de la matière première, de ‘eau, du transport, c'est-à-dire une empreinte écologique invisible.",
+    "corrected_text": "Derrière un simple achat, il y a de la matière première, de l'eau, du transport, c'est-à-dire une empreinte écologique invisible.",
+    "source_id": "IMG_4da239f2904184",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_7ee2749e9e204581",
+    "new_id": "BE_5351f782c6313c72",
+    "old_text": "Vous incitez vos compatriotes à simpliquer dans des associations.",
+    "corrected_text": "Vous incitez vos compatriotes à s'impliquer dans des associations.",
+    "source_id": "IMG_65bd1aa86126c9",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_a02e2249e5338a29",
+    "new_id": "BE_f830544359ec849d",
+    "old_text": "Invité: En Afrique, nous avons grandi selon le principe français, à savoir « va à l'école, fais tout pour avoir de bonnes notes, et après tu sors et tu as un bon boulot. » Naturellement,on pense qu'ici au Québec c'est le même fonctionnement.",
+    "corrected_text": "En Afrique, nous avons grandi selon le principe français, à savoir « va à l'école, fais tout pour avoir de bonnes notes, et après tu sors et tu as un bon boulot. » Naturellement,on pense qu'ici au Québec c'est le même fonctionnement.",
+    "source_id": "IMG_65bd1aa86126c9",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_b4f5b680acf90ad4",
+    "new_id": "BE_7eff16bc0debc25a",
+    "old_text": "Aux Pays-Bas.lorganisation environnementale Defensie a remis jeudi une lettre à 29 entreprises néerlandaises, considérées par l'ONG comme des grands pollueurs.",
+    "corrected_text": "Aux Pays-Bas, l'organisation environnementale Defensie a remis jeudi une lettre à 29 entreprises néerlandaises, considérées par l'ONG comme des grands pollueurs.",
+    "source_id": "IMG_73ab55e8e7d401",
+    "methods": [
+      "glued_period"
+    ]
+  },
+  {
+    "old_id": "BE_511163b43f98c79",
+    "new_id": "BE_98fcbff7bcb5857c",
+    "old_text": "Salut lila c'est Marie mes parents partent en week end vendredi soir.",
+    "corrected_text": "Salut Lila, c'est Marie. Mes parents partent en week-end vendredi soir.",
+    "source_id": "IMG_8f8e3c605b4645",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_7e4100c099ed215f",
+    "new_id": "BE_cd975f762cd8de3f",
+    "old_text": "Oui.bonjour ici amélie dubois de l'académie des arts du Sénégal.",
+    "corrected_text": "Oui, bonjour, ici Amélie Dubois de l'Académie des arts du Sénégal.",
+    "source_id": "IMG_af071779eddc8b",
+    "methods": [
+      "glued_period"
+    ]
+  },
+  {
+    "old_id": "BE_8291be8a9d8dc7be",
+    "new_id": "BE_2db62b96bb68f3b1",
+    "old_text": "Hydro-Québec a requ le feu vert pour un projet qui fournira 20 % d'électricité verte à la ville de New-York aux États- Unis.",
+    "corrected_text": "Hydro-Québec a reçu le feu vert pour un projet qui fournira 20 % d'électricité verte à la ville de New York, aux États-Unis.",
+    "source_id": "IMG_b5383d921294df",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_7fb5bb524f51bfc0",
+    "new_id": "BE_be50fde7d9f4084b",
+    "old_text": "Invité: La problématique ici, c'est qu'on conseille aux jeunes d'aller vers les sciences très appliquées.",
+    "corrected_text": "La problématique ici, c'est qu'on conseille aux jeunes d'aller vers les sciences très appliquées.",
+    "source_id": "IMG_dfaeea8d44a5fa",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_e2aa23725251291b",
+    "new_id": "BE_084802a345498aab",
+    "old_text": "AII6 Laura, c'est Farida.",
+    "corrected_text": "Allô Laura, c'est Farida.",
+    "source_id": "IMG_084c05485a5b31",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_c15b92ce7eaca0a3",
+    "new_id": "BE_1a5b8ccd23092dfc",
+    "old_text": "Nicole Notat: Je n'ai pas souffert d'être femme dans mon itinéraire, jusqu'au moment où on a proposé ma candidature à la tête de la CFDT.",
+    "corrected_text": "Je n'ai pas souffert d'être femme dans mon itinéraire, jusqu'au moment où on a proposé ma candidature à la tête de la CFDT.",
+    "source_id": "IMG_0876574f99553f",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_51b0f1f3a5e0bb61",
+    "new_id": "BE_44f9646b60fa72dc",
+    "old_text": "Nicole Notat: Oui, même si tout le monde s'imagine le contraire.",
+    "corrected_text": "Oui, même si tout le monde s'imagine le contraire.",
+    "source_id": "IMG_0876574f99553f",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_0868005c9991cc31",
+    "new_id": "BE_a63cb0644aaa0c6e",
+    "old_text": "Nicole Notat: Je ne sais pas si elles hésitent.",
+    "corrected_text": "Je ne sais pas si elles hésitent.",
+    "source_id": "IMG_0876574f99553f",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_35ed8a4d689134a8",
+    "new_id": "BE_1383530e83383c03",
+    "old_text": "Nicole Nota: Je diraïs oui.",
+    "corrected_text": "Je dirais oui.",
+    "source_id": "IMG_0876574f99553f",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_23f49d4289d0bad",
+    "new_id": "BE_3f1847356fff62dd",
+    "old_text": "1 ne peut pas dire son nom mais il répète toujours maman.",
+    "corrected_text": "Il ne peut pas dire son nom, mais il répète toujours « maman ».",
+    "source_id": "IMG_08950064cc89fa",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_b5c15336bd980aae",
+    "new_id": "BE_73a16ce8b434a0d1",
+    "old_text": "Personne I: Depuis mon enfance, jadore les animaux.",
+    "corrected_text": "Depuis mon enfance, j'adore les animaux.",
+    "source_id": "IMG_09f503a1ad4cb1",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_255ab46c8940b0f6",
+    "new_id": "BE_9146c5e4956d716a",
+    "old_text": "J'ai troi chats chez moi.",
+    "corrected_text": "J'ai trois chats chez moi.",
+    "source_id": "IMG_110c5c1050ab02",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_73415a405365564c",
+    "new_id": "BE_64e306fb4561cc59",
+    "old_text": "Et tou es soirs, après mes devois, j'aime bien le promener.",
+    "corrected_text": "Et tous les soirs, après mes devoirs, j'aime bien le promener.",
+    "source_id": "IMG_110c5c1050ab02",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_f2115ce7e9848302",
+    "new_id": "BE_ceeb8c0035512e72",
+    "old_text": "Tu vas te brancher sur Internet rt tu verras tout.",
+    "corrected_text": "Tu vas te brancher sur Internet et tu verras tout.",
+    "source_id": "IMG_14018571eea16a",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_2714417717498187",
+    "new_id": "BE_2b03606907de82a7",
+    "old_text": "Bonjour, Monaieur, je peix vous aider?",
+    "corrected_text": "Bonjour, monsieur, je peux vous aider ?",
+    "source_id": "IMG_1d5b5ddf82185d",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_d4724f0f98ee135a",
+    "new_id": "BE_4e2689c15d1972b0",
+    "old_text": "II lisait le journal, bricolait dans son garage, regardait la télé.",
+    "corrected_text": "Il lisait le journal, bricolait dans son garage, regardait la télé.",
+    "source_id": "IMG_23d14eda023dd2",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_5343a626048c82a7",
+    "new_id": "BE_8ac53bf54b1d2549",
+    "old_text": "Qu''en est-il Jean-Pierre?",
+    "corrected_text": "Qu'en est-il, Jean-Pierre ?",
+    "source_id": "IMG_26406c4b50e666",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_a7fe91fe9efcccce",
+    "new_id": "BE_0a3c4187d9cc69d3",
+    "old_text": "Jl s'ajoute à l'examen de langue, qui lui est obligatoire.",
+    "corrected_text": "Il s'ajoute à l'examen de langue, qui lui est obligatoire.",
+    "source_id": "IMG_2e210b7bc4241a",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_b7126763c6e2470b",
+    "new_id": "BE_02eec681ed92ba0e",
+    "old_text": "11 emploie des mots durs et parfois choquants.",
+    "corrected_text": "Il emploie des mots durs et parfois choquants.",
+    "source_id": "IMG_4950bf1baf1ea9",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_029457cb4e646e7f",
+    "new_id": "BE_667524e30ae0b21a",
+    "old_text": "Tu m'as quitté Françoise.",
+    "corrected_text": "Tu m'as quitté, Françoise.",
+    "source_id": "IMG_5afedd1f406677",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_263df34da399ba36",
+    "new_id": "BE_2b090b40f4053800",
+    "old_text": "Interviewé: C'est qui m'a frappé le plus, c'est l'espace.",
+    "corrected_text": "Ce qui m'a frappé le plus, c'est l'espace.",
+    "source_id": "IMG_6c11b8df02406a",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_23b695ff6b51e96e",
+    "new_id": "BE_f42c4cadf1d3c473",
+    "old_text": "Interviewé: Alors les français, moi je les trouve en général assez accueillants.",
+    "corrected_text": "Alors les Français, moi, je les trouve en général assez accueillants.",
+    "source_id": "IMG_6c11b8df02406a",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_b2dab3403ff9772",
+    "new_id": "BE_74ad90b879743e7a",
+    "old_text": "II faut dire que Didier Drogba était la star de l'équipe marseillaise.",
+    "corrected_text": "Il faut dire que Didier Drogba était la star de l'équipe marseillaise.",
+    "source_id": "IMG_7122165a35376d",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_41441536c8307d29",
+    "new_id": "BE_618b1cbef3961e41",
+    "old_text": "Dans la deuxième pièce, je me lève toujours très trad.",
+    "corrected_text": "Dans la deuxième pièce, je me lève toujours très tard.",
+    "source_id": "IMG_75770f55522951",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_81346c721b97cb1",
+    "new_id": "BE_a3bda9d1c4de879b",
+    "old_text": "II fait gris sur tout le nord de la France et la région parisienne.",
+    "corrected_text": "Il fait gris sur tout le nord de la France et la région parisienne.",
+    "source_id": "IMG_7bd537af5583a9",
+    "methods": [
+      "glyph_as_word"
+    ]
+  },
+  {
+    "old_id": "BE_e63a023322fe731e",
+    "new_id": "BE_08298f5c5524ff55",
+    "old_text": "Mais attention, il fait froid, moins 2'C ce matin.",
+    "corrected_text": "Mais attention, il fait froid, moins deux degrés ce matin.",
+    "source_id": "IMG_7bd537af5583a9",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_dd79e9b6f1693488",
+    "new_id": "BE_bd2c8d845bc74583",
+    "old_text": "Un deuxième appel Non mais attendez!",
+    "corrected_text": "Non mais attendez !",
+    "source_id": "IMG_7be958842ee492",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_d7d636b72303bd02",
+    "new_id": "BE_bcd6575aad2c32ee",
+    "old_text": "e Personne 5 Ville ou campagne?",
+    "corrected_text": "Ville ou campagne ?",
+    "source_id": "IMG_85619040f21653",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_df4eb8e044d7c3dd",
+    "new_id": "BE_3b67a87fb7808ed7",
+    "old_text": "2, Ne venez jamais les mains vides.",
+    "corrected_text": "Ne venez jamais les mains vides.",
+    "source_id": "IMG_867732c2b149a3",
+    "methods": [
+      "task_number"
+    ]
+  },
+  {
+    "old_id": "BE_4c5eb278102489f6",
+    "new_id": "BE_02e75d4c68c06c05",
+    "old_text": "9, Ne profitez pas du départ d'un autre invité.",
+    "corrected_text": "Ne profitez pas du départ d'un autre invité.",
+    "source_id": "IMG_867732c2b149a3",
+    "methods": [
+      "task_number"
+    ]
+  },
+  {
+    "old_id": "BE_614fb5cb0dcdee68",
+    "new_id": "BE_5872345a6598944d",
+    "old_text": "J] a l'air très jeune.",
+    "corrected_text": "Il a l'air très jeune.",
+    "source_id": "IMG_86782e3d1d82ea",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_c659ef08687be3c7",
+    "new_id": "BE_e1e6f249bf568720",
+    "old_text": "AIl6, José, c'est ta petite soeur au téléphone.",
+    "corrected_text": "Allô, José, c'est ta petite sœur au téléphone.",
+    "source_id": "IMG_8a74efc36d9be0",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_5ad14c30701869e1",
+    "new_id": "BE_2732ff6ac9beba28",
+    "old_text": "Le parapente, c'est d'abord une sensation déiberté, d'espace, d'osmose avec les éléments.",
+    "corrected_text": "Le parapente, c'est d'abord une sensation de liberté, d'espace, d'osmose avec les éléments.",
+    "source_id": "IMG_8d084e36bacb80",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_b9c4cd7d1baf1b5c",
+    "new_id": "BE_4238bf030f2a0d23",
+    "old_text": "Monsieur Royer: Supprimer la voiture en ville?",
+    "corrected_text": "Supprimer la voiture en ville?",
+    "source_id": "IMG_9f51030c75745f",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_64b459b8c4560c45",
+    "new_id": "BE_cfcb0003ee39db15",
+    "old_text": "e Personne 6 Mais enfin, on est quand même pas à Chicago!",
+    "corrected_text": "Mais enfin, on n'est quand même pas à Chicago !",
+    "source_id": "IMG_a177c75bdc31af",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_8552eccdb320b80",
+    "new_id": "BE_546a9beec6951492",
+    "old_text": "Et puis la situatiob des petits agriculteurs est souvent difficile.",
+    "corrected_text": "Et puis la situation des petits agriculteurs est souvent difficile.",
+    "source_id": "IMG_b02abe928354d0",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_b13e8ece53815b4b",
+    "new_id": "BE_a605b61f67e1c7c4",
+    "old_text": "AÏl6, c'est Madame Dubois à l'appareil.",
+    "corrected_text": "Allô, c'est Madame Dubois à l'appareil.",
+    "source_id": "IMG_c2f59b9f4ea841",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_7e8f1567c8978cec",
+    "new_id": "BE_accdee33e0f96307",
+    "old_text": "Client: Quels sont les horaires de trains pour Grenoble, s'il vous plaît?",
+    "corrected_text": "Quels sont les horaires de trains pour Grenoble, s'il vous plaît ?",
+    "source_id": "IMG_c88aaa28551317",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_696705463b35e9f",
+    "new_id": "BE_a01cae18d0c5a77a",
+    "old_text": "Employé de la gare: Vous avez un train à 9 h 33.",
+    "corrected_text": "Vous avez un train à 9 h 33.",
+    "source_id": "IMG_c88aaa28551317",
+    "methods": [
+      "speaker_heading"
+    ]
+  },
+  {
+    "old_id": "BE_360d4791058887c7",
+    "new_id": "BE_da299eeda3896dec",
+    "old_text": "Client: Ils sont directs?",
+    "corrected_text": "Ils sont directs ?",
+    "source_id": "IMG_c88aaa28551317",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_132fb7622c0a410a",
+    "new_id": "BE_8b94e91c2a216255",
+    "old_text": "Yve Jérome: Non, nous ne sommes pas salariés.",
+    "corrected_text": "Non, nous ne sommes pas salariés.",
+    "source_id": "IMG_c90f445e984e08",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_baebf5b89eb79691",
+    "new_id": "BE_daf4397c0672f20b",
+    "old_text": "On s'y adressent quelquefois.",
+    "corrected_text": "On s'y adresse quelquefois.",
+    "source_id": "IMG_c90f445e984e08",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_c9f2a5d2f9a5f70b",
+    "new_id": "BE_5d0c162713221557",
+    "old_text": "Ce qui est très J.: Ce virus est-il transmissible?",
+    "corrected_text": "Ce virus est-il transmissible ?",
+    "source_id": "IMG_dc0158ef0e86fd",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_168512ec2ea18218",
+    "new_id": "BE_b246790425173c10",
+    "old_text": "AIG bonjour Madame, j'ai acheté dans votre magasin un ordinateur, le 20 mai l'anné dernière.",
+    "corrected_text": "Allô, bonjour Madame, j'ai acheté dans votre magasin un ordinateur le 20 mai l'année dernière.",
+    "source_id": "IMG_dc09a5da40804e",
+    "methods": [
+      "glyph_as_word"
+    ]
+  },
+  {
+    "old_id": "BE_0a60359d87d26ea7",
+    "new_id": "BE_72fb83ac958a97f6",
+    "old_text": "AIG, c'est Clémence à l'appareil.",
+    "corrected_text": "Allô, c'est Clémence à l'appareil.",
+    "source_id": "IMG_e699e3f4c887e4",
+    "methods": [
+      "glyph_as_word"
+    ]
+  },
+  {
+    "old_id": "BE_8ecb3d5d30734f46",
+    "new_id": "BE_dac12e76c7049249",
+    "old_text": "I] faut penser à la fête des Mères!",
+    "corrected_text": "Il faut penser à la fête des Mères !",
+    "source_id": "IMG_e8ac963de347ee",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_f9ce37524791bdd4",
+    "new_id": "BE_b2e7bc1ba2c54d4b",
+    "old_text": "Le Tous les gens qui deviennent « premiers » sont soupçonnés d'être ambitieux.",
+    "corrected_text": "Tous les gens qui deviennent « premiers » sont soupçonnés d'être ambitieux.",
+    "source_id": "IMG_edeed67e0ed39f",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_c3b2dd3882da632c",
+    "new_id": "BE_a39fceef0e5ede0b",
+    "old_text": "Le Pourquoi les femmes hésitent-elles à entrer en politique?",
+    "corrected_text": "Pourquoi les femmes hésitent-elles à entrer en politique ?",
+    "source_id": "IMG_edeed67e0ed39f",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_5827bcf4792d104e",
+    "new_id": "BE_75cc8509fe19befe",
+    "old_text": "AIG, bonjour c'est Maman.",
+    "corrected_text": "Allô, bonjour, c'est maman.",
+    "source_id": "IMG_f506a646bcc646",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_47d9745bd189a80a",
+    "new_id": "BE_2730130b69a9a2f5",
+    "old_text": "Béatrice Deneuve, oui je suis cliente.",
+    "corrected_text": "Oui, je suis cliente.",
+    "source_id": "IMG_f5ff08e1b038b2",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_acf9b2abcdd5ab4",
+    "new_id": "BE_380b8ea46b20573c",
+    "old_text": "Le journaliste : Pourquoi les femmes hésitent-elles à entrer en politique",
+    "corrected_text": "Pourquoi les femmes hésitent-elles à entrer en politique ?",
+    "source_id": "V061_O06_3375daa3",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_2922a7bef958213",
+    "new_id": "BE_196aa8ab507c8698",
+    "old_text": "Interviewé : C'est qui m'a frappé le plus, c'est l'espace.",
+    "corrected_text": "Ce qui m'a frappé le plus, c'est l'espace.",
+    "source_id": "V061_O06_47295765",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_bfea8df3d72d8a9",
+    "new_id": "BE_79cdfdb4a0566dd1",
+    "old_text": "1, Soyez à l'heure.",
+    "corrected_text": "Soyez à l'heure.",
+    "source_id": "V061_O06_bdcea031",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_00ea706ff6180a7",
+    "new_id": "BE_c3c1ae1370b3ed29",
+    "old_text": "J'en ai beaucoup souttèrt, Aujourd'hui, je ne le vois pratiquement jamais.",
+    "corrected_text": "J'en ai beaucoup souffert. Aujourd'hui, je ne le vois pratiquement jamais.",
+    "source_id": "V061_O06_cb751508",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_ed1a4d6dd9a7bdf",
+    "new_id": "BE_31e7f47a80caa564",
+    "old_text": "Situation 2 Louis est lycéen.",
+    "corrected_text": "Louis est lycéen.",
+    "source_id": "V061_O06_ce109b18",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_cf126275f8fe58a",
+    "new_id": "BE_c68da1bbc5ab88e2",
+    "old_text": "Personne 6 Mais enfin, on est quand même pas à Chicago",
+    "corrected_text": "Mais enfin, on n'est quand même pas à Chicago !",
+    "source_id": "V061_O06_f0632bf7",
+    "methods": [
+      "manual_low_risk_fix"
+    ]
+  },
+  {
+    "old_id": "BE_0b5d93d949d00364",
+    "new_id": "BE_f85a96a4cbe87147",
+    "old_text": "4, Je suis allée à la plage.",
+    "corrected_text": "Je suis allée à la plage.",
+    "source_id": "IMG_4bea5f67af7e79",
+    "methods": [
+      "task_number"
+    ]
+  },
+  {
+    "old_id": "BE_a2dc72710f090bb0",
+    "new_id": "BE_1a7de3e5232bb6e4",
+    "old_text": "AIl6, Sabrina, c'est Alice.",
+    "corrected_text": "Allô, Sabrina, c'est Alice.",
+    "source_id": "IMG_8e053e1e4640b6",
+    "methods": [
+      "glyph_as_word"
+    ]
+  },
+  {
+    "old_id": "BE_fb3581519c5a2bd2",
+    "new_id": "BE_02da3e4372ae784f",
+    "old_text": "AIG, maman, c'est Stéphanie.",
+    "corrected_text": "Allô, maman, c'est Stéphanie.",
+    "source_id": "IMG_f61ea4c1de79a8",
+    "methods": [
+      "glyph_as_word"
+    ]
+  },
+  {
+    "old_id": "BE_d0ab483c048beb86",
+    "new_id": "BE_24a52657ecf60bf5",
+    "old_text": "AIl6, Annie, c'est François à l'appareil.",
+    "corrected_text": "Allô, Annie, c'est François à l'appareil.",
+    "source_id": "IMG_fc959af79db8ef",
+    "methods": [
+      "glyph_as_word"
+    ]
+  },
+  {
+    "old_id": "BE_d6e142c57799a3b",
+    "new_id": "BE_a6029e5ca06c9057",
+    "old_text": "Journaliste: S'il te fallait vivre ailleurs qu'à Paris, où aimerais-tu vivre et pour quelles raisons?",
+    "corrected_text": "S'il te fallait vivre ailleurs qu'à Paris, où aimerais-tu vivre et pour quelles raisons?",
+    "source_id": "V061_S06_d5410c56",
+    "methods": [
+      "speaker_heading"
+    ]
+  }
+]

@@ -1,3 +1,7 @@
+# Current active version: 0.7.0 Auditory Recognition — see README_RECOGNITION_V070.md
+
+# 0.6.4 Update: see README_REVIEW_RECOVERY_V064.md
+
 # TEF Reflex 0.6.2 — Broad Exposure (dual normal-speed voices)
 
 The NEW high-volume, answer-free auditory exposure layer is documented in **README_BROAD_EXPOSURE.md**. Main entry: `exposure.html` (or the **广域曝光** link in `index.html`). The existing 0.6.1 trainer remains available.
@@ -164,3 +168,6 @@ Existing Core 0.5 stimulus IDs and audio-unit IDs are preserved. Browser localSt
 ## Broad Exposure dual-voice update
 
 The broad-exposure UI now alternates **female_normal / male_normal** for consecutive cards at **normal speed (1.0×)**; replays keep the same voice. `generate_broad_audio_test.bat` generates 12 × 2 MP3s; `generate_broad_audio_all.bat` generates all 5,545 × 2 profiles with fingerprinted caching, reusing already-generated female-normal MP3s. See `README_BROAD_EXPOSURE.md` for details. The source data and all historical training IDs are unchanged.
+
+
+Core 0.6.6 UI mastery update: see README_MASTERY_V066.md.
