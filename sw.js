@@ -1,5 +1,5 @@
-const CACHE='tef-reflex-core-v071-cloud-v1',AUDIO='tef-reflex-audio-v1';
-const CORE=['./','./index.html','./styles.css','./app.js','./exposure.html','./exposure.css?v=071','./recognition.js?v=071','./sync-core.js?v=071','./cloud-config.js?v=071','./cloud-sync.js?v=071','./exposure.js?v=071','./manifest.webmanifest','./exposure.webmanifest','./icons/tef-192.png','./icons/tef-512.png','./data/broad_units.json?broad_build=0700','./data/broad_sources.json?broad_build=0700','./data/broad_report.json?broad_build=0700'];
+const CACHE='tef-reflex-core-v072-cloud-v1',AUDIO='tef-reflex-audio-v1';
+const CORE=['./','./index.html','./styles.css','./app.js','./exposure.html','./exposure.css?v=071','./recognition.js?v=071','./sync-core.js?v=071','./cloud-config.js?v=071','./cloud-sync.js?v=071','./exposure.js?v=072','./manifest.webmanifest','./exposure.webmanifest','./icons/tef-192.png','./icons/tef-512.png','./data/broad_units.json?broad_build=0720','./data/broad_sources.json?broad_build=0720','./data/broad_report.json?broad_build=0720'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await Promise.allSettled(CORE.map(url=>c.add(new Request(url,{cache:'reload'}))));await self.skipWaiting()})()));
 // Do not delete old caches during this upgrade: they may contain many existing MP3s.
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

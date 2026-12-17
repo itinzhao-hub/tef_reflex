@@ -1,0 +1,1753 @@
+[
+  {
+    "number": 1,
+    "old": [
+      {
+        "id": "BE_6459fb774d34e2ac",
+        "text": "Le travail à distance offre des opportunités intéressantes mais présente également des défis uniques si on comprend les besoins et les préférences de chacun, il est possible de tirer le meilleur parti de cette nouvelle façon de travailler en créant un équilibre entre flexibilité et soutien.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_bf986c8003c0cb",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 46,
+        "spans": [
+          [
+            319,
+            365
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_f5dc1b12984a6424",
+        "text": "Le travail à distance offre des opportunités intéressantes, mais présente également des défis uniques. Si on comprend les besoins et les préférences de chacun, il est possible de tirer le meilleur parti de cette nouvelle façon de travailler en créant un équilibre entre flexibilité et soutien.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_bf986c8003c0cb",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 46,
+        "spans": [
+          [
+            319,
+            365
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_6459fb774d34e2ac"
+        ],
+        "v072_original_span": "Le travail à distance offre des opportunités intéressantes mais présente également des défis uniques si on comprend les besoins et les préférences de chacun il est possible de tirer le meilleur parti de cette nouvelle façon de travailler en créant un équilibre entre flexibilité et soutien"
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "old": [
+      {
+        "id": "BE_5d8495735f3798f0",
+        "text": "Tu as des nouvelles de charlotte, ça fait longtemps oui, je l'ai eu au téléphone en ce moment, elle n'a pas beaucoup de temps libre, elle passe la plupart de ses journées à la bibliothèque.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_205529c3aebcaa",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 35,
+        "spans": [
+          [
+            0,
+            35
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_19f7f50eb431aefc",
+        "text": "Tu as des nouvelles de Charlotte ? Ça fait longtemps.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_205529c3aebcaa",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 9,
+        "spans": [
+          [
+            0,
+            9
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_5d8495735f3798f0"
+        ],
+        "v072_original_span": "Tu as des nouvelles de charlotte ça fait longtemps"
+      },
+      {
+        "id": "BE_0c26ceaebef8fd8b",
+        "text": "Oui, je l'ai eue au téléphone. En ce moment, elle n'a pas beaucoup de temps libre, elle passe la plupart de ses journées à la bibliothèque.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_205529c3aebcaa",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 26,
+        "spans": [
+          [
+            9,
+            35
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_5d8495735f3798f0"
+        ],
+        "v072_original_span": "oui je l'ai eu au téléphone en ce moment elle n'a pas beaucoup de temps libre elle passe la plupart de ses journées à la bibliothèque"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "old": [
+      {
+        "id": "BE_b00359c9058ac7e9",
+        "text": "Chères clientes, il ne vous reste que quelques heures pour profiter de réductions exceptionnelles au rayon Beauté au féminin, qui se situe au quatrième étage de notre centre commercial.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_269ae1aef35dce",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 29,
+        "spans": [
+          [
+            0,
+            29
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_191b75a313b470f2",
+        "text": "Chères clientes, il ne vous reste que quelques heures pour profiter de réductions exceptionnelles au rayon Beauté au féminin, qui se situe au quatrième étage de notre centre commercial.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_269ae1aef35dce",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 29,
+        "spans": [
+          [
+            0,
+            29
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_b00359c9058ac7e9"
+        ],
+        "v072_original_span": "Chères clientes il ne vous reste que quelques heures pour profiter de réductions exceptionnelles au rayon Beauté au féminin qui se situe au quatrième étage de notre centre commercial",
+        "reuse_audio": "BE_b00359c9058ac7e9"
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "old": [
+      {
+        "id": "BE_68113cf6c3681c53",
+        "text": "Le télétravail est une menace pour la productivité et la cohésion d'équipe rien ne remplace le travail en personne, je m'oppose fermement à cette tendance.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_fed0782a1b345e",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 25,
+        "spans": [
+          [
+            93,
+            118
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_87faeadda4189b81",
+        "text": "Le télétravail est une menace pour la productivité et la cohésion d'équipe. Rien ne remplace le travail en personne. Je m'oppose fermement à cette tendance.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_fed0782a1b345e",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 25,
+        "spans": [
+          [
+            93,
+            118
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_68113cf6c3681c53"
+        ],
+        "v072_original_span": "Le télétravail est une menace pour la productivité et la cohésion d'équipe rien ne remplace le travail en personne je m'oppose fermement à cette tendance"
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "old": [
+      {
+        "id": "BE_b9c79c97c34b4b1",
+        "text": "Il faut revoir cet enseignement pour rendre ces métiers plus attractifs en les",
+        "origin_group": "AUTH_NEW",
+        "source_id": "V061_PX_N3_SCI_SOL",
+        "source_set": "NEW_3",
+        "ocr_status": "PRIOR_VERIFIED",
+        "word_count": 13,
+        "spans": [
+          [
+            0,
+            13
+          ]
+        ],
+        "rank": 0
+      },
+      {
+        "id": "BE_2b7ecd1736fdfd8",
+        "text": "présentant tels qu'ils sont avec toute la passion que ces projets peuvent susciter.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "V061_PX_N3_SCI_SOL",
+        "source_set": "NEW_3",
+        "ocr_status": "PRIOR_VERIFIED",
+        "word_count": 13,
+        "spans": [
+          [
+            13,
+            26
+          ]
+        ],
+        "rank": 0
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_c79abb3b75de91f5",
+        "text": "Il faut revoir cet enseignement pour rendre ces métiers plus attractifs en les présentant tels qu'ils sont, avec toute la passion que ces projets peuvent susciter.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "V061_PX_N3_SCI_SOL",
+        "source_set": "NEW_3",
+        "ocr_status": "PRIOR_VERIFIED",
+        "word_count": 26,
+        "spans": [
+          [
+            0,
+            26
+          ]
+        ],
+        "rank": 0,
+        "v072_replaces": [
+          "BE_b9c79c97c34b4b1",
+          "BE_2b7ecd1736fdfd8"
+        ],
+        "v072_original_span": "Il faut revoir cet enseignement pour rendre ces métiers plus attractifs en les présentant tels qu'ils sont avec toute la passion que ces projets peuvent susciter",
+        "quality_method": "v072_review"
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "old": [
+      {
+        "id": "BE_c7e01791142a4823",
+        "text": "Moi je ne crois pas tout ça et c'est plutôt au gouvernement et aux entreprises de se bouger pour changer la norme c'est eux qui polluent.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_95bb1fcb0e3e6a",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 26,
+        "spans": [
+          [
+            64,
+            90
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_772fe2a20ab93eaf",
+        "text": "Moi, je ne crois pas tout ça, et c'est plutôt au gouvernement et aux entreprises de se bouger pour changer la norme. C'est eux qui polluent.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_95bb1fcb0e3e6a",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 26,
+        "spans": [
+          [
+            64,
+            90
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_c7e01791142a4823"
+        ],
+        "v072_original_span": "Moi je ne crois pas tout ça et c'est plutôt au gouvernement et aux entreprises de se bouger pour changer la norme c'est eux qui polluent"
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "old": [
+      {
+        "id": "BE_c076dff8e7149feb",
+        "text": "Lutilisation du titre « Douce France » renvoie aux années 80 et à l'émergence de la lutte chanteur et leader, Rachid Taha, eut la bonne idée de s'approprier la chanson de Charles Trenet.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_49851126394710",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 31,
+        "spans": [
+          [
+            20,
+            51
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_28899bf1e3e578c3",
+        "text": "L'utilisation du titre « Douce France » renvoie aux années 80 et à l'émergence de la lutte contre le racisme et les discriminations.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_49851126394710",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 21,
+        "spans": [
+          [
+            20,
+            35
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_c076dff8e7149feb"
+        ],
+        "v072_original_span": "Lutilisation du titre Douce France renvoie aux années 80 et à l'émergence de la lutte"
+      },
+      {
+        "id": "BE_19aef522ee021c70",
+        "text": "Le groupe Carte de séjour arrive sur la scène musicale dans ces années-là. Son chanteur et leader, Rachid Taha, eut la bonne idée de s'approprier la chanson de Charles Trenet.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_49851126394710",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 30,
+        "spans": [
+          [
+            35,
+            51
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_c076dff8e7149feb"
+        ],
+        "v072_original_span": "chanteur et leader Rachid Taha eut la bonne idée de s'approprier la chanson de Charles Trenet"
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "old": [
+      {
+        "id": "BE_f4adb0ce0dbe622d",
+        "text": "Article de simon mauvieux vivre l'exil entre détresse et soulagement paru dans métro le 19 juin 2018.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_592828cba51c89",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 17,
+        "spans": [
+          [
+            387,
+            404
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": []
+  },
+  {
+    "number": 9,
+    "old": [
+      {
+        "id": "BE_d3a21e7204b0e20",
+        "text": "Tu savais que, pendant tout i'été, la ville a installé un cinéma de plein air?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_bd83f0c789729d",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 15,
+        "spans": [
+          [
+            0,
+            15
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_5fa356181d040759",
+        "text": "Tu savais que, pendant tout l'été, la ville a installé un cinéma de plein air ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_bd83f0c789729d",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 15,
+        "spans": [
+          [
+            0,
+            15
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_d3a21e7204b0e20"
+        ],
+        "v072_original_span": "Tu savais que pendant tout i'été la ville a installé un cinéma de plein air"
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "old": [
+      {
+        "id": "BE_d17e3c2e1698486",
+        "text": "Tu es en retard qu'est-ce qui s'est passé.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_c30c1736f00ea6",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 8,
+        "spans": [
+          [
+            0,
+            8
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_a31ec3eb6a7c0abf",
+        "text": "Tu es en retard. Qu'est-ce qui s'est passé ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_c30c1736f00ea6",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 8,
+        "spans": [
+          [
+            0,
+            8
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_d17e3c2e1698486"
+        ],
+        "v072_original_span": "Tu es en retard qu'est-ce qui s'est passé"
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "old": [
+      {
+        "id": "BE_b167cb32addd5034",
+        "text": "J'ai le Plaisir de vous annoncer que vous avez le poste vous serez en formation du 15 février au 26 février, je vous ai envoyé un courriel avec des documents qu'il faut remplir puis me retourner.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_5c123797bbc5c6",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 36,
+        "spans": [
+          [
+            14,
+            50
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_07e7f9348f79b6d6",
+        "text": "J'ai le plaisir de vous annoncer que vous avez le poste. Vous serez en formation du 15 février au 26 février. Je vous ai envoyé un courriel avec des documents qu'il faut remplir puis me retourner.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_5c123797bbc5c6",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 36,
+        "spans": [
+          [
+            14,
+            50
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_b167cb32addd5034"
+        ],
+        "v072_original_span": "J'ai le Plaisir de vous annoncer que vous avez le poste vous serez en formation du 15 février au 26 février je vous ai envoyé un courriel avec des documents qu'il faut remplir puis me retourner"
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "old": [
+      {
+        "id": "BE_0bc81af9c190af8c",
+        "text": "Et Pourtant à l'origine le champagne était un vin tranquille sans but ni fracas avec déjà toutefois un atout On disait de lui qu'il rend heureux.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e7785caa6f752e",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 26,
+        "spans": [
+          [
+            26,
+            52
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_83189da34c4de003",
+        "text": "Et pourtant, à l'origine, le champagne était un vin tranquille, sans bulles ni fracas, avec déjà toutefois un atout singulier. On disait de lui qu'il rend heureux.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e7785caa6f752e",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 27,
+        "spans": [
+          [
+            26,
+            52
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_0bc81af9c190af8c"
+        ],
+        "v072_original_span": "Et Pourtant à l'origine le champagne était un vin tranquille sans but ni fracas avec déjà toutefois un atout On disait de lui qu'il rend heureux"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "old": [
+      {
+        "id": "BE_47932232dbcd68ae",
+        "text": "Le champagne de laura boire du rire liquide champagne le vin le plus connu le plus émis le plus fin le plus joyeux un feu d'artifice.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e7785caa6f752e",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 26,
+        "spans": [
+          [
+            0,
+            26
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_22d744e793732cbe",
+        "text": "Champagne, le vin le plus connu, le plus aimé, le plus fin, le plus joyeux : un feu d'artifice.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e7785caa6f752e",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 18,
+        "spans": [
+          [
+            8,
+            26
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_47932232dbcd68ae"
+        ],
+        "v072_original_span": "champagne le vin le plus connu le plus émis le plus fin le plus joyeux un feu d'artifice"
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "old": [
+      {
+        "id": "BE_83ef171f39c2d1cc",
+        "text": "Mon nom est nathalie martin, j'ai l'honneur de vous annoncer que nous pouvons vous servir ce soir en français en anglais et en espagnol afin de faire votre choix de menu veuillez consulter notre brochure.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b8ee2cb6b3ed75",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 35,
+        "spans": [
+          [
+            0,
+            35
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_0d3c460fe02225ef",
+        "text": "Mon nom est Nathalie Martin. J'ai l'honneur de vous annoncer que nous pouvons vous servir ce soir en français, en anglais et en espagnol. Afin de faire votre choix de menu, veuillez consulter notre brochure.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b8ee2cb6b3ed75",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 35,
+        "spans": [
+          [
+            0,
+            35
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_83ef171f39c2d1cc"
+        ],
+        "v072_original_span": "Mon nom est nathalie martin j'ai l'honneur de vous annoncer que nous pouvons vous servir ce soir en français en anglais et en espagnol afin de faire votre choix de menu veuillez consulter notre brochure"
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "old": [
+      {
+        "id": "BE_f7144ddf2862af57",
+        "text": "Ous resterons déterminés jusqu'à ce que nos demandes soient entendues, nous sommes prêts à continuer la lutte aussi longtemps qu'il le faudra pour obtenir justice pour les travailleurs de notre industrie.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e316685a655036",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 31,
+        "spans": [
+          [
+            97,
+            128
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_acfdc158e21a1403",
+        "text": "Nous resterons déterminés jusqu'à ce que nos demandes soient entendues. Nous sommes prêts à continuer la lutte aussi longtemps qu'il le faudra pour obtenir justice pour les travailleurs de notre industrie.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e316685a655036",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 31,
+        "spans": [
+          [
+            97,
+            128
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_f7144ddf2862af57"
+        ],
+        "v072_original_span": "Ous resterons déterminés jusqu'à ce que nos demandes soient entendues nous sommes prêts à continuer la lutte aussi longtemps qu'il le faudra pour obtenir justice pour les travailleurs de notre industrie"
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "old": [
+      {
+        "id": "BE_0d70ad9bd2a4774b",
+        "text": "Vous les syndicats étudiants vous vous réjouissez quand vous arrivez à obtenir une bourse de 100 euros par mois pour tous les étudiants vivre avec 100 euros par mois, c'est bien connu, c'est tout à fait possible aujourd'hui hein.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_c8b574d4d61ae7",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 39,
+        "spans": [
+          [
+            0,
+            39
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_5b62305be7306ade",
+        "text": "Vous, les syndicats étudiants, vous vous réjouissez quand vous arrivez à obtenir une bourse de 100 euros par mois pour tous les étudiants. Vivre avec 100 euros par mois, c'est bien connu, c'est tout à fait possible aujourd'hui, hein ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_c8b574d4d61ae7",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 39,
+        "spans": [
+          [
+            0,
+            39
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_0d70ad9bd2a4774b"
+        ],
+        "v072_original_span": "Vous les syndicats étudiants vous vous réjouissez quand vous arrivez à obtenir une bourse de 100 euros par mois pour tous les étudiants vivre avec 100 euros par mois c'est bien connu c'est tout à fait possible aujourd'hui hein"
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "old": [
+      {
+        "id": "BE_7a7bdf336679acbb",
+        "text": "La DNSR indique également que l'application de la procédure de suspension et de retrait du permis de conduire entraine des répercussions négatives sur la vie professionnelle et sociale des conducteurs ayant commis des infractions sans gravité.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_f8e02afa91e816",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 36,
+        "spans": [
+          [
+            56,
+            92
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "context_recovery_v064",
+        "review_origin_reason": "long_run_without_internal_punctuation"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_2eacdec5f1272c3e",
+        "text": "La DNSR indique également que l'application de la procédure de suspension et de retrait du permis de conduire entraine des répercussions négatives sur la vie professionnelle et sociale des conducteurs ayant commis des infractions sans gravité.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_f8e02afa91e816",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 36,
+        "spans": [
+          [
+            56,
+            92
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "review_origin_reason": "long_run_without_internal_punctuation",
+        "v072_replaces": [
+          "BE_7a7bdf336679acbb"
+        ],
+        "v072_original_span": "La DNSR indique également que l'application de la procédure de suspension et de retrait du permis de conduire entraine des répercussions négatives sur la vie professionnelle et sociale des conducteurs ayant commis des infractions sans gravité",
+        "reuse_audio": "BE_7a7bdf336679acbb"
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "old": [
+      {
+        "id": "BE_5bc164fc38715005",
+        "text": "Article de mathilde damger instaurer un revenu parental serait il souhaitable et possible paru dans le monde 22 juin 2018.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_fa20445bb66990",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 20,
+        "spans": [
+          [
+            219,
+            239
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_15de604e7f3e0310",
+        "text": "Instaurer un revenu parental serait-il souhaitable et possible ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_fa20445bb66990",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 8,
+        "spans": [
+          [
+            223,
+            232
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_5bc164fc38715005"
+        ],
+        "v072_original_span": "instaurer un revenu parental serait il souhaitable et possible"
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "old": [
+      {
+        "id": "BE_d561f4a1f94fe97a",
+        "text": "Alors qu'est-ce qui distingue la migraine euh d'une céphalée classique d'un mal de tête comme on dit dans le langage courant?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_4c339e8d5def2b",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 21,
+        "spans": [
+          [
+            13,
+            34
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "context_recovery_v064",
+        "review_origin_reason": "long_run_without_internal_punctuation"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_5b6456682e8400ca",
+        "text": "Alors, qu'est-ce qui distingue la migraine, euh, d'une céphalée classique, d'un mal de tête comme on dit dans le langage courant ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_4c339e8d5def2b",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 21,
+        "spans": [
+          [
+            13,
+            34
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "review_origin_reason": "long_run_without_internal_punctuation",
+        "v072_replaces": [
+          "BE_d561f4a1f94fe97a"
+        ],
+        "v072_original_span": "alors qu'est-ce qui distingue la migraine euh d'une céphalée classique d'un mal de tête comme on dit dans le langage courant"
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "old": [
+      {
+        "id": "BE_84d408d369a733c5",
+        "text": "Bonjour monsieur courbier ici Laurent malunga mon ami ali m'a donné votre numéro, je me prépare à l'examen du tef pour immigrer au Canada est ce que vous auriez une place disponible.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b7b7f8da004c64",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 32,
+        "spans": [
+          [
+            0,
+            32
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_728cced4545ca68f",
+        "text": "Bonjour, monsieur Courbier, ici Laurent Malunga. Mon ami Ali m'a donné votre numéro. Je me prépare à l'examen du TEF pour immigrer au Canada. Est-ce que vous auriez une place disponible ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b7b7f8da004c64",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 31,
+        "spans": [
+          [
+            0,
+            32
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_84d408d369a733c5"
+        ],
+        "v072_original_span": "Bonjour monsieur courbier ici Laurent malunga mon ami ali m'a donné votre numéro je me prépare à l'examen du tef pour immigrer au Canada est ce que vous auriez une place disponible"
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "old": [
+      {
+        "id": "BE_7a64a52399262603",
+        "text": "Bonjour,c'est yvan de vélo express, je vous appelle concernant votre balade prévue demain matin à 7 h, à cause des travaux à la piste cyclable montréal berry le départ se fera devant le musée d'art contemporain juste en face de la gare.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_fe592972c88a3f",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 43,
+        "spans": [
+          [
+            0,
+            43
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_2f7e9ff8933ea04b",
+        "text": "Bonjour, c'est Yvan de Vélo Express. Je vous appelle concernant votre balade prévue demain matin à 7 h. À cause des travaux à la piste cyclable Montréal Berry, le départ se fera devant le musée d'art contemporain, juste en face de la gare.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_fe592972c88a3f",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 43,
+        "spans": [
+          [
+            0,
+            43
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_7a64a52399262603"
+        ],
+        "v072_original_span": "Bonjour c'est yvan de vélo express je vous appelle concernant votre balade prévue demain matin à 7 h à cause des travaux à la piste cyclable montréal berry le départ se fera devant le musée d'art contemporain juste en face de la gare"
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "old": [
+      {
+        "id": "BE_6f02a8dab703fb1",
+        "text": "suprême des États-Unis à la fin du XIXe siècle pour une question de droits de douane",
+        "origin_group": "AUTH_NEW",
+        "source_id": "V061_X3_TOMATO",
+        "source_set": "NEW_3",
+        "ocr_status": "PRIOR_VERIFIED",
+        "word_count": 16,
+        "spans": [
+          [
+            13,
+            29
+          ]
+        ],
+        "rank": 0
+      },
+      {
+        "id": "BE_3c72ede0f1e4970",
+        "text": "La tomate est un fruit, mais la controverse est allée jusqu'à la Cour",
+        "origin_group": "AUTH_NEW",
+        "source_id": "V061_X3_TOMATO",
+        "source_set": "NEW_3",
+        "ocr_status": "PRIOR_VERIFIED",
+        "word_count": 13,
+        "spans": [
+          [
+            0,
+            13
+          ]
+        ],
+        "rank": 0
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_ffb5b78a34d3fdc5",
+        "text": "La tomate est un fruit, mais la controverse est allée jusqu'à la Cour suprême des États-Unis à la fin du XIXe siècle, pour une question de droits de douane : à l'époque, seuls les légumes étaient taxés.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "V061_X3_TOMATO",
+        "source_set": "NEW_3",
+        "ocr_status": "PRIOR_VERIFIED",
+        "word_count": 36,
+        "spans": [
+          [
+            0,
+            36
+          ]
+        ],
+        "rank": 0,
+        "v072_replaces": [
+          "BE_6f02a8dab703fb1",
+          "BE_3c72ede0f1e4970"
+        ],
+        "v072_original_span": "La tomate est un fruit mais la controverse est allée jusqu'à la Cour suprême des États-Unis à la fin du XIXe siècle pour une question de droits de douane à l'époque seuls les légumes étaient taxés",
+        "quality_method": "v072_review"
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "old": [
+      {
+        "id": "BE_f28a193561a2a5b6",
+        "text": "C'est une situation préoccupante surtout lorsque l'on considère l'importance des travailleurs dans votre secteur pensez vous que la direction soit disposée à négocier.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e316685a655036",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 23,
+        "spans": [
+          [
+            47,
+            70
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_a3abd45b5da494d9",
+        "text": "C'est une situation préoccupante, surtout lorsque l'on considère l'importance des travailleurs dans votre secteur. Pensez-vous que la direction soit disposée à négocier ?",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_e316685a655036",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 22,
+        "spans": [
+          [
+            47,
+            70
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_f28a193561a2a5b6"
+        ],
+        "v072_original_span": "C'est une situation préoccupante surtout lorsque l'on considère l'importance des travailleurs dans votre secteur pensez vous que la direction soit disposée à négocier"
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "old": [
+      {
+        "id": "BE_a3ed05f169dd91c0",
+        "text": "Pis ces gens-là sont en ligne de front pour nous donc ils ont besoin de notre support, Pis ces gens-là ont été doublement touchés par la pandémie parce que c'est des gens qui, tu vois, sont tous seuls dans leur camion.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_a31b232c12187b",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 41,
+        "spans": [
+          [
+            83,
+            124
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_64b98f2f36417698",
+        "text": "Pis ces gens-là sont en ligne de front pour nous, donc ils ont besoin de notre support. Pis ces gens-là ont été doublement touchés par la pandémie parce que c'est des gens qui, tu vois, sont tous seuls dans leur camion.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_a31b232c12187b",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 41,
+        "spans": [
+          [
+            83,
+            124
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_a3ed05f169dd91c0"
+        ],
+        "v072_original_span": "Pis ces gens-là sont en ligne de front pour nous donc ils ont besoin de notre support Pis ces gens-là ont été doublement touchés par la pandémie parce que c'est des gens qui tu vois sont tous seuls dans leur camion"
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "old": [
+      {
+        "id": "BE_e4aad64190cd31ad",
+        "text": "Chers festivaliers bienvenus au festival de la nuit étoilée en raison de la météo aride, il est formellement interdit d'allumer des feux et de faire des barbecues dans l'enceinte du festival ainsi que sur l'air de camping.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_272f96d124268f",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 37,
+        "spans": [
+          [
+            0,
+            37
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_a350791b7cc65d6b",
+        "text": "Chers festivaliers, bienvenue au festival de la Nuit étoilée ! En raison de la météo aride, il est formellement interdit d'allumer des feux et de faire des barbecues dans l'enceinte du festival ainsi que sur l'aire de camping.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_272f96d124268f",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 37,
+        "spans": [
+          [
+            0,
+            37
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_e4aad64190cd31ad"
+        ],
+        "v072_original_span": "Chers festivaliers bienvenus au festival de la nuit étoilée en raison de la météo aride il est formellement interdit d'allumer des feux et de faire des barbecues dans l'enceinte du festival ainsi que sur l'air de camping"
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "old": [
+      {
+        "id": "BE_c8bad9a6c1aa5460",
+        "text": "Bonjour Émilie, c'est Adama.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b81923d3701e60",
+        "source_set": "TEF_NEW-2",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 4,
+        "spans": [
+          [
+            0,
+            4
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_0dbd6f308b5cae28",
+        "text": "Bonjour Émilie, c'est Adama.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b81923d3701e60",
+        "source_set": "TEF_NEW-2",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 4,
+        "spans": [
+          [
+            0,
+            4
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_c8bad9a6c1aa5460"
+        ],
+        "v072_original_span": "Bonjour Émilie c'est Adama",
+        "reuse_audio": "BE_c8bad9a6c1aa5460"
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "old": [
+      {
+        "id": "BE_f50d4187724da1b7",
+        "text": "Bienvenue à louvre museum en l'honneur de la sainte Nicolas l'entrée est gratuite pour les enfants de moins de 6 ans profitez de votre visite.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_2067a7ad12a2c9",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 25,
+        "spans": [
+          [
+            0,
+            25
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_49536f1370ec7152",
+        "text": "Bienvenue au musée du Louvre. En l'honneur de la Saint-Nicolas, l'entrée est gratuite pour les enfants de moins de six ans. Profitez de votre visite.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_2067a7ad12a2c9",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 25,
+        "spans": [
+          [
+            0,
+            25
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_f50d4187724da1b7"
+        ],
+        "v072_original_span": "Bienvenue à louvre museum en l'honneur de la sainte Nicolas l'entrée est gratuite pour les enfants de moins de 6 ans profitez de votre visite"
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "old": [
+      {
+        "id": "BE_f1424b6860148589",
+        "text": "Bonjour j'appelle concernant l'annonce pour le vélo d'appartement 9 que vous vendez je suis intéressé et j'aimerais vous l'acheter s'il est toujours disponible, je vous rappellerai ce soir.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_3e1f4550aa7eb4",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 28,
+        "spans": [
+          [
+            0,
+            28
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_deda7a9ca047590e",
+        "text": "Bonjour, j'appelle concernant l'annonce pour le vélo d'appartement neuf que vous vendez. Je suis intéressé et j'aimerais vous l'acheter s'il est toujours disponible. Je vous rappellerai ce soir.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_3e1f4550aa7eb4",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 28,
+        "spans": [
+          [
+            0,
+            28
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_f1424b6860148589"
+        ],
+        "v072_original_span": "Bonjour j'appelle concernant l'annonce pour le vélo d'appartement 9 que vous vendez je suis intéressé et j'aimerais vous l'acheter s'il est toujours disponible je vous rappellerai ce soir"
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "old": [
+      {
+        "id": "BE_143df0c40d08e154",
+        "text": "Avec beaucoup d'autres encore une fois et puis voilà maintenant bien entendu, je ne m'attends pas à ce que mon interlocuteur ne soit d'accord avec le fait d'abolir l'exploitation des animaux puisque mes chasseurs mais enfin.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_96ac7489d49cab",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 36,
+        "spans": [
+          [
+            143,
+            179
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_99737228cb0d1fc0",
+        "text": "C'est une cause que, personnellement, je soutiens avec beaucoup d'autres, encore une fois.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_96ac7489d49cab",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 13,
+        "spans": [
+          [
+            136,
+            149
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_143df0c40d08e154"
+        ],
+        "v072_original_span": "c'est une cause que personnellement je soutiens Avec beaucoup d'autres encore une fois"
+      },
+      {
+        "id": "BE_96d2d8690bbf5981",
+        "text": "Et puis voilà. Maintenant, bien entendu, je ne m'attends pas à ce que mon interlocuteur soit d'accord avec le fait d'abolir l'exploitation des animaux.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_96ac7489d49cab",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 24,
+        "spans": [
+          [
+            149,
+            174
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_143df0c40d08e154"
+        ],
+        "v072_original_span": "et puis voilà maintenant bien entendu je ne m'attends pas à ce que mon interlocuteur ne soit d'accord avec le fait d'abolir l'exploitation des animaux"
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "old": [
+      {
+        "id": "BE_29c059a675b5905",
+        "text": "Qu'est-ce qu'on offre à Jacques pour son départ sylvie voudrait qu'on lui offre un cadeau.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_a71905c6f5ddb6",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 15,
+        "spans": [
+          [
+            0,
+            15
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_81d3efb6db09bde1",
+        "text": "Qu'est-ce qu'on offre à Jacques pour son départ ? Sylvie voudrait qu'on lui offre un cadeau.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_a71905c6f5ddb6",
+        "source_set": "TEF_NEW-6",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 15,
+        "spans": [
+          [
+            0,
+            15
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_29c059a675b5905"
+        ],
+        "v072_original_span": "Qu'est-ce qu'on offre à Jacques pour son départ sylvie voudrait qu'on lui offre un cadeau"
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "old": [
+      {
+        "id": "BE_4bb479693ba7135e",
+        "text": "Bah oui en travaillant 25 h par semaine à côté et en ratant tous ces examens Ben oui dans ce cas 100 euros par mois versé par l'état, c'est suffisant.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_c8b574d4d61ae7",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 30,
+        "spans": [
+          [
+            39,
+            69
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_d77c246f3dd368ed",
+        "text": "Bah oui, en travaillant 25 heures par semaine à côté et en ratant tous ses examens. Ben oui, dans ce cas, 100 euros par mois versés par l'État, c'est suffisant.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_c8b574d4d61ae7",
+        "source_set": "TEF_NEW-5",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 30,
+        "spans": [
+          [
+            39,
+            69
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_4bb479693ba7135e"
+        ],
+        "v072_original_span": "Bah oui en travaillant 25 h par semaine à côté et en ratant tous ces examens Ben oui dans ce cas 100 euros par mois versé par l'état c'est suffisant"
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "old": [
+      {
+        "id": "BE_f3019d923ac52b0d",
+        "text": "Plus grave si on détruit le système financier du jour au lendemain, il y a plus d'intermédiation financière l'économie ne peut plus marcher donc ça avait été là l'urgence a été sauvé ce système financier.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_9878f143862706",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 35,
+        "spans": [
+          [
+            62,
+            97
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_e070b852b9245a47",
+        "text": "Si on détruit le système financier du jour au lendemain, il n'y a plus d'intermédiation financière, l'économie ne peut plus marcher.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_9878f143862706",
+        "source_set": "TEF_NEW-3",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 21,
+        "spans": [
+          [
+            64,
+            85
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_f3019d923ac52b0d"
+        ],
+        "v072_original_span": "si on détruit le système financier du jour au lendemain il y a plus d'intermédiation financière l'économie ne peut plus marcher"
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "old": [
+      {
+        "id": "BE_02d1cdc2ab4d1d36",
+        "text": "Oui et et je pense que l'ensemble des personnes dans ce sud, tu veux également.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_8534f6d1640ef9",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 15,
+        "spans": [
+          [
+            265,
+            280
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": []
+  },
+  {
+    "number": 34,
+    "old": [
+      {
+        "id": "BE_9280f40d568d9dbe",
+        "text": "Professeur Joseph Ngondi, vous organisez un séminaire à l'université Yaoundé 1 sur « l'utilité des savoirs inutiles ».",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_dfaeea8d44a5fa",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 16,
+        "spans": [
+          [
+            0,
+            16
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_958b66b0b5cae369",
+        "text": "Professeur Joseph Ngondi, vous organisez un séminaire à l'université Yaoundé 1 sur « l'utilité des savoirs inutiles ».",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_dfaeea8d44a5fa",
+        "source_set": "TEF_NEW-1",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 16,
+        "spans": [
+          [
+            0,
+            16
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_9280f40d568d9dbe"
+        ],
+        "v072_original_span": "Professeur Joseph Ngondi vous organisez un séminaire à l'université Yaoundé 1 sur l'utilité des savoirs inutiles",
+        "reuse_audio": "BE_9280f40d568d9dbe"
+      }
+    ]
+  },
+  {
+    "number": 35,
+    "old": [
+      {
+        "id": "BE_d13d4e75dabb3aba",
+        "text": "Sébastien t'as vu mon courriel la réunion de cet après midi est reportée à demain même heure écoute débrouille toi mais sois à l'heure, tu sais que le nouveau patron ne supporte pas Les gens qui arrivent en retard.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_80bb0c1303244d",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 39,
+        "spans": [
+          [
+            0,
+            39
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "conservative_sentence_boundary_v063"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_b15b1e5b70b38ee5",
+        "text": "Sébastien, t'as vu mon courriel ? La réunion de cet après-midi est reportée à demain, même heure. Écoute, débrouille-toi, mais sois à l'heure. Tu sais que le nouveau patron ne supporte pas les gens qui arrivent en retard.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_80bb0c1303244d",
+        "source_set": "TEF_NEW-4",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 37,
+        "spans": [
+          [
+            0,
+            39
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "v072_replaces": [
+          "BE_d13d4e75dabb3aba"
+        ],
+        "v072_original_span": "Sébastien t'as vu mon courriel la réunion de cet après midi est reportée à demain même heure écoute débrouille toi mais sois à l'heure tu sais que le nouveau patron ne supporte pas Les gens qui arrivent en retard"
+      }
+    ]
+  },
+  {
+    "number": 36,
+    "old": [
+      {
+        "id": "BE_0e968035ce18657f",
+        "text": "J'ai besoin de ton aide sur Excel.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b81923d3701e60",
+        "source_set": "TEF_NEW-2",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 7,
+        "spans": [
+          [
+            10,
+            17
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "context_recovery_v064",
+        "review_origin_reason": "unresolved_lowercase_after_stop"
+      }
+    ],
+    "new": [
+      {
+        "id": "BE_8f7dee35cb714de9",
+        "text": "J'ai besoin de ton aide sur Excel.",
+        "origin_group": "AUTH_NEW",
+        "source_id": "IMG_b81923d3701e60",
+        "source_set": "TEF_NEW-2",
+        "ocr_status": "OCR_CANDIDATE",
+        "word_count": 7,
+        "spans": [
+          [
+            10,
+            17
+          ]
+        ],
+        "rank": 0,
+        "quality_status": "READY",
+        "quality_method": "v072_review",
+        "review_origin_reason": "unresolved_lowercase_after_stop",
+        "v072_replaces": [
+          "BE_0e968035ce18657f"
+        ],
+        "v072_original_span": "J'ai besoin de ton aide sur Excel",
+        "reuse_audio": "BE_0e968035ce18657f"
+      }
+    ]
+  }
+]

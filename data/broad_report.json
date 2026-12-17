@@ -1,66 +1,23 @@
 {
-  "version": "0.7.0-recognition",
-  "previous_version": "0.6.6",
+  "version": "0.7.2",
+  "previous_version": "0.7.1",
+  "clips_ready": 3454,
   "sources_total": 1618,
-  "clips_ready": 3455,
-  "ready_prior_unchanged": 3558,
-  "recovered_new_clips": 118,
-  "recovered_source_count": 108,
-  "recovered_prior_verified": 0,
-  "recovered_ocr_candidates": 118,
-  "deferred_original_fragments": 1215,
-  "deferred_records_with_partial_recovery": 114,
-  "deferred_records_without_released_content": 1101,
-  "pending_manual_review": true,
-  "new_distinct_source_word_positions": 1501,
-  "recovered_total_source_word_positions_including_overlaps": 1501,
-  "audio_reusable_ready_same_id": 3427,
-  "audio_new_ids": 28,
-  "new_dual_normal_mp3_to_synthesize": 56,
-  "quality_statement": "v070: targeted source-level repair; original transcriptions may themselves be faulty, not audio-verified. See broad_quality_v070_audit.json.",
+  "ready_by_origin": {
+    "AUTH_NEW": 688,
+    "AUTH_OLD": 1713,
+    "SIMULATED": 753,
+    "PREMYFUTURE_PREP": 300
+  },
   "priority_order": [
     "AUTH_NEW",
     "AUTH_OLD",
     "SIMULATED",
     "PREMYFUTURE_PREP"
   ],
-  "ready_by_origin": {
-    "AUTH_NEW": 689,
-    "AUTH_OLD": 1713,
-    "SIMULATED": 753,
-    "PREMYFUTURE_PREP": 300
-  },
-  "new_by_origin": {
-    "AUTH_NEW": 29,
-    "AUTH_OLD": 55,
-    "SIMULATED": 26,
-    "PREMYFUTURE_PREP": 8
-  },
-  "historical_18_skipped_ids_excluded": true,
-  "browser_history_key_unchanged": false,
-  "note_on_review_counts": "PARTIALLY_RECOVERED denotes at least one released contiguous subspan from a deferred record; the remainder stays flagged and must not be treated as fully reviewed.",
-  "user_flagged_removed_from_ready": 133,
-  "user_flagged_repaired": 50,
-  "proactive_corrections": 19,
-  "corrected_clips_new": 69,
-  "prospective_flagged": 613,
-  "prospective_held": 130,
-  "unchanged_ready": 3388,
-  "training_record_source": "tef_broad_exposure_2026-10-16.json",
-  "retained_from_v064": 3388,
-  "v066_baseline": {
-    "version": "0.6.5-corpus-qa",
-    "clips_ready": 3457,
-    "ready_by_origin": {
-      "AUTH_NEW": 691,
-      "AUTH_OLD": 1713,
-      "SIMULATED": 753,
-      "PREMYFUTURE_PREP": 300
-    }
-  },
-  "v070_flags": 17,
-  "v070_flagged_restored": 14,
-  "v070_removed": 30,
-  "v070_new": 28,
-  "browser_history_key": "tef_broad_exposure_v070_history"
+  "audio_new_ids": 37,
+  "new_dual_normal_mp3_to_synthesize": 64,
+  "audio_copy": 10,
+  "flags": 36,
+  "held": 2
 }
