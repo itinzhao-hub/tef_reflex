@@ -849,22 +849,27 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_47be3789a7b60e3a",
-    "text": "Chers visiteurs votre centre commercial montagne québec et partenaire du festival d'hiver de montagne, jusqu'au 15 février à l'achat de 150 dollars en carte cadeau un dépit rapide de parole recevez 2 passes au festival d'hiver de montagne d'une valeur de 60 dollars.",
+    "id": "BE_f147b6da8d764515",
+    "text": "Jusqu'au 15 février, à l'achat de 150 dollars en cartes-cadeaux, recevez deux passes au festival d'hiver, d'une valeur de 60 dollars.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_33556e0cf6c0ab",
     "source_set": "TEF_NEW-3",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 43,
+    "word_count": 21,
     "spans": [
       [
-        0,
+        14,
         43
       ]
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_47be3789a7b60e3a"
+    ],
+    "v073_original_span": "jusqu'au 15 février à l'achat de 150 dollars en carte cadeau un dépit rapide de parole recevez 2 passes au festival d'hiver de montagne d'une valeur de 60 dollars",
+    "v073_note": "已批准语境推断或截取"
   },
   {
     "id": "BE_d599b782a6c67d09",
@@ -1120,7 +1125,7 @@
   },
   {
     "id": "BE_5c6b64c8bf4e1a14",
-    "text": "Nous avions convié des sportifs de haut niveau des pédagogues et des parents d'élèves qui se sont réunis pour réfléchir ensemble sur les enjeux éducatifs du sport.",
+    "text": "Nous avions convié des sportifs de haut niveau, des pédagogues et des parents d'élèves qui se sont réunis pour réfléchir ensemble sur les enjeux éducatifs du sport.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_38e3f2b099e74e",
     "source_set": "TEF_NEW-3",
@@ -1134,7 +1139,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5c6b64c8bf4e1a14"
+    ],
+    "v073_original_span": "Nous avions convié des sportifs de haut niveau des pédagogues et des parents d'élèves qui se sont réunis pour réfléchir ensemble sur les enjeux éducatifs du sport",
+    "v073_note": "枚举停顿",
+    "audio_id": "BE_74bdae272ca5407a"
   },
   {
     "id": "BE_68674d965e4a2ada",
@@ -1155,22 +1166,27 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_60762f48c713d888",
-    "text": "Chez certains jeunes au nom de la performance à n'importe quel prix elle suscite bien souvent une violence principalement verbale mais aussi parfois physique, il se retrouve en dehors des murs de la classe en rapport direct avec l'autre.",
+    "id": "BE_36a47b0ae85f6f52",
+    "text": "Prenez les compétitions, par exemple. Chez certains jeunes, au nom de la performance à n'importe quel prix, elles suscitent bien souvent une violence principalement verbale, mais aussi parfois physique.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_38e3f2b099e74e",
     "source_set": "TEF_NEW-3",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 39,
+    "word_count": 29,
     "spans": [
       [
-        133,
-        172
+        128,
+        157
       ]
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_60762f48c713d888"
+    ],
+    "v073_original_span": "Prenez les compétitions par exemple Chez certains jeunes au nom de la performance à n'importe quel prix elle suscite bien souvent une violence principalement verbale mais aussi parfois physique",
+    "v073_note": "已批准语境推断或截取"
   },
   {
     "id": "BE_162ffdcd15e89cf2",
@@ -1581,13 +1597,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_f47ac422a4255ed1",
-    "text": "Et elle peut être précédée de sensations prémonitoires à type de somnolence de fatigue de fin de douleur abdominale euh, c'est en SAC, c'est une céphalée particulière.",
+    "id": "BE_4f39ac1d4ac704c6",
+    "text": "Et elle peut être précédée de sensations prémonitoires, à type de somnolence, de fatigue, de faim, de douleurs abdominales.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_4c339e8d5def2b",
     "source_set": "TEF_NEW-3",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 27,
+    "word_count": 19,
     "spans": [
       [
         149,
@@ -1596,7 +1612,12 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_f47ac422a4255ed1"
+    ],
+    "v073_original_span": "Et elle peut être précédée de sensations prémonitoires à type de somnolence de fatigue de fin de douleur abdominale euh c'est en SAC c'est une céphalée particulière",
+    "v073_note": "已批准语境推断或截取"
   },
   {
     "id": "BE_0d56af75b0bff07",
@@ -2143,8 +2164,8 @@
     "v072_original_span": "J'ai le Plaisir de vous annoncer que vous avez le poste vous serez en formation du 15 février au 26 février je vous ai envoyé un courriel avec des documents qu'il faut remplir puis me retourner"
   },
   {
-    "id": "BE_02af3a972af433b8",
-    "text": "Salut clyde dis-moi il y a un festival de neige à toronto.",
+    "id": "BE_e19ad89613980d9a",
+    "text": "Salut, Clyde ! Dis-moi, il y a un festival de neige à Toronto ?",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_5e7ea82e961e5f",
     "source_set": "TEF_NEW-3",
@@ -2158,16 +2179,21 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_02af3a972af433b8"
+    ],
+    "v073_original_span": "Salut clyde dis-moi il y a un festival de neige à toronto",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_506f705c11bf5ded",
-    "text": "Oui, on organise un grand événement festif Au Parc ipark, ça va être génial.",
+    "text": "Oui, on organise un grand événement festif !",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_5e7ea82e961e5f",
     "source_set": "TEF_NEW-3",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 14,
+    "word_count": 7,
     "spans": [
       [
         12,
@@ -2176,7 +2202,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_506f705c11bf5ded"
+    ],
+    "v073_original_span": "Oui on organise un grand événement festif Au Parc ipark ça va être génial",
+    "v073_note": "截去不确定地名",
+    "audio_id": "BE_7da2ba82e4e0edfb"
   },
   {
     "id": "BE_dd020eb34a861980",
@@ -2939,13 +2971,13 @@
     "v072_original_span": "Sébastien t'as vu mon courriel la réunion de cet après midi est reportée à demain même heure écoute débrouille toi mais sois à l'heure tu sais que le nouveau patron ne supporte pas Les gens qui arrivent en retard"
   },
   {
-    "id": "BE_5fe95957c3e29b8a",
-    "text": "Savoir s'il y a un chien un chat, une table, une chaise ou un collègue des milliers d'images avec des chiens des chats des tables des chaises.",
+    "id": "BE_72aeea06f8017ef2",
+    "text": "Pour savoir s'il y a un chien, un chat, une table ou une chaise, on collecte des milliers d'images avec des chiens, des chats, des tables, des chaises.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_8534f6d1640ef9",
     "source_set": "TEF_NEW-4",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 27,
+    "word_count": 28,
     "spans": [
       [
         69,
@@ -2954,16 +2986,21 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5fe95957c3e29b8a"
+    ],
+    "v073_original_span": "Savoir s'il y a un chien un chat une table une chaise ou un collègue des milliers d'images avec des chiens des chats des tables des chaises",
+    "v073_note": "已批准语境推断或截取"
   },
   {
     "id": "BE_604c53d1f3f815bd",
-    "text": "C'est pas super ordinateur en fait, c'est un programme qui tourne sur les réseaux d'ordinateurs de Google.",
+    "text": "En fait, c'est un programme qui tourne sur les réseaux d'ordinateurs de Google.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_8534f6d1640ef9",
     "source_set": "TEF_NEW-4",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 17,
+    "word_count": 13,
     "spans": [
       [
         462,
@@ -2972,7 +3009,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_604c53d1f3f815bd"
+    ],
+    "v073_original_span": "C'est pas super ordinateur en fait c'est un programme qui tourne sur les réseaux d'ordinateurs de Google",
+    "v073_note": "截取完整说明",
+    "audio_id": "BE_c738990b2966fe92"
   },
   {
     "id": "BE_3fa0fc5bc8973340",
@@ -3264,21 +3307,50 @@
   },
   {
     "id": "BE_5344b8dfd2123186",
-    "text": "-Ya des spaghettis ici.-Eh bein, je prendrai peut-être une pointe de pizza. » Limmense tente installée en soutien au mouvement des routiers sur le stationnement d'un stade à Ottawa bruisse d'activités.",
+    "text": "Eh bien, je prendrai peut-être une pointe de pizza.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_958ac018256290",
     "source_set": "TEF_NEW-1",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 31,
+    "word_count": 9,
     "spans": [
       [
-        0,
+        4,
+        13
+      ]
+    ],
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5344b8dfd2123186"
+    ],
+    "v073_original_span": "Eh bein je prendrai peut-être une pointe de pizza",
+    "v073_note": "分离对话和旁白",
+    "audio_id": "BE_c7620c5f04c79981"
+  },
+  {
+    "id": "BE_c6a1b2e171a8c813",
+    "text": "L'immense tente installée en soutien au mouvement des routiers, sur le stationnement d'un stade à Ottawa, bruisse d'activités.",
+    "origin_group": "AUTH_NEW",
+    "source_id": "IMG_958ac018256290",
+    "source_set": "TEF_NEW-1",
+    "ocr_status": "OCR_CANDIDATE",
+    "word_count": 18,
+    "spans": [
+      [
+        13,
         31
       ]
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5344b8dfd2123186"
+    ],
+    "v073_original_span": "Limmense tente installée en soutien au mouvement des routiers sur le stationnement d'un stade à Ottawa bruisse d'activités",
+    "v073_note": "分离对话和旁白"
   },
   {
     "id": "BE_62ff5f9c147953a",
@@ -3568,7 +3640,7 @@
   },
   {
     "id": "BE_89800faa694bd002",
-    "text": "Alexandre résume le camp, dressé pour les routiers: « T'as tout, de l'amour, de l'essence, du diesel, de la nourriture, tout, tout, tout, des lettres d'enfants.",
+    "text": "Alexandre résume le camp, dressé pour les routiers : « T'as tout, de l'amour, de l'essence, du diesel, de la nourriture, tout, tout, tout, des lettres d'enfants. »",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
@@ -3582,7 +3654,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_89800faa694bd002"
+    ],
+    "v073_original_span": "Alexandre résume le camp dressé pour les routiers T'as tout de l'amour de l'essence du diesel de la nourriture tout tout tout des lettres d'enfants",
+    "v073_note": "补齐引号",
+    "audio_id": "BE_1e3a8dca4e7319b5"
   },
   {
     "id": "BE_64b98f2f36417698",
@@ -3608,12 +3686,12 @@
   },
   {
     "id": "BE_294edc511b70edee",
-    "text": "Avec les restrictions qui a eu, tout était fermé.",
+    "text": "Avec les restrictions qu'il y a eu, tout était fermé.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 9,
+    "word_count": 10,
     "spans": [
       [
         124,
@@ -3622,16 +3700,22 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_294edc511b70edee"
+    ],
+    "v073_original_span": "Avec les restrictions qui a eu tout était fermé",
+    "v073_note": "语境补词",
+    "audio_id": "BE_3e51c1ec9946b26a"
   },
   {
     "id": "BE_5894e2193da7793a",
-    "text": "Tu as ceux quin'ont pas de toilettes dans leur camion, ils doivent faire leurs besoins dans leur camion.",
+    "text": "Tu as ceux qui n'ont pas de toilettes dans leur camion. Ils doivent faire leurs besoins dans leur camion.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 18,
+    "word_count": 19,
     "spans": [
       [
         133,
@@ -3640,11 +3724,17 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5894e2193da7793a"
+    ],
+    "v073_original_span": "Tu as ceux quin'ont pas de toilettes dans leur camion ils doivent faire leurs besoins dans leur camion",
+    "v073_note": "分词及断句",
+    "audio_id": "BE_4db18615045a5656"
   },
   {
     "id": "BE_490d09cfbe1d9d39",
-    "text": "C'est une vague de solidarité et damour indescriptible, que je nai jamais vue de ma vie.",
+    "text": "C'est une vague de solidarité et d'amour indescriptible, que je n'ai jamais vue de ma vie.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
@@ -3658,7 +3748,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_490d09cfbe1d9d39"
+    ],
+    "v073_original_span": "C'est une vague de solidarité et damour indescriptible que je nai jamais vue de ma vie",
+    "v073_note": "恢复省音",
+    "audio_id": "BE_878881f6f2d1f528"
   },
   {
     "id": "BE_e5e73f8826a67bb8",
@@ -3679,8 +3775,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_1fcdb5c6c2536892",
-    "text": "On vit la vraie vie, ça fait du bien, ça fait chaud au cceur.",
+    "id": "BE_ccfd1392c8e21f5e",
+    "text": "On vit la vraie vie, ça fait du bien, ça fait chaud au cœur.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
@@ -3694,7 +3790,12 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1fcdb5c6c2536892"
+    ],
+    "v073_original_span": "On vit la vraie vie ça fait du bien ça fait chaud au cceur",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_af777297730bc8b9",
@@ -3716,7 +3817,7 @@
   },
   {
     "id": "BE_ff03edb83e97b4c0",
-    "text": "Cette solidarité a aussi des conséquences politiques inattendues, comme le remarque ce retraité: « Avant le convoi 2022, j'étais fier d'être québécois.",
+    "text": "Cette solidarité a aussi des conséquences politiques inattendues, comme le remarque ce retraité : « Avant le convoi 2022, j'étais fier d'être québécois. »",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
@@ -3730,11 +3831,17 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_ff03edb83e97b4c0"
+    ],
+    "v073_original_span": "Cette solidarité a aussi des conséquences politiques inattendues comme le remarque ce retraité Avant le convoi 2022 j'étais fier d'être québécois",
+    "v073_note": "补齐引号",
+    "audio_id": "BE_142e78af40a139f2"
   },
   {
     "id": "BE_62d89353a7f3fb04",
-    "text": "Je ne croyais pas que le Canada pouvait être uni à ce point. » Séduit par le mouvement, ce routier du Québec passe plusieurs jours par semaine avec le convoi: « Ça fait chaud au coeur à voir!",
+    "text": "Je ne croyais pas que le Canada pouvait être uni à ce point. Séduit par le mouvement, ce routier du Québec passe plusieurs jours par semaine avec le convoi : « Ça fait chaud au cœur à voir ! »",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
@@ -3748,16 +3855,22 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_62d89353a7f3fb04"
+    ],
+    "v073_original_span": "Je ne croyais pas que le Canada pouvait être uni à ce point Séduit par le mouvement ce routier du Québec passe plusieurs jours par semaine avec le convoi Ça fait chaud au coeur à voir",
+    "v073_note": "清理跨段引号",
+    "audio_id": "BE_b6113ec05e1de0ad"
   },
   {
     "id": "BE_d44771109a10ab5d",
-    "text": "Autour de tout là tout le monde a un sourire dans la face, ca jase, on dit des niaiseries, surtout entre gars là! » Très bien organisé, le camp semble là pour rester.",
+    "text": "Tout le monde a un sourire dans la face, ça jase, on dit des niaiseries, surtout entre gars, là ! Très bien organisé, le camp semble là pour rester.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_a31b232c12187b",
     "source_set": "TEF_NEW-1",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 32,
+    "word_count": 28,
     "spans": [
       [
         386,
@@ -3766,7 +3879,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_d44771109a10ab5d"
+    ],
+    "v073_original_span": "Autour de tout là tout le monde a un sourire dans la face ca jase on dit des niaiseries surtout entre gars là Très bien organisé le camp semble là pour rester",
+    "v073_note": "截去不明开头并分句",
+    "audio_id": "BE_563ae66ec78fdbc0"
   },
   {
     "id": "BE_906528576e3fe412",
@@ -5174,26 +5293,31 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_42c1bc7c4005621c",
-    "text": "Malgré tout, Martial garde espoir. « Mais bon, ça ne m'empêche pas d'espérer d'être admis, et de faire les cours, bosser au maximum pour continuer ce que j'a, c'est ma motivation, c'est mon intérêt. » Infirmière Éaux tats-Unis.",
+    "id": "BE_d84786717b6185a2",
+    "text": "Malgré tout, Martial garde espoir. Mais bon, ça ne m'empêche pas d'espérer d'être admis et de faire les cours, bosser au maximum.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_df992780d8a215",
     "source_set": "TEF_NEW-2",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 36,
+    "word_count": 22,
     "spans": [
       [
         68,
-        104
+        90
       ]
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_42c1bc7c4005621c"
+    ],
+    "v073_original_span": "Malgré tout Martial garde espoir Mais bon ça ne m'empêche pas d'espérer d'être admis et de faire les cours bosser au maximum",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_f8a3ea83afcb3200",
-    "text": "Anna ne parvient pas à faire reconnaître sa formation pour venir travailler au Québec. « L'Ordre des infirmières du Québec propose seulement deux examens annuels par an,en mars et en septembre; vous devez donc attendre pour le passer.",
+    "text": "Anna ne parvient pas à faire reconnaître sa formation pour venir travailler au Québec. « L'Ordre des infirmières du Québec propose seulement deux examens annuels par an, en mars et en septembre. Vous devez donc attendre pour le passer. »",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_df992780d8a215",
     "source_set": "TEF_NEW-2",
@@ -5207,7 +5331,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_f8a3ea83afcb3200"
+    ],
+    "v073_original_span": "Anna ne parvient pas à faire reconnaître sa formation pour venir travailler au Québec L'Ordre des infirmières du Québec propose seulement deux examens annuels par an en mars et en septembre vous devez donc attendre pour le passer",
+    "v073_note": "引语及停顿",
+    "audio_id": "BE_a8c2297a318dfe60"
   },
   {
     "id": "BE_783c884dd96e86c9",
@@ -5229,7 +5359,7 @@
   },
   {
     "id": "BE_d811e13de5fbdbde",
-    "text": "On dit “Ah oui mais j'ai beaucoup d'expérience, ils vont prendre mon expérience en compte!”; mais une fois sur place, quand l'Ordre il fait l'analyse du dossier, il renvoie parce que, il faut le dire, cest suivant le pays d'origine.",
+    "text": "On dit : « Ah oui, mais j'ai beaucoup d'expérience, ils vont prendre mon expérience en compte ! » Mais une fois sur place, quand l'Ordre, il fait l'analyse du dossier, il renvoie parce que, il faut le dire, c'est suivant le pays d'origine.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_df992780d8a215",
     "source_set": "TEF_NEW-2",
@@ -5243,11 +5373,17 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_d811e13de5fbdbde"
+    ],
+    "v073_original_span": "On dit Ah oui mais j'ai beaucoup d'expérience ils vont prendre mon expérience en compte mais une fois sur place quand l'Ordre il fait l'analyse du dossier il renvoie parce que il faut le dire cest suivant le pays d'origine",
+    "v073_note": "恢复省音及口语停顿",
+    "audio_id": "BE_08f360d4880531a2"
   },
   {
     "id": "BE_ecfe3bbdfa3aa7ce",
-    "text": "Un Français il est pas traité comme quelqu'un qui vient de la Côte d'voire ni quelqu'un qui vient du Maroc.",
+    "text": "Un Français, il est pas traité comme quelqu'un qui vient de la Côte d'Ivoire ni quelqu'un qui vient du Maroc.",
     "origin_group": "AUTH_NEW",
     "source_id": "IMG_df992780d8a215",
     "source_set": "TEF_NEW-2",
@@ -5261,7 +5397,13 @@
     ],
     "rank": 0,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_ecfe3bbdfa3aa7ce"
+    ],
+    "v073_original_span": "Un Français il est pas traité comme quelqu'un qui vient de la Côte d'voire ni quelqu'un qui vient du Maroc",
+    "v073_note": "地名",
+    "audio_id": "BE_380d2862db0d46e4"
   },
   {
     "id": "BE_958b66b0b5cae369",
@@ -8088,23 +8230,31 @@
   },
   {
     "id": "BE_11fbd3d6236f077",
-    "text": "Chez certains jeunes, au nom de la performance à n'importe quel prix,",
+    "text": "Chez certains jeunes, au nom de la performance à n'importe quel prix, elles suscitent bien souvent une violence principalement verbale, mais aussi parfois physique.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_PX_N3_SPORT_CAUSE",
     "source_set": "NEW_3",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 12,
+    "word_count": 24,
     "spans": [
       [
         14,
         26
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_11fbd3d6236f077"
+    ],
+    "v073_original_span": "Chez certains jeunes au nom de la performance à n'importe quel prix",
+    "v073_note": "同源补全主句",
+    "audio_id": "BE_b5c4fb0b148ae646"
   },
   {
     "id": "BE_1f7ad27c7aab119",
-    "text": "elle suscite bien souvent une violence principalement verbale mais aussi parfois physique.",
+    "text": "Elles suscitent bien souvent une violence principalement verbale, mais aussi parfois physique.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_PX_N3_SPORT_CAUSE",
     "source_set": "NEW_3",
@@ -8116,39 +8266,63 @@
         38
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1f7ad27c7aab119"
+    ],
+    "v073_original_span": "elle suscite bien souvent une violence principalement verbale mais aussi parfois physique",
+    "v073_note": "与第34条统一复数",
+    "audio_id": "BE_bd1c3fa1a5be996b"
   },
   {
     "id": "BE_4b4090874951541",
-    "text": "qui grâce à leur cohérence et à leur responsabilité,",
+    "text": "La création d'équipes d'éducateurs et de parents d'élèves volontaires qui, grâce à leur cohérence et à leur responsabilité, remettent à l'ordre du jour le respect des règles.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_PX_N3_SPORT_SOL",
     "source_set": "NEW_3",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 9,
+    "word_count": 27,
     "spans": [
       [
         9,
         18
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_4b4090874951541"
+    ],
+    "v073_original_span": "qui grâce à leur cohérence et à leur responsabilité",
+    "v073_note": "同源补回先行词及谓语",
+    "audio_id": "BE_c34fb740909eea8c"
   },
   {
     "id": "BE_65940b42a0784d4",
-    "text": "remettent à l'ordre du jour le respect des règles, le respect de l'autre,",
+    "text": "Le respect des règles, le respect de l'autre, le respect du corps et le développement de la confiance en soi.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_PX_N3_SPORT_SOL",
     "source_set": "NEW_3",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 13,
+    "word_count": 20,
     "spans": [
       [
         18,
         31
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_65940b42a0784d4"
+    ],
+    "v073_original_span": "remettent à l'ordre du jour le respect des règles le respect de l'autre",
+    "v073_note": "同源补全枚举",
+    "audio_id": "BE_9c62f3f850c161c1"
   },
   {
     "id": "BE_7071224bf53a616",
@@ -9400,19 +9574,27 @@
   },
   {
     "id": "BE_469b84134224e0a",
-    "text": "Malgré tout, Martial garde espoir. Anna ne parvient pas à faire reconnaître sa formation pour venir travailler au Québec.",
+    "text": "Cependant, il reçoit une lettre lui expliquant qu'il doit reprendre des études universitaires pendant plus d'un an. Malgré tout, Martial garde espoir.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_X2_IMMIGRANT",
     "source_set": "NEW_2",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 19,
+    "word_count": 22,
     "spans": [
       [
-        32,
-        51
+        15,
+        37
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_469b84134224e0a"
+    ],
+    "v073_original_span": "Cependant il reçoit une lettre lui expliquant qu'il doit reprendre des études universitaires pendant plus d'un an Malgré tout Martial garde espoir",
+    "v073_note": "去除跨人物拼接",
+    "audio_id": "BE_63e4d1ccbd51c4bf"
   },
   {
     "id": "BE_94df64507bfecfd",
@@ -9672,23 +9854,31 @@
   },
   {
     "id": "BE_90c5b024505b9b0",
-    "text": "La migraine est une céphalée particulière. Elle s'installe progressivement et le plus souvent unilatérale.",
+    "text": "La migraine est une céphalée particulière. Elle s'installe progressivement et est le plus souvent unilatérale.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_X3_MIGRAINE",
     "source_set": "NEW_3",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 14,
+    "word_count": 15,
     "spans": [
       [
         0,
         14
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_90c5b024505b9b0"
+    ],
+    "v073_original_span": "La migraine est une céphalée particulière Elle s'installe progressivement et le plus souvent unilatérale",
+    "v073_note": "补系动词",
+    "audio_id": "BE_03e5851a7189a77e"
   },
   {
     "id": "BE_b8aa569b4630619",
-    "text": "Elle peut durer de quatre heures à trois jours. Elle est particulièrement longue,",
+    "text": "Elle peut durer de quatre heures à trois jours. Elle est particulièrement longue.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_X3_MIGRAINE",
     "source_set": "NEW_3",
@@ -9700,23 +9890,39 @@
         27
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_b8aa569b4630619"
+    ],
+    "v073_original_span": "Elle peut durer de quatre heures à trois jours Elle est particulièrement longue",
+    "v073_note": "句尾停顿",
+    "audio_id": "BE_c36230c791345b65"
   },
   {
     "id": "BE_cec6fcf354c5b39",
-    "text": "d'une gêne à la lumière ou d'une gêne au bruit.",
+    "text": "Elle s'accompagne le plus souvent de nausées, de vomissements, d'une gêne à la lumière ou d'une gêne au bruit.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_X3_MIGRAINE",
     "source_set": "NEW_3",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 10,
+    "word_count": 19,
     "spans": [
       [
         40,
         50
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_cec6fcf354c5b39"
+    ],
+    "v073_original_span": "d'une gêne à la lumière ou d'une gêne au bruit",
+    "v073_note": "同源补全主干",
+    "audio_id": "BE_83a1eeef17dc0c09"
   },
   {
     "id": "BE_ace3a37ada3d1a5",
@@ -9838,35 +10044,51 @@
   },
   {
     "id": "BE_88dac0298f8adb7",
-    "text": "Quand on veut entraîner une machine à reconnaître des objets dans les images,",
+    "text": "Quand on veut entraîner une machine à reconnaître des objets dans les images, on lui montre des milliers d'images avec des chiens, des chats, des tables.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_X4_AI",
     "source_set": "NEW_4",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 13,
+    "word_count": 26,
     "spans": [
       [
         0,
         13
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_88dac0298f8adb7"
+    ],
+    "v073_original_span": "Quand on veut entraîner une machine à reconnaître des objets dans les images",
+    "v073_note": "旧版同源补全主句",
+    "audio_id": "BE_12cd8bac4e571c7d"
   },
   {
     "id": "BE_6ddaf88ea3f16eb",
-    "text": "on lui montre des milliers d'images avec des chiens, des chats, des tables,",
+    "text": "On lui montre des milliers d'images avec des chiens, des chats, des tables, des chaises.",
     "origin_group": "AUTH_NEW",
     "source_id": "V061_X4_AI",
     "source_set": "NEW_4",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 13,
+    "word_count": 15,
     "spans": [
       [
         13,
         26
       ]
     ],
-    "rank": 0
+    "rank": 0,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_6ddaf88ea3f16eb"
+    ],
+    "v073_original_span": "on lui montre des milliers d'images avec des chiens des chats des tables",
+    "v073_note": "枚举收尾",
+    "audio_id": "BE_cdc5fbc3848af0d0"
   },
   {
     "id": "BE_5a83836c4c73cfd",
@@ -10933,8 +11155,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_3cb80d7cad5a48d1",
-    "text": "Enfin, vendredi, je déjeune avec Pierre rue Victor Hugo dans une brasserie.",
+    "id": "BE_3e60e020ab321cde",
+    "text": "Enfin, vendredi, je déjeune avec Pierre, rue Victor Hugo, dans une brasserie.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0159a23a61f14b",
     "source_set": "TEF_BEFORE_1",
@@ -10948,7 +11170,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_3cb80d7cad5a48d1"
+    ],
+    "v073_original_span": "Enfin vendredi je déjeune avec Pierre rue Victor Hugo dans une brasserie",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_c20b1c8e13a426f",
@@ -11600,7 +11827,7 @@
   },
   {
     "id": "BE_f00fcd03282be4ef",
-    "text": "Nicole Nota est la première femme responsable d'une grande confédération syndicale, et à ce titre, elle appartient déjà à l'histoire des femmes.",
+    "text": "Nicole Notat est la première femme responsable d'une grande confédération syndicale, et à ce titre, elle appartient déjà à l'histoire des femmes.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
@@ -11614,11 +11841,17 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_f00fcd03282be4ef"
+    ],
+    "v073_original_span": "Nicole Nota est la première femme responsable d'une grande confédération syndicale et à ce titre elle appartient déjà à l'histoire des femmes",
+    "v073_note": "姓氏",
+    "audio_id": "BE_ffbc034f6a9bc97f"
   },
   {
     "id": "BE_3a043bbad9c2f1d4",
-    "text": "La cinquantaine, aimable, élégante, attentive aux autres, cette syndicaliste parle avec une sincérités.",
+    "text": "La cinquantaine, aimable, élégante, attentive aux autres, cette syndicaliste parle avec une sincérité.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
@@ -11632,7 +11865,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_3a043bbad9c2f1d4"
+    ],
+    "v073_original_span": "La cinquantaine aimable élégante attentive aux autres cette syndicaliste parle avec une sincérités",
+    "v073_note": "单复数",
+    "audio_id": "BE_02667031da456a3e"
   },
   {
     "id": "BE_c4bd4c2d144b35f6",
@@ -11654,12 +11893,12 @@
   },
   {
     "id": "BE_1d7d3760d30c66d2",
-    "text": "Le Madame Notat, au cours de votre montée vers les responsabilités, le fait d'être une femme a-t-il été un handicap?",
+    "text": "Madame Notat, au cours de votre montée vers les responsabilités, le fait d'être une femme a-t-il été un handicap ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 20,
+    "word_count": 19,
     "spans": [
       [
         53,
@@ -11668,11 +11907,17 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1d7d3760d30c66d2"
+    ],
+    "v073_original_span": "Le Madame Notat au cours de votre montée vers les responsabilités le fait d'être une femme a-t-il été un handicap",
+    "v073_note": "去标签",
+    "audio_id": "BE_4b3a50913b2071d0"
   },
   {
-    "id": "BE_c173a2db390711d8",
-    "text": "Je me suis retrouvée en position de EL à partir de ce moment-là, j'ai été évidemment soupçonnée de vouloir le pouvoir et je n'ai jamais réussi à me dégager de cette étiquette.",
+    "id": "BE_a99d0730c805ade9",
+    "text": "Je me suis retrouvée en position de désignée. À partir de ce moment-là, j'ai été évidemment soupçonnée de vouloir le pouvoir et je n'ai jamais réussi à me dégager de cette étiquette.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
@@ -11686,52 +11931,91 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_c173a2db390711d8"
+    ],
+    "v073_original_span": "Je me suis retrouvée en position de EL à partir de ce moment-là j'ai été évidemment soupçonnée de vouloir le pouvoir et je n'ai jamais réussi à me dégager de cette étiquette",
+    "v073_note": "已批准修订"
   },
   {
-    "id": "BE_41a368d76477af06",
-    "text": "Je n'avais pas du tout l'ambition d'être Le Etre numéro un, c'est spécialement difficile pour une femme?",
+    "id": "BE_92fcb6a9574bbc41",
+    "text": "Je n'avais pas du tout l'ambition d'être numéro un.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 17,
+    "word_count": 9,
     "spans": [
       [
         158,
+        165
+      ]
+    ],
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_41a368d76477af06"
+    ],
+    "v073_original_span": "Je n'avais pas du tout l'ambition d'être",
+    "v073_note": "已批准拆分"
+  },
+  {
+    "id": "BE_9405dec9a56a8108",
+    "text": "Être numéro un, c'est spécialement difficile pour une femme ?",
+    "origin_group": "AUTH_OLD",
+    "source_id": "IMG_0876574f99553f",
+    "source_set": "TEF_BEFORE_11",
+    "ocr_status": "OCR_CANDIDATE",
+    "word_count": 9,
+    "spans": [
+      [
+        166,
         175
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_41a368d76477af06"
+    ],
+    "v073_original_span": "Etre numéro un c'est spécialement difficile pour une femme",
+    "v073_note": "已批准拆分"
   },
   {
     "id": "BE_706124ac57653ceb",
-    "text": "Malgré les apparences, les femmes doivent se forcer pour sortir d'une réserve qui leur est naturelle, v Le Pourquoi les femmes hésitent-elles à entrer en politique?",
+    "text": "Oui, même si tout le monde s'imagine le contraire. Malgré les apparences, les femmes doivent se forcer pour sortir d'une réserve qui leur est naturelle.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 26,
+    "word_count": 25,
     "spans": [
       [
-        186,
-        212
+        177,
+        202
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_706124ac57653ceb"
+    ],
+    "v073_original_span": "Oui même si tout le monde s'imagine le contraire Malgré les apparences les femmes doivent se forcer pour sortir d'une réserve qui leur est naturelle",
+    "v073_note": "还原连续回答",
+    "audio_id": "BE_9c0d2b16aa77dbcf"
   },
   {
     "id": "BE_68f6215313ec648b",
-    "text": "Le Ont-elles réellement moins le goût pour le pouvoir que les hommes?",
+    "text": "Ont-elles réellement moins le goût pour le pouvoir que les hommes ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 12,
+    "word_count": 11,
     "spans": [
       [
         242,
@@ -11740,7 +12024,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_68f6215313ec648b"
+    ],
+    "v073_original_span": "Le Ont-elles réellement moins le goût pour le pouvoir que les hommes",
+    "v073_note": "去标签",
+    "audio_id": "BE_4342efe71bcbbb6e"
   },
   {
     "id": "BE_3115a3bfc84ca56e",
@@ -11761,8 +12051,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_0ac42d874dfc0676",
-    "text": "Elles subissent un conditionnement qui leur fait croire que ces responsabilités sont réservées aux hommes, 11 y a des résistances dans Ja tête des femmes, mais je pense que les résistance les plus importantes sont dans l'environnement, Dans le refus plus ou moins avoué des hommes.",
+    "id": "BE_506a5d40216468e9",
+    "text": "Elles subissent un conditionnement qui leur fait croire que ces responsabilités sont réservées aux hommes. Il y a des résistances dans la tête des femmes, mais je pense que les résistances les plus importantes sont dans l'environnement, dans le refus plus ou moins avoué des hommes.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_0876574f99553f",
     "source_set": "TEF_BEFORE_11",
@@ -11776,7 +12066,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_0ac42d874dfc0676"
+    ],
+    "v073_original_span": "Elles subissent un conditionnement qui leur fait croire que ces responsabilités sont réservées aux hommes 11 y a des résistances dans Ja tête des femmes mais je pense que les résistance les plus importantes sont dans l'environnement Dans le refus plus ou moins avoué des hommes",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_585ddce2daafb63f",
@@ -11851,8 +12146,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_a1d781f8291aff42",
-    "text": "Denis, tu peux passer chez moi et m'afporter les livres dont j'ai besoin.",
+    "id": "BE_9b30ddfc0e7587ed",
+    "text": "Denis, tu peux passer chez moi et m'apporter les livres dont j'ai besoin ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_089fdcff782ca5",
     "source_set": "TEF_BEFORE_7",
@@ -11866,7 +12161,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_a1d781f8291aff42"
+    ],
+    "v073_original_span": "Denis tu peux passer chez moi et m'afporter les livres dont j'ai besoin",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_4ccc10245780375b",
@@ -11906,12 +12206,12 @@
   },
   {
     "id": "BE_ab6a84a2e101beaa",
-    "text": "À: Demain matin, je n'aurai pas de cours, ça te va?",
+    "text": "Demain matin, je n'aurai pas de cours, ça te va ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_089fdcff782ca5",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 11,
+    "word_count": 10,
     "spans": [
       [
         28,
@@ -11920,7 +12220,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_ab6a84a2e101beaa"
+    ],
+    "v073_original_span": "À Demain matin je n'aurai pas de cours ça te va",
+    "v073_note": "去标签",
+    "audio_id": "BE_f36d29f280d4d20b"
   },
   {
     "id": "BE_6c629359d5c7dc11",
@@ -11996,30 +12302,59 @@
   },
   {
     "id": "BE_e168f4da66704291",
-    "text": "Oui, c'est vrai, après le cours, je dois aller tout de suite chez ma dentiste, car j'ai rendez-vous à À: Et le soir, tu as encore rendez-vous?",
+    "text": "Oui, c'est vrai, après le cours, je dois aller tout de suite chez ma dentiste, car j'ai rendez-vous à cinq heures dix.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_089fdcff782ca5",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 27,
+    "word_count": 22,
     "spans": [
       [
         111,
+        130
+      ]
+    ],
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_e168f4da66704291"
+    ],
+    "v073_original_span": "Oui c'est vrai après le cours je dois aller tout de suite chez ma dentiste car j'ai rendez-vous à",
+    "v073_note": "还原时间并拆分问答",
+    "audio_id": "BE_b76c8b6c07d5476c"
+  },
+  {
+    "id": "BE_c5f83488a6a325f3",
+    "text": "Et le soir, tu as encore rendez-vous ?",
+    "origin_group": "AUTH_OLD",
+    "source_id": "IMG_089fdcff782ca5",
+    "source_set": "TEF_BEFORE_7",
+    "ocr_status": "OCR_CANDIDATE",
+    "word_count": 7,
+    "spans": [
+      [
+        131,
         138
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_e168f4da66704291"
+    ],
+    "v073_original_span": "Et le soir tu as encore rendez-vous",
+    "v073_note": "还原时间并拆分问答"
   },
   {
     "id": "BE_5a6bb6b870f3bbd5",
-    "text": "Je suis vraiment désolé, mon emploi du temps est très chargé, il y aura une réunion de notre bicyclub à 8:30, ça, c'est décidé il y a une semaine.",
+    "text": "Je suis vraiment désolé, mon emploi du temps est très chargé. Il y aura une réunion de notre bicyclub à huit heures et demie. Ça s'est décidé il y a une semaine.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_089fdcff782ca5",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 30,
+    "word_count": 32,
     "spans": [
       [
         138,
@@ -12028,7 +12363,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5a6bb6b870f3bbd5"
+    ],
+    "v073_original_span": "Je suis vraiment désolé mon emploi du temps est très chargé il y aura une réunion de notre bicyclub à 8 30 ça c'est décidé il y a une semaine",
+    "v073_note": "时间读法与代词式动词",
+    "audio_id": "BE_700bf0a0c60099fd"
   },
   {
     "id": "BE_fe5f380d60c45c1d",
@@ -14137,13 +14478,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_4f76d4490fd3c6e9",
-    "text": "Mon but est de développer la vie nier et j'ai aussi l'intention d'encourager le dialigue entre riverains, à la fois pour régler tous les petits problèmes de vie quotidienne mais aussi pour imaginer des projets qui améliorent notre cadre de vie.",
+    "id": "BE_44e9a60695986d81",
+    "text": "Mon but est de développer la vie de quartier et j'ai aussi l'intention d'encourager le dialogue entre riverains, à la fois pour régler tous les petits problèmes de vie quotidienne, mais aussi pour imaginer des projets qui améliorent notre cadre de vie.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_1c6d3c19cb6acc",
     "source_set": "TEF_BEFORE_6",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 41,
+    "word_count": 42,
     "spans": [
       [
         52,
@@ -14152,7 +14493,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_4f76d4490fd3c6e9"
+    ],
+    "v073_original_span": "Mon but est de développer la vie nier et j'ai aussi l'intention d'encourager le dialigue entre riverains à la fois pour régler tous les petits problèmes de vie quotidienne mais aussi pour imaginer des projets qui améliorent notre cadre de vie",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_34c34e2c47aa0861",
@@ -14246,7 +14592,7 @@
   },
   {
     "id": "BE_a4c299c3e22d19f6",
-    "text": "Bon je vous laisse maintenant la parole.",
+    "text": "Bon, je vous laisse maintenant la parole.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_1c6d3c19cb6acc",
     "source_set": "TEF_BEFORE_6",
@@ -14260,7 +14606,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_a4c299c3e22d19f6"
+    ],
+    "v073_original_span": "Bon je vous laisse maintenant la parole",
+    "v073_note": "停顿",
+    "audio_id": "BE_f982b91520f85fef"
   },
   {
     "id": "BE_d2fb64c845d7e8ab",
@@ -15361,7 +15713,7 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_ccb68a3fcb4db96d",
+    "id": "BE_66358dcde90ad84c",
     "text": "C'est vrai, mon père était là.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_23d14eda023dd2",
@@ -15376,7 +15728,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_ccb68a3fcb4db96d"
+    ],
+    "v073_original_span": "C'est vrai mon père était là",
+    "v073_note": "解除误标，复用音频",
+    "reuse_audio": "BE_ccb68a3fcb4db96d"
   },
   {
     "id": "BE_05e07c89adfba86b",
@@ -17197,13 +17555,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_eb46b53ca61d3189",
-    "text": "Je ne vais pas souvent au bois de Boulogne, mais àl Toute la famille.",
+    "id": "BE_0f02b2e1f2c7ccdf",
+    "text": "Je ne vais pas souvent au bois de Boulogne, mais à l'autre, celui de Vincennes.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_365505e67c271b",
     "source_set": "TEF_BEFORE_3",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 14,
+    "word_count": 15,
     "spans": [
       [
         7,
@@ -17212,11 +17570,16 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_eb46b53ca61d3189"
+    ],
+    "v073_original_span": "Je ne vais pas souvent au bois de Boulogne mais àl Toute la famille",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_dd3ed6236e4a28c5",
-    "text": "Il sont aussi foux de vélo, mon mari préfère la marche, il adore la fraîcheur.",
+    "text": "Ils sont aussi fous de vélo. Mon mari préfère la marche, il adore la fraîcheur.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_365505e67c271b",
     "source_set": "TEF_BEFORE_3",
@@ -17230,7 +17593,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_dd3ed6236e4a28c5"
+    ],
+    "v073_original_span": "Il sont aussi foux de vélo mon mari préfère la marche il adore la fraîcheur",
+    "v073_note": "拼写及分句",
+    "audio_id": "BE_7e1b84b6037d50e9"
   },
   {
     "id": "BE_bbbe74a7a5a09adb",
@@ -18044,7 +18413,7 @@
   },
   {
     "id": "BE_07a68c10de4a050",
-    "text": "Je ne connais pas mon père, Je le connais si peu que je ne lai jamais appelé papa.",
+    "text": "Je ne connais pas mon père. Je le connais si peu que je ne l'ai jamais appelé papa.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_3c28ad31d71a14",
     "source_set": "TEF_BEFORE_11",
@@ -18058,29 +18427,17 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
-  },
-  {
-    "id": "BE_af721469dce72d8",
-    "text": "J'en ai beaucoup souftert, Aujourd'hui, je ne le vois pratiquement jamais.",
-    "origin_group": "AUTH_OLD",
-    "source_id": "IMG_3c28ad31d71a14",
-    "source_set": "TEF_BEFORE_11",
-    "ocr_status": "OCR_CANDIDATE",
-    "word_count": 11,
-    "spans": [
-      [
-        32,
-        43
-      ]
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_07a68c10de4a050"
     ],
-    "rank": 1,
-    "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "v073_original_span": "Je ne connais pas mon père Je le connais si peu que je ne lai jamais appelé papa",
+    "v073_note": "省音及断句",
+    "audio_id": "BE_934071dd2e94aa1a"
   },
   {
-    "id": "BE_76a7372a0aa08f6f",
-    "text": "J'ai des enfants et cela m'aura au moins servi à ne pas agir de mème avec mes pOSSses.",
+    "id": "BE_8ae3ffa1e2b83a6f",
+    "text": "J'ai des enfants et cela m'aura au moins servi à ne pas agir de même avec mes gosses.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_3c28ad31d71a14",
     "source_set": "TEF_BEFORE_11",
@@ -18094,7 +18451,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_76a7372a0aa08f6f"
+    ],
+    "v073_original_span": "J'ai des enfants et cela m'aura au moins servi à ne pas agir de mème avec mes pOSSses",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_3017af8e1e11e87b",
@@ -19088,7 +19450,7 @@
   },
   {
     "id": "BE_7d5ba86244c71e7",
-    "text": "Voici nos prévisions météos pour la journée de demain, samedi 14 mai.",
+    "text": "Voici nos prévisions météo pour la journée de demain, samedi 14 mai.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_46650046a820db",
     "source_set": "TEF_BEFORE_8",
@@ -19102,11 +19464,17 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_7d5ba86244c71e7"
+    ],
+    "v073_original_span": "Voici nos prévisions météos pour la journée de demain samedi 14 mai",
+    "v073_note": "拼写",
+    "audio_id": "BE_28d2be958680e749"
   },
   {
-    "id": "BE_394e7643b29e8b9c",
-    "text": "Le nord de l'Europe gardera un beau soleil alos que le sud va rester sous un ciel nuageux.",
+    "id": "BE_adce21911e6c9f78",
+    "text": "Le nord de l'Europe gardera un beau soleil, alors que le sud va rester sous un ciel nuageux.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_46650046a820db",
     "source_set": "TEF_BEFORE_8",
@@ -19120,7 +19488,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_394e7643b29e8b9c"
+    ],
+    "v073_original_span": "Le nord de l'Europe gardera un beau soleil alos que le sud va rester sous un ciel nuageux",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_fcf8f4fd9aaeaa14",
@@ -20113,13 +20486,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_2f0525ba01033345",
-    "text": "Le transport aérien mondial est en train dei le revers le plus grave de son histoire en raison de l'épidémie de pneumonie atypique qui a tué près de 600 personnes dans le monde, le virus s'étant diffusé via les voyages en avion.",
+    "id": "BE_d00eceea584e1f49",
+    "text": "Le transport aérien mondial est en train de subir le revers le plus grave de son histoire, en raison de l'épidémie de pneumonie atypique qui a tué près de 600 personnes dans le monde, le virus s'étant diffusé via les voyages en avion.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_52a656acb69500",
     "source_set": "TEF_BEFORE_9",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 42,
+    "word_count": 43,
     "spans": [
       [
         0,
@@ -20128,7 +20501,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_2f0525ba01033345"
+    ],
+    "v073_original_span": "Le transport aérien mondial est en train dei le revers le plus grave de son histoire en raison de l'épidémie de pneumonie atypique qui a tué près de 600 personnes dans le monde le virus s'étant diffusé via les voyages en avion",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_fcb60b9e3a81df9a",
@@ -22849,8 +23227,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_b032ede9a1acae1",
-    "text": "Ga fait un an que je cherche un emploi et je commence à me décourager sérieusement.",
+    "id": "BE_5d71bce1f735e976",
+    "text": "Ça fait un an que je cherche un emploi et je commence à me décourager sérieusement.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_6fbf73c38041ff",
     "source_set": "TEF_BEFORE_14",
@@ -22864,7 +23242,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_b032ede9a1acae1"
+    ],
+    "v073_original_span": "Ga fait un an que je cherche un emploi et je commence à me décourager sérieusement",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_838ea1495319083f",
@@ -24883,13 +25266,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_badefb9664f82989",
-    "text": "re un invité modèle, il y a quelques règles de base et des SHOP à een.",
+    "id": "BE_4b0e24d1bcb46fbb",
+    "text": "Pour être un invité modèle, il y a quelques règles de base à retenir.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_867732c2b149a3",
     "source_set": "TEF_BEFORE_8",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 16,
+    "word_count": 14,
     "spans": [
       [
         0,
@@ -24898,7 +25281,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_badefb9664f82989"
+    ],
+    "v073_original_span": "re un invité modèle il y a quelques règles de base et des SHOP à een",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_e086f2b2897b8158",
@@ -26323,22 +26711,50 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_1b45ab9fa67fe707",
-    "text": "Rassurez-nous, Bernard Lahire, une société démocratique aujourd'hui n'a-t-elle pas à mettre au premier rang de ses priorités l'accès à la lecture et à l'écriture pour tous les Comment ne pas souscrire entièrement à cet idéal!",
+    "id": "BE_1feea4f8e65a7889",
+    "text": "Rassurez-nous, Bernard Lahire, une société démocratique, aujourd'hui, n'a-t-elle pas à mettre au premier rang de ses priorités l'accès à la lecture et à l'écriture pour tous les citoyens ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_9bd988800d1e76",
     "source_set": "TEF_BEFORE_14",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 35,
+    "word_count": 28,
     "spans": [
       [
         0,
+        27
+      ]
+    ],
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1b45ab9fa67fe707"
+    ],
+    "v073_original_span": "Rassurez-nous Bernard Lahire une société démocratique aujourd'hui n'a-t-elle pas à mettre au premier rang de ses priorités l'accès à la lecture et à l'écriture pour tous les",
+    "v073_note": "已批准拆分"
+  },
+  {
+    "id": "BE_96a6789bdc4903f9",
+    "text": "Comment ne pas souscrire entièrement à cet idéal !",
+    "origin_group": "AUTH_OLD",
+    "source_id": "IMG_9bd988800d1e76",
+    "source_set": "TEF_BEFORE_14",
+    "ocr_status": "OCR_CANDIDATE",
+    "word_count": 8,
+    "spans": [
+      [
+        27,
         35
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1b45ab9fa67fe707"
+    ],
+    "v073_original_span": "Comment ne pas souscrire entièrement à cet idéal",
+    "v073_note": "已批准拆分"
   },
   {
     "id": "BE_8e315f879f9a03f2",
@@ -26989,31 +27405,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_375c620cb0b438a2",
-    "text": "Vous savez que les médecins en registrent beaucoup plus de problèmes respiratoires graves quand il y a des pics de pollutions.",
+    "id": "BE_bca5eb57c7169ec5",
+    "text": "Pour les enfants, les personnes âgées ou les asthmatiques, c'est une catastrophe ! Et ce n'est pas seulement comme ça que la voiture tue ou fait du mal.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_9f51030c75745f",
     "source_set": "TEF_BEFORE_10",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 21,
-    "spans": [
-      [
-        53,
-        74
-      ]
-    ],
-    "rank": 1,
-    "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
-  },
-  {
-    "id": "BE_552e1682703bb7bc",
-    "text": "Pour les enfants, les enfants, les personnes âgées ou les asthmatiques, c'est une Et ce n'est pas seulement comme ça que la voiture tue ou fait du mal.",
-    "origin_group": "AUTH_OLD",
-    "source_id": "IMG_9f51030c75745f",
-    "source_set": "TEF_BEFORE_10",
-    "ocr_status": "OCR_CANDIDATE",
-    "word_count": 28,
+    "word_count": 27,
     "spans": [
       [
         74,
@@ -27022,7 +27420,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_552e1682703bb7bc"
+    ],
+    "v073_original_span": "Pour les enfants les enfants les personnes âgées ou les asthmatiques c'est une Et ce n'est pas seulement comme ça que la voiture tue ou fait du mal",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_e04a26f6d5feb4d2",
@@ -27512,7 +27915,7 @@
   },
   {
     "id": "BE_99673b912ee86c72",
-    "text": "Comme je me suis toujours beaucoup intéressée à l'art afrivain, j'ai saisi l'occasion pour prendre un congé d'un an.",
+    "text": "Comme je me suis toujours beaucoup intéressée à l'art africain, j'ai saisi l'occasion pour prendre un congé d'un an.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_a43bffdbee237c",
     "source_set": "TEF_BEFORE_10",
@@ -27526,11 +27929,17 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_99673b912ee86c72"
+    ],
+    "v073_original_span": "Comme je me suis toujours beaucoup intéressée à l'art afrivain j'ai saisi l'occasion pour prendre un congé d'un an",
+    "v073_note": "拼写",
+    "audio_id": "BE_7bb392c08f087ed7"
   },
   {
     "id": "BE_73f854b50364ecd",
-    "text": "Il faut dire que j'ai un très bon ami qui habite à Abidjian.",
+    "text": "Il faut dire que j'ai un très bon ami qui habite à Abidjan.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_a43bffdbee237c",
     "source_set": "TEF_BEFORE_10",
@@ -27544,7 +27953,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_73f854b50364ecd"
+    ],
+    "v073_original_span": "Il faut dire que j'ai un très bon ami qui habite à Abidjian",
+    "v073_note": "地名",
+    "audio_id": "BE_4fc4721bff9e5d57"
   },
   {
     "id": "BE_75ac16152744916f",
@@ -27566,21 +27981,50 @@
   },
   {
     "id": "BE_83b28fb5fffc9ea1",
-    "text": "Pourquoi avez-vous quitté votre poste de Président-Directeur Général pour partir sur un Pour diverses raisons: parce que j'en avais assez de la routine.",
+    "text": "Pourquoi avez-vous quitté votre poste de président-directeur général pour partir sur un voilier ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_a43bffdbee237c",
     "source_set": "TEF_BEFORE_10",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 23,
+    "word_count": 13,
     "spans": [
       [
         133,
+        145
+      ]
+    ],
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_83b28fb5fffc9ea1"
+    ],
+    "v073_original_span": "Pourquoi avez-vous quitté votre poste de Président-Directeur Général pour partir sur un",
+    "v073_note": "补回名词并拆分问答",
+    "audio_id": "BE_12268075ae4bdc69"
+  },
+  {
+    "id": "BE_a86798a19cdac42d",
+    "text": "Pour diverses raisons, parce que j'en avais assez de la routine.",
+    "origin_group": "AUTH_OLD",
+    "source_id": "IMG_a43bffdbee237c",
+    "source_set": "TEF_BEFORE_10",
+    "ocr_status": "OCR_CANDIDATE",
+    "word_count": 11,
+    "spans": [
+      [
+        145,
         156
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_83b28fb5fffc9ea1"
+    ],
+    "v073_original_span": "Pour diverses raisons parce que j'en avais assez de la routine",
+    "v073_note": "补回名词并拆分问答"
   },
   {
     "id": "BE_be1aef7dba7bdb49",
@@ -27655,8 +28099,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_d6fa7daa0652aa62",
-    "text": "C'est comme ça qu'un jour où un de eurs principaux était malade, on m'a demandé de la remplacer.",
+    "id": "BE_7369513c9c992b06",
+    "text": "C'est comme ça qu'un jour où un des acteurs principaux était malade, on m'a demandé de le remplacer.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_a43bffdbee237c",
     "source_set": "TEF_BEFORE_10",
@@ -27670,16 +28114,21 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_d6fa7daa0652aa62"
+    ],
+    "v073_original_span": "C'est comme ça qu'un jour où un de eurs principaux était malade on m'a demandé de la remplacer",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_39e997a70adc400f",
-    "text": "S'il n'avait jamais été un devenu notaire, comme mon père.",
+    "text": "S'il n'avait jamais été malade, je serais devenu notaire, comme mon père.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_a43bffdbee237c",
     "source_set": "TEF_BEFORE_10",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 10,
+    "word_count": 12,
     "spans": [
       [
         225,
@@ -27688,7 +28137,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_39e997a70adc400f"
+    ],
+    "v073_original_span": "S'il n'avait jamais été un devenu notaire comme mon père",
+    "v073_note": "截图恢复条件句",
+    "audio_id": "BE_c1eb09f38be00d43"
   },
   {
     "id": "BE_2335a48f979491a7",
@@ -28285,13 +28740,13 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_8c8cab6fe00d7fca",
-    "text": "Chaque année, comme Tanguy, 2000 enfants traînent leurs géniteurs en justice pour leur réclamer de l'argent au nom de l'obligation d'entretien-ils n'étaient qu'une trentaine en 1992.",
+    "id": "BE_9bfed6acdb00034b",
+    "text": "Chaque année, comme Tanguy, deux mille enfants traînent leurs géniteurs en justice pour leur réclamer de l'argent au nom de l'obligation d'entretien. Ils n'étaient qu'une trentaine en 1992.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_adf9a2909aa47a",
     "source_set": "TEF_BEFORE_6",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 26,
+    "word_count": 28,
     "spans": [
       [
         28,
@@ -28300,7 +28755,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_8c8cab6fe00d7fca"
+    ],
+    "v073_original_span": "Chaque année comme Tanguy 2000 enfants traînent leurs géniteurs en justice pour leur réclamer de l'argent au nom de l'obligation d'entretien-ils n'étaient qu'une trentaine en 1992",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_9c72573ac04243a5",
@@ -30553,22 +31013,50 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_08cb1e3e1113f1d3",
-    "text": "Bonjour Yve Jérome, vous connaissez l'informatique depuis longtemps? ve Jérome: Oui, parce que mon père est informaticien.",
+    "id": "BE_84c2580b21bf35f2",
+    "text": "Bonjour, Yve Jérôme, vous connaissez l'informatique depuis longtemps ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 17,
+    "word_count": 8,
     "spans": [
       [
         0,
-        17
+        8
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_08cb1e3e1113f1d3"
+    ],
+    "v073_original_span": "Bonjour Yve Jérome vous connaissez l'informatique depuis longtemps",
+    "v073_note": "已批准拆分"
+  },
+  {
+    "id": "BE_fe3e7bae3081a4a9",
+    "text": "Oui, parce que mon père est informaticien. À dix ans, il m'installait devant un écran.",
+    "origin_group": "AUTH_OLD",
+    "source_id": "IMG_c90f445e984e08",
+    "source_set": "TEF_BEFORE_8",
+    "ocr_status": "OCR_CANDIDATE",
+    "word_count": 15,
+    "spans": [
+      [
+        10,
+        24
+      ]
+    ],
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_08cb1e3e1113f1d3"
+    ],
+    "v073_original_span": "Oui parce que mon père est informaticien Adix ans il minstalialt Re un écran",
+    "v073_note": "已批准拆分"
   },
   {
     "id": "BE_29640c6e66014c07",
@@ -30589,8 +31077,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_bb00371432c9117b",
-    "text": "Depuis ce temps-là, je me suis funianes _— se ordinateur, Quand j'étais étudiant, on m'a demandé de construire le site de mon université.",
+    "id": "BE_52c6c85bab8cf399",
+    "text": "Depuis ce temps-là, je me suis familiarisé avec mon ordinateur. Quand j'étais étudiant, on m'a demandé de construire le site de mon université.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
@@ -30604,7 +31092,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_bb00371432c9117b"
+    ],
+    "v073_original_span": "Depuis ce temps-là je me suis funianes _ se ordinateur Quand j'étais étudiant on m'a demandé de construire le site de mon université",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_29b5e19d9e8fa6b2",
@@ -30644,25 +31137,31 @@
   },
   {
     "id": "BE_43cba99a2ce5fad6",
-    "text": "Yve Jérome: Je suis télétravailleur, je travaille toujours sur ordinateur, c'est-à-dire, nous, les télétravailleurs qui exerçons notre profession à distance et qui n'ont d'autres bureaux que nos appartements ou nos maisons.",
+    "text": "Je suis télétravailleur, je travaille toujours sur ordinateur.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 31,
+    "word_count": 8,
     "spans": [
       [
-        75,
-        106
+        77,
+        85
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_43cba99a2ce5fad6"
+    ],
+    "v073_original_span": "Je suis télétravailleur je travaille toujours sur ordinateur",
+    "v073_note": "去标签并截取完整自述",
+    "audio_id": "BE_691d57ccca892cca"
   },
   {
     "id": "BE_f90b70536f6f8cec",
-    "text": "Vous êtes aussi salariés pour une eerris qui, est conçue comme une entreprise avec des bureaux?",
+    "text": "Vous êtes aussi salariés pour une entreprise qui est conçue comme une entreprise avec des bureaux ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
@@ -30676,11 +31175,17 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_f90b70536f6f8cec"
+    ],
+    "v073_original_span": "Vous êtes aussi salariés pour une eerris qui est conçue comme une entreprise avec des bureaux",
+    "v073_note": "截图恢复",
+    "audio_id": "BE_387e5d2c72f39a33"
   },
   {
     "id": "BE_8599ae992530507a",
-    "text": "La plupart d'entre nous sommes des télétravailleurs indépendants, nous travaillons comme secrétaires, formateurs, traducteurs, documentalistes, graphistes où animateurs de sites à distance.",
+    "text": "La plupart d'entre nous sommes des télétravailleurs indépendants. Nous travaillons comme secrétaires, formateurs, traducteurs, documentalistes, graphistes ou animateurs de sites à distance.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
@@ -30694,7 +31199,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_8599ae992530507a"
+    ],
+    "v073_original_span": "La plupart d'entre nous sommes des télétravailleurs indépendants nous travaillons comme secrétaires formateurs traducteurs documentalistes graphistes où animateurs de sites à distance",
+    "v073_note": "枚举及连词",
+    "audio_id": "BE_1f6c447eb0114333"
   },
   {
     "id": "BE_cfc0d60ebce09b1",
@@ -30716,7 +31227,7 @@
   },
   {
     "id": "BE_825091fffe322860",
-    "text": "Ce qu'on appelle ici entreprise en fait est une entreprise virtuelle.",
+    "text": "Ce qu'on appelle ici entreprise, en fait, est une entreprise virtuelle.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
@@ -30730,7 +31241,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_825091fffe322860"
+    ],
+    "v073_original_span": "Ce qu'on appelle ici entreprise en fait est une entreprise virtuelle",
+    "v073_note": "插入语停顿",
+    "audio_id": "BE_1de97acacad56e2b"
   },
   {
     "id": "BE_49d918d64078016a",
@@ -30770,12 +31287,12 @@
   },
   {
     "id": "BE_526e58133e3645c8",
-    "text": "Yve Jérome: Le kiosque rassemble les dernières nouvelles en matière de télétravail et on peut trouver une liste de bureaux, bien sûr ce sont des bureaux virtuels.",
+    "text": "Le kiosque rassemble les dernières nouvelles en matière de télétravail et on peut trouver une liste de bureaux. Bien sûr, ce sont des bureaux virtuels.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_c90f445e984e08",
     "source_set": "TEF_BEFORE_8",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 27,
+    "word_count": 25,
     "spans": [
       [
         251,
@@ -30784,7 +31301,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_526e58133e3645c8"
+    ],
+    "v073_original_span": "Yve Jérome Le kiosque rassemble les dernières nouvelles en matière de télétravail et on peut trouver une liste de bureaux bien sûr ce sont des bureaux virtuels",
+    "v073_note": "去标签及分句",
+    "audio_id": "BE_ce6454ef55e26c92"
   },
   {
     "id": "BE_34ebe18916b24e6a",
@@ -31993,8 +32516,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_447ca875a02ab12",
-    "text": "Cinq victimes ont été découvertes sous les décombres par les marins-poüpiers dans le conrant de la matinée de jeudi.",
+    "id": "BE_29b5ace7802177fd",
+    "text": "Cinq victimes ont été découvertes sous les décombres par les marins-pompiers, dans le courant de la matinée de jeudi.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_d0efd044048206",
     "source_set": "TEF_BEFORE_9",
@@ -32008,7 +32531,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_447ca875a02ab12"
+    ],
+    "v073_original_span": "Cinq victimes ont été découvertes sous les décombres par les marins-poüpiers dans le conrant de la matinée de jeudi",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_68a296300e0b6d54",
@@ -32156,12 +32684,12 @@
   },
   {
     "id": "BE_5ce00744fdec698b",
-    "text": "Nous avons maintenant trouvé à coté de: », ê rois la poste, sur la place, un appartement qui correspond à votre demande.",
+    "text": "Nous avons maintenant trouvé à côté de la poste, sur la place, un appartement qui correspond à votre demande.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_d2cd7ac5bd798c",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 21,
+    "word_count": 19,
     "spans": [
       [
         6,
@@ -32170,16 +32698,22 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_5ce00744fdec698b"
+    ],
+    "v073_original_span": "Nous avons maintenant trouvé à coté de ê rois la poste sur la place un appartement qui correspond à votre demande",
+    "v073_note": "截图恢复",
+    "audio_id": "BE_0190e1f470e8c7f9"
   },
   {
-    "id": "BE_8fce4d1446b28e66",
-    "text": "C'est un très beau t pièces dans un vieil immeuble avec un garage et un ascenseur.",
+    "id": "BE_3dac0d885f90abd5",
+    "text": "C'est un très beau trois-pièces dans un vieil immeuble, avec un garage et un ascenseur.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_d2cd7ac5bd798c",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 16,
+    "word_count": 15,
     "spans": [
       [
         27,
@@ -32188,7 +32722,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_8fce4d1446b28e66"
+    ],
+    "v073_original_span": "C'est un très beau t pièces dans un vieil immeuble avec un garage et un ascenseur",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_2fa92a3e1ff319f5",
@@ -32749,8 +33288,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_dcbb03a5b15e62b3",
-    "text": "Pourriez-vous m'indi en conditions de la garantie et à quel endroit je vais faire examiner et réparer mon appareil?",
+    "id": "BE_5fb34d92b33f21ba",
+    "text": "Pourriez-vous m'indiquer les conditions de la garantie et à quel endroit je vais faire examiner et réparer mon appareil ?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_dc09a5da40804e",
     "source_set": "TEF_BEFORE_11",
@@ -32764,7 +33303,12 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_dcbb03a5b15e62b3"
+    ],
+    "v073_original_span": "Pourriez-vous m'indi en conditions de la garantie et à quel endroit je vais faire examiner et réparer mon appareil",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_a1f209f9601ce2e8",
@@ -33290,12 +33834,12 @@
   },
   {
     "id": "BE_b661f3765f4e2162",
-    "text": "Le Nord- Pas-de-Calais est un pays plat qui se trouve entre le Bassin parisien et le nord de l'Europe.",
+    "text": "Le Nord-Pas-de-Calais est un pays plat qui se trouve entre le Bassin parisien et le nord de l'Europe.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_e5be122a3790d8",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 19,
+    "word_count": 18,
     "spans": [
       [
         8,
@@ -33304,16 +33848,22 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_b661f3765f4e2162"
+    ],
+    "v073_original_span": "Le Nord Pas-de-Calais est un pays plat qui se trouve entre le Bassin parisien et le nord de l'Europe",
+    "v073_note": "地名",
+    "audio_id": "BE_3b00d6ed555cf19f"
   },
   {
     "id": "BE_2c65588482cafe51",
-    "text": "Ses 350km de frontière commune avec la Belgique et ses 140km de côtes ouvertes sur la Grande-Bretagne; le tunnel sous la Manche et un réseau autoroutier très dense, de nombreux canaux relient la région au nord-est de l'Europe.",
+    "text": "Ses 350 kilomètres de frontière commune avec la Belgique et ses 140 kilomètres de côtes ouvertes sur la Grande-Bretagne, le tunnel sous la Manche et un réseau autoroutier très dense, de nombreux canaux relient la région au nord-est de l'Europe.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_e5be122a3790d8",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 38,
+    "word_count": 40,
     "spans": [
       [
         27,
@@ -33322,7 +33872,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_2c65588482cafe51"
+    ],
+    "v073_original_span": "Ses 350km de frontière commune avec la Belgique et ses 140km de côtes ouvertes sur la Grande-Bretagne le tunnel sous la Manche et un réseau autoroutier très dense de nombreux canaux relient la région au nord-est de l'Europe",
+    "v073_note": "单位及枚举停顿",
+    "audio_id": "BE_6e86a039ef63b836"
   },
   {
     "id": "BE_dc7bf7f3eaede9ad",
@@ -33343,26 +33899,8 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_3fba405ae61f6ebd",
-    "text": "Beaucoup d'entreprises s'y sont installées, sue est maintenant le coeur de l'Europe; est aussi la plus riche zone et la région la plus peuplée s la communauté européenne.",
-    "origin_group": "AUTH_OLD",
-    "source_id": "IMG_e5be122a3790d8",
-    "source_set": "TEF_BEFORE_7",
-    "ocr_status": "OCR_CANDIDATE",
-    "word_count": 28,
-    "spans": [
-      [
-        70,
-        98
-      ]
-    ],
-    "rank": 1,
-    "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
-  },
-  {
-    "id": "BE_9f934cee06a1d990",
-    "text": "Son centre est Lille qui est la ville natale du ptésident de la République de 1958 à 1969 le général de Gaulle, un des chefs historiques de la France pour beaucoup de Français.",
+    "id": "BE_c68e371967743909",
+    "text": "Son centre est Lille, qui est la ville natale du président de la République de 1958 à 1969, le général de Gaulle, un des chefs historiques de la France pour beaucoup de Français.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_e5be122a3790d8",
     "source_set": "TEF_BEFORE_7",
@@ -33376,11 +33914,16 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_9f934cee06a1d990"
+    ],
+    "v073_original_span": "Son centre est Lille qui est la ville natale du ptésident de la République de 1958 à 1969 le général de Gaulle un des chefs historiques de la France pour beaucoup de Français",
+    "v073_note": "已批准修订"
   },
   {
     "id": "BE_950714e3e90c4794",
-    "text": "Grâce à son développement rapide, le Nord-Pas-de-Calais est le Carrefour par excellence entre L'Europe du Nord et L'Europe du Sud.",
+    "text": "Grâce à son développement rapide, le Nord-Pas-de-Calais est le carrefour par excellence entre l'Europe du Nord et l'Europe du Sud.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_e5be122a3790d8",
     "source_set": "TEF_BEFORE_7",
@@ -33394,7 +33937,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_950714e3e90c4794"
+    ],
+    "v073_original_span": "Grâce à son développement rapide le Nord-Pas-de-Calais est le Carrefour par excellence entre L'Europe du Nord et L'Europe du Sud",
+    "v073_note": "大小写",
+    "audio_id": "BE_c2d0600fed212802"
   },
   {
     "id": "BE_cc53645cd860487",
@@ -33938,7 +34487,7 @@
   },
   {
     "id": "BE_235b8a0fef9d8961",
-    "text": "A partir de ce moment-là, j'ai été évidemment soupçonnée de vouloir le pouvoir et je n'ai jamais réussi à me dégager de cette étiquette.",
+    "text": "À partir de ce moment-là, j'ai été évidemment soupçonnée de vouloir le pouvoir et je n'ai jamais réussi à me dégager de cette étiquette.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_edeed67e0ed39f",
     "source_set": "TEF_BEFORE_12",
@@ -33952,25 +34501,37 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_235b8a0fef9d8961"
+    ],
+    "v073_original_span": "A partir de ce moment-là j'ai été évidemment soupçonnée de vouloir le pouvoir et je n'ai jamais réussi à me dégager de cette étiquette",
+    "v073_note": "恢复重音",
+    "audio_id": "BE_6ba8fa181de2ce24"
   },
   {
     "id": "BE_aec824c97cc3e4d4",
-    "text": "Et ils le sont Nicole Notat: En 1985, je ne pensais pas à ce poste.",
+    "text": "En 1985, je ne pensais pas à ce poste.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_edeed67e0ed39f",
     "source_set": "TEF_BEFORE_12",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 15,
+    "word_count": 9,
     "spans": [
       [
-        141,
+        147,
         156
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_aec824c97cc3e4d4"
+    ],
+    "v073_original_span": "En 1985 je ne pensais pas à ce poste",
+    "v073_note": "去除跨人拼接及标签",
+    "audio_id": "BE_c5698f3ab31d1e1f"
   },
   {
     "id": "BE_a6445b2aa11cf56e",
@@ -34010,21 +34571,27 @@
   },
   {
     "id": "BE_1faa445359468642",
-    "text": "Nicole Nofat: Je dirais oui.",
+    "text": "Je dirais oui. Elles en ont moins le goût, et moins l'expérience.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_edeed67e0ed39f",
     "source_set": "TEF_BEFORE_12",
     "ocr_status": "OCR_CANDIDATE",
-    "word_count": 5,
+    "word_count": 12,
     "spans": [
       [
-        264,
-        269
+        266,
+        278
       ]
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1faa445359468642"
+    ],
+    "v073_original_span": "Je dirais oui Elles en ont moins le goût et moins l'expérience",
+    "v073_note": "去标签及还原连续回答",
+    "audio_id": "BE_4f6e1142509e88c9"
   },
   {
     "id": "BE_ffab39414821dcc0",
@@ -34046,7 +34613,7 @@
   },
   {
     "id": "BE_75927e330718dd02",
-    "text": "Il y a des résistances dans la tête des femmes, mais je pense que les résistance les plus importantes sont dans l'environnement.",
+    "text": "Il y a des résistances dans la tête des femmes, mais je pense que les résistances les plus importantes sont dans l'environnement.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_edeed67e0ed39f",
     "source_set": "TEF_BEFORE_12",
@@ -34060,7 +34627,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_75927e330718dd02"
+    ],
+    "v073_original_span": "Il y a des résistances dans la tête des femmes mais je pense que les résistance les plus importantes sont dans l'environnement",
+    "v073_note": "单复数",
+    "audio_id": "BE_ccd912382e735f52"
   },
   {
     "id": "BE_2b675c0771bff86c",
@@ -34531,24 +35104,6 @@
     "quality_method": "conservative_sentence_boundary_v063"
   },
   {
-    "id": "BE_e0019c429dd8e11b",
-    "text": "Dès que je rentrais de l'école, papa était là pour regarder mes devoirs ou jouer avec moi, Il m'étouffait.",
-    "origin_group": "AUTH_OLD",
-    "source_id": "IMG_f39c109fbdab51",
-    "source_set": "TEF_BEFORE_11",
-    "ocr_status": "OCR_CANDIDATE",
-    "word_count": 19,
-    "spans": [
-      [
-        7,
-        26
-      ]
-    ],
-    "rank": 1,
-    "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
-  },
-  {
     "id": "BE_8b9a3f4db6d31a9",
     "text": "J'ai quitté mes parents pour aller à la fac à 500 kilomètres de chez moi.",
     "origin_group": "AUTH_OLD",
@@ -34586,7 +35141,7 @@
   },
   {
     "id": "BE_d12ce214089a0f0a",
-    "text": "Et désormais quand je rentre à la maison, je suis heureux d'être en sa compagnie.",
+    "text": "Et désormais, quand je rentre à la maison, je suis heureux d'être en sa compagnie.",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_f39c109fbdab51",
     "source_set": "TEF_BEFORE_11",
@@ -34600,7 +35155,13 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "conservative_sentence_boundary_v063"
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_d12ce214089a0f0a"
+    ],
+    "v073_original_span": "Et désormais quand je rentre à la maison je suis heureux d'être en sa compagnie",
+    "v073_note": "插入语停顿",
+    "audio_id": "BE_cb878ea2afd91468"
   },
   {
     "id": "BE_c16f1c8ea0bc2842",
@@ -36317,22 +36878,6 @@
     "rank": 1
   },
   {
-    "id": "BE_ec8995d0496ce10",
-    "text": "Des orages vont éclater à l’est, en Pologne.",
-    "origin_group": "AUTH_OLD",
-    "source_id": "V061_O06_28e1a19c",
-    "source_set": "TEF_BEFORE_8",
-    "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 8,
-    "spans": [
-      [
-        0,
-        8
-      ]
-    ],
-    "rank": 1
-  },
-  {
     "id": "BE_e27eacf87dd0f75",
     "text": "notre maison offrira une collection complète d'articles féminins (ceintures, sacs à main, chaussures, foulard, etc",
     "origin_group": "AUTH_OLD",
@@ -36526,7 +37071,7 @@
   },
   {
     "id": "BE_25fddd7f0f180fe",
-    "text": "A partir de ce moment-là, j'ai été évidemment soupçonnée de vouloir le pouvoir",
+    "text": "À partir de ce moment-là, j'ai été évidemment soupçonnée de vouloir le pouvoir.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_3e9efe15",
     "source_set": "TEF_BEFORE_12",
@@ -36538,7 +37083,15 @@
         13
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_25fddd7f0f180fe"
+    ],
+    "v073_original_span": "A partir de ce moment-là j'ai été évidemment soupçonnée de vouloir le pouvoir",
+    "v073_note": "恢复重音",
+    "audio_id": "BE_95a09ace38721a2c"
   },
   {
     "id": "BE_92ae5565c75e1a4",
@@ -36974,19 +37527,27 @@
   },
   {
     "id": "BE_8c26713a408956e",
-    "text": "le Nord-Pas-de-Calais est le carrefour par excellenc, entre L'Europe du Nord et L'Europe du Sud par excellence",
+    "text": "Le Nord-Pas-de-Calais est le carrefour par excellence entre l'Europe du Nord et l'Europe du Sud.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_4cd516c1",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 17,
+    "word_count": 15,
     "spans": [
       [
         38,
         55
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_8c26713a408956e"
+    ],
+    "v073_original_span": "le Nord-Pas-de-Calais est le carrefour par excellenc entre L'Europe du Nord et L'Europe du Sud par excellence",
+    "v073_note": "去重复尾部及拼写",
+    "audio_id": "BE_b42d441714b5f0f2"
   },
   {
     "id": "BE_4b4edf8c02c4c18",
@@ -37150,19 +37711,27 @@
   },
   {
     "id": "BE_a5779630ed6b908",
-    "text": "Il m'avait proposé deux heures, mais comme je travaille Le lundi après-midi,",
+    "text": "Il m'avait proposé deux heures.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_5d933944",
     "source_set": "TEF_BEFORE_1",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 12,
+    "word_count": 5,
     "spans": [
       [
         0,
         12
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_a5779630ed6b908"
+    ],
+    "v073_original_span": "Il m'avait proposé deux heures mais comme je travaille Le lundi après-midi",
+    "v073_note": "截去未完成从句",
+    "audio_id": "BE_d5ac0364a5d7f751"
   },
   {
     "id": "BE_e0d5adadb56cb8b",
@@ -37310,7 +37879,7 @@
   },
   {
     "id": "BE_9c72f5062cfa54a",
-    "text": "je déjeune avec Pierre rue Victor Hugo dans une brasserie.",
+    "text": "Je déjeune avec Pierre, rue Victor Hugo, dans une brasserie.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_6b953df5",
     "source_set": "TEF_BEFORE_1",
@@ -37322,7 +37891,15 @@
         23
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_9c72f5062cfa54a"
+    ],
+    "v073_original_span": "je déjeune avec Pierre rue Victor Hugo dans une brasserie",
+    "v073_note": "地点停顿",
+    "audio_id": "BE_7368ec6cd57e5d01"
   },
   {
     "id": "BE_70a93bca131a21a",
@@ -37742,35 +38319,51 @@
   },
   {
     "id": "BE_11fd0272aae2684",
-    "text": "B : Demain matin, ce n’est pas possible, j'ai cours toute la matinée.",
+    "text": "J'ai cours toute la matinée.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_85564150",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 12,
+    "word_count": 5,
     "spans": [
       [
-        0,
+        7,
         12
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_11fd0272aae2684"
+    ],
+    "v073_original_span": "j'ai cours toute la matinée",
+    "v073_note": "去标签并保留独立短句",
+    "audio_id": "BE_3ec1247e0341ec7d"
   },
   {
-    "id": "BE_c9d7fd31ca8557e",
-    "text": "Vous savez que les médecins en registrent beaucoup plus de problèmes respiratoires graves",
+    "id": "BE_00652d118d86aad9",
+    "text": "Vous savez que les médecins enregistrent beaucoup plus de problèmes respiratoires graves quand il y a des pics de pollution.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_85b25344",
     "source_set": "TEF_BEFORE_10",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 13,
+    "word_count": 20,
     "spans": [
       [
         0,
         13
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_c9d7fd31ca8557e",
+      "BE_375c620cb0b438a2"
+    ],
+    "v073_original_span": "Vous savez que les médecins en registrent beaucoup plus de problèmes respiratoires graves",
+    "v073_note": "已批准合并"
   },
   {
     "id": "BE_0d67e26b7002114",
@@ -37805,8 +38398,8 @@
     "rank": 1
   },
   {
-    "id": "BE_1564fce12c976ae",
-    "text": "Dès que je rentrais de l’école, papa était là pour regarder mes devoirs ou jouer avee moi, 1 m'étouffait.",
+    "id": "BE_61785a829b0b4d57",
+    "text": "Dès que je rentrais de l'école, papa était là pour regarder mes devoirs ou jouer avec moi. Il m'étouffait.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_8cc5dcfd",
     "source_set": "TEF_BEFORE_11",
@@ -37818,7 +38411,15 @@
         19
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1564fce12c976ae",
+      "BE_e0019c429dd8e11b"
+    ],
+    "v073_original_span": "Dès que je rentrais de l'école papa était là pour regarder mes devoirs ou jouer avee moi 1 m'étouffait",
+    "v073_note": "已批准合并"
   },
   {
     "id": "BE_0a30485a1046f8e",
@@ -38270,35 +38871,51 @@
   },
   {
     "id": "BE_1e38d77575774fa",
-    "text": "B : Je suis vraiment désolé, mon emploi du temps est très chargé,",
+    "text": "Je suis vraiment désolé, mon emploi du temps est très chargé.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_acde3487",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 12,
+    "word_count": 11,
     "spans": [
       [
         0,
         12
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_1e38d77575774fa"
+    ],
+    "v073_original_span": "B Je suis vraiment désolé mon emploi du temps est très chargé",
+    "v073_note": "去标签",
+    "audio_id": "BE_a12703825f10f891"
   },
   {
     "id": "BE_b2bd9c1856da577",
-    "text": "c’est décidé il y a une semaine.",
+    "text": "Ça s'est décidé il y a une semaine.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_acde3487",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 7,
+    "word_count": 8,
     "spans": [
       [
         24,
         31
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_b2bd9c1856da577"
+    ],
+    "v073_original_span": "c'est décidé il y a une semaine",
+    "v073_note": "语境恢复代词式动词",
+    "audio_id": "BE_b888e8f315d3bd18"
   },
   {
     "id": "BE_6b1ea5f6e5c0173",
@@ -38878,7 +39495,7 @@
   },
   {
     "id": "BE_8544ab57c02e676",
-    "text": "Beaucoup d'entreprises s’y sont installées, elle est maintenant le coeur de l’Europe",
+    "text": "Beaucoup d'entreprises s'y sont installées. Elle est maintenant le cœur de l'Europe.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_e776eb7c",
     "source_set": "TEF_BEFORE_7",
@@ -38890,23 +39507,39 @@
         12
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_8544ab57c02e676"
+    ],
+    "v073_original_span": "Beaucoup d'entreprises s'y sont installées elle est maintenant le coeur de l'Europe",
+    "v073_note": "断句",
+    "audio_id": "BE_947f541944cc0627"
   },
   {
-    "id": "BE_ae6d054f0938263",
-    "text": "est aussi la plus riche zone et la région la plus peuplée de la communauté européenne.",
+    "id": "BE_bea5b9c5b48eb0ec",
+    "text": "Elle est aussi la plus riche zone et la région la plus peuplée de la Communauté européenne.",
     "origin_group": "AUTH_OLD",
     "source_id": "V061_O06_e776eb7c",
     "source_set": "TEF_BEFORE_7",
     "ocr_status": "PRIOR_VERIFIED",
-    "word_count": 16,
+    "word_count": 17,
     "spans": [
       [
         12,
         28
       ]
     ],
-    "rank": 1
+    "rank": 1,
+    "quality_status": "READY",
+    "quality_method": "v073_review",
+    "v073_replaces": [
+      "BE_ae6d054f0938263",
+      "BE_3fba405ae61f6ebd"
+    ],
+    "v073_original_span": "est aussi la plus riche zone et la région la plus peuplée de la communauté européenne",
+    "v073_note": "已批准合并"
   },
   {
     "id": "BE_ef5fd1ca26b092b",
@@ -58641,7 +59274,7 @@
     "repair_note": "Only final punctuation restored; lexical tokens identical to source."
   },
   {
-    "id": "BE_b6d937ace05f0f23",
+    "id": "BE_31054407c4423a1f",
     "text": "Tu l'allumes, s'il te plaît?",
     "origin_group": "AUTH_OLD",
     "source_id": "IMG_ac97caf8dfe68a",
@@ -58656,9 +59289,14 @@
     ],
     "rank": 1,
     "quality_status": "READY",
-    "quality_method": "context_edge_punctuation_restoration_v064",
+    "quality_method": "v073_review",
     "review_origin_reason": "screenshot_edge_no_terminator",
-    "repair_note": "Only final punctuation restored; lexical tokens identical to source."
+    "v073_replaces": [
+      "BE_b6d937ace05f0f23"
+    ],
+    "v073_original_span": "Tu l'allumes s'il te plaît",
+    "v073_note": "解除误标，复用音频",
+    "reuse_audio": "BE_b6d937ace05f0f23"
   },
   {
     "id": "BE_d26ffb6cdd01f095",
@@ -61010,30 +61648,6 @@
     "quality_method": "v065_verified_correction",
     "v065_replaces": "BE_f9ce37524791bdd4",
     "v065_original_text": "Le Tous les gens qui deviennent « premiers » sont soupçonnés d'être ambitieux.",
-    "v065_correction_reason": [
-      "manual_low_risk_fix"
-    ],
-    "quality_note": "Manual/limited-pattern repair. Original source preserved; corrected lexical forms may differ from source OCR; not official transcript."
-  },
-  {
-    "id": "BE_a39fceef0e5ede0b",
-    "text": "Pourquoi les femmes hésitent-elles à entrer en politique ?",
-    "origin_group": "AUTH_OLD",
-    "source_id": "IMG_edeed67e0ed39f",
-    "source_set": "TEF_BEFORE_12",
-    "ocr_status": "OCR_CANDIDATE",
-    "word_count": 8,
-    "spans": [
-      [
-        213,
-        222
-      ]
-    ],
-    "rank": 1,
-    "quality_status": "READY",
-    "quality_method": "v065_verified_correction",
-    "v065_replaces": "BE_c3b2dd3882da632c",
-    "v065_original_text": "Le Pourquoi les femmes hésitent-elles à entrer en politique?",
     "v065_correction_reason": [
       "manual_low_risk_fix"
     ],

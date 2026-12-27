@@ -41,6 +41,8 @@ def main():
  ap.add_argument('--only-v070-new',action='store_true',help='Only 0.7.0 corrected clip IDs')
 
  ap.add_argument('--only-v072-new',action='store_true')
+ ap.add_argument('--only-v073-new',action='store_true')
+ ap.add_argument('--require-complete',action='store_true')
  ap.add_argument('--force',action='store_true')
  ap.add_argument('--dry-run',action='store_true',help='Only report cached and missing MP3 counts; do not call Google TTS')
  args=ap.parse_args();cfg=load(CFG);units=load(UNITS,[])
@@ -50,7 +52,10 @@ def main():
 
  if args.only_v072_new:
   units=[u for u in units if u.get('quality_method')=='v072_review']
-  if len(units)!=37:raise RuntimeError('Expected 37 v072 IDs. Check installation.')
+  if not units:raise RuntimeError('Missing v072 data')
+ if args.only_v073_new:
+  units=[u for u in units if u.get('quality_method')=='v073_review']
+  if len(units)!=102:raise RuntimeError('Expected 102 v073 audio targets')
  if args.limit:units=units[:args.limit]
  profiles={k:cfg['profiles'][k] for k in args.profiles if k in cfg['profiles']}
  if len(profiles)!=len(args.profiles):raise RuntimeError('Invalid profile selected')
@@ -63,7 +68,7 @@ def main():
  for unit in units:
   for name,prof in profiles.items():
    sig=hashlib.sha256(json.dumps([unit['text'],name,prof,cfg['language_code']],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-   file=OUTDIR/(unit['id']+'__'+name+'.mp3');relative='audio/broad/'+file.name
+   file=OUTDIR/(unit.get('audio_id',unit['id'])+'__'+name+'.mp3');relative='audio/broad/'+file.name
    if not args.force and file.exists() and file.stat().st_size>1000 and files.get(relative,{}).get('fingerprint')==sig:continue
    if not args.force and unit.get('reuse_audio'):
     old=OUTDIR/(unit['reuse_audio']+'__'+name+'.mp3')
@@ -75,6 +80,7 @@ def main():
      continue
    todo.append((unit,name,prof,sig,file,relative))
  print('Skipped already generated:',total-len(todo),'remaining:',len(todo))
+ if args.dry_run and args.require_complete and todo:sys.exit(2)
  if args.dry_run or not todo:return
  key=os.environ.get('GOOGLE_CLOUD_TTS_API_KEY','').strip() or getpass.getpass('Google Cloud TTS API key (not stored): ').strip()
  if not key:raise RuntimeError('Missing API key')

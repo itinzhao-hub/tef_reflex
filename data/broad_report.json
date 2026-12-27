@@ -1,11 +1,11 @@
 {
-  "version": "0.7.2",
-  "previous_version": "0.7.1",
+  "version": "0.7.3",
+  "previous_version": "0.7.2",
   "clips_ready": 3454,
   "sources_total": 1618,
   "ready_by_origin": {
-    "AUTH_NEW": 688,
-    "AUTH_OLD": 1713,
+    "AUTH_NEW": 689,
+    "AUTH_OLD": 1712,
     "SIMULATED": 753,
     "PREMYFUTURE_PREP": 300
   },
@@ -15,9 +15,11 @@
     "SIMULATED",
     "PREMYFUTURE_PREP"
   ],
-  "audio_new_ids": 37,
-  "new_dual_normal_mp3_to_synthesize": 64,
-  "audio_copy": 10,
-  "flags": 36,
-  "held": 2
+  "audio_new_ids": 102,
+  "new_dual_normal_mp3_to_synthesize": 200,
+  "audio_copy": 4,
+  "flags": 34,
+  "held": 0,
+  "associated_reviewed": 202,
+  "associated_edited": 62
 }
